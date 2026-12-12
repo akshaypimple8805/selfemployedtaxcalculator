@@ -1,9 +1,9 @@
-const CACHE_NAME = "setc-1edcc804";
+const CACHE_NAME = "setc-4817c3e8";
 const PRECACHE = [
   "/",
-  "/assets/css/styles.css?v=1edcc804",
-  "/assets/js/tax-engine.js?v=1edcc804",
-  "/assets/js/tax-ui.js?v=1edcc804",
+  "/assets/css/styles.css?v=4817c3e8",
+  "/assets/js/tax-engine.js?v=4817c3e8",
+  "/assets/js/tax-ui.js?v=4817c3e8",
   "/manifest.webmanifest"
 ];
 

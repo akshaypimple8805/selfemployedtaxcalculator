@@ -163,6 +163,32 @@
     }
   }
 
+  // 1b. Compact Header Start Jump Button (#calculator)
+  function initStartButton() {
+    var cta = document.querySelector('.start-cta');
+    if (!cta) return;
+    cta.addEventListener('click', function (e) {
+      var href = cta.getAttribute('href') || '';
+      if (href === '#calculator') {
+        var target = $('calculator');
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          var firstInput = $('inp-gross') || $('q-current-tax') || $('d-gross') || $('c-w2-salary');
+          if (firstInput && firstInput.focus) {
+            setTimeout(function () {
+              try {
+                firstInput.focus({ preventScroll: true });
+              } catch (err) {
+                // Ignore focus error
+              }
+            }, 350);
+          }
+        }
+      }
+    });
+  }
+
   // 2. Theme Toggle (Daylight default, Dark secondary)
   function initTheme() {
     var saved = 'day';
@@ -932,6 +958,7 @@
   // Bootstrap on DOM Ready
   function init() {
     initMobileNav();
+    initStartButton();
     initTheme();
     initLangSwitcher();
     initServiceWorker();
