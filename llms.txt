@@ -1,0 +1,13 @@
+# SelfEmployedTaxCalculator
+> Free 100% browser-based 2026-2027 self-employed, 1099, and freelance tax calculator covering US IRS (15.3% SE tax with $184,500 cap, 50 states + DC, 20% QBI Sec. 199A), UK HMRC 2026/27, Canada CRA 2026, and Australia ATO 2026-27 with zero server logging.
+
+## Core Tax Calculators
+- [Self-Employed & 1099 Tax Calculator](https://selfemployedtaxcalculator.maharashtraboardsolutions.net/): Computes 2026 SE tax (15.3% on 92.35% net profit), W-2 Social Security cap coordination, 20% QBI deduction, 50-state tax, S-Corp FICA savings, and UK/CA/AU tax locally.
+- [Quarterly Estimated Tax Calculator (Form 1040-ES)](https://selfemployedtaxcalculator.maharashtraboardsolutions.net/quarterly-tax-calculator/): Calculates 90% current-year vs. 100%/110% prior-year Safe Harbor payments and lists 2026-2027 IRS quarterly deadlines.
+- [Self-Employed Deductions & 2026 Mileage Calculator](https://selfemployedtaxcalculator.maharashtraboardsolutions.net/self-employed-deductions-calculator/): Models dual 2026 IRS business mileage ($0.725/mi H1 and $0.76/mi H2), $5/sq ft simplified home office, SE health insurance, and Solo 401(k) tax dollars saved.
+- [1099 vs. W-2 Tax & Break-Even Calculator](https://selfemployedtaxcalculator.maharashtraboardsolutions.net/1099-vs-w2-calculator/): Compares W-2 salary plus benefits against 1099 revenue and solves for exact break-even annual and hourly rates.
+
+## Architecture & Policies
+- Static HTML5, CSS3, and Vanilla JavaScript executing strictly in browser RAM.
+- Contact: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/

@@ -1,0 +1,29 @@
+{
+  "name": "SelfEmployedTaxCalculator | 2026 1099 & Freelance Tax Estimator",
+  "short_name": "SelfTaxCalc",
+  "description": "Free client-side 2026 self-employed and 1099 tax calculator for US, UK, Canada, and Australia plus Form 1040-ES quarterly, deductions, and 1099 vs W-2 tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6faf8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
