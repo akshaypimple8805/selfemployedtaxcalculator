@@ -1,12 +1,14 @@
 /*!
  * SelfEmployedTaxCalculator - UI Controller
- * Wires Theme Toggle, Language Switcher, Homepage Multi-Country Calculator,
- * Quarterly Safe Harbor, Deductions & 2026 H1/H2 Mileage, 1099 vs W-2, and Contact Form.
+ * Wires Theme Toggle, Mobile Nav, Language Switcher, Mobile Sticky Result Bar,
+ * Multi-Country Tax Calculator (US/UK/CA/AU), Cross-Tool State Sync,
+ * Quarterly Safe Harbor, Deductions & 2026 Mileage, 1099 vs W-2, and Contact Form.
  */
 (function () {
   'use strict';
 
   var THEME_KEY = 'setc_theme';
+  var PROFILE_KEY = 'setc_profile_v1';
   var CURRENCY_PREFIX = {
     us: '$',
     uk: '£',
@@ -56,6 +58,39 @@
     if (el) el.innerHTML = html;
   }
 
+  function updateStickyBar(valText, subText) {
+    var valEl = $('mobile-tax-val');
+    var subEl = $('mobile-tax-sub');
+    if (valEl) valEl.textContent = valText;
+    if (subEl) subEl.textContent = subText;
+  }
+
+  function saveSharedProfile(patch) {
+    try {
+      var cur = JSON.parse(localStorage.getItem(PROFILE_KEY) || '{}');
+      var keys = Object.keys(patch);
+      for (var i = 0; i < keys.length; i++) {
+        cur[keys[i]] = patch[keys[i]];
+      }
+      cur.ts = Date.now();
+      localStorage.setItem(PROFILE_KEY, JSON.stringify(cur));
+    } catch (e) {
+      // Ignore storage failure
+    }
+  }
+
+  function loadSharedProfile() {
+    try {
+      var raw = localStorage.getItem(PROFILE_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || !parsed.ts || Date.now() - parsed.ts > 86400000) return null;
+      return parsed;
+    } catch (e) {
+      return null;
+    }
+  }
+
   function fmtMoney(amount, country) {
     var sym = CURRENCY_PREFIX[country || 'us'] || '$';
     var n = Number(amount) || 0;
@@ -101,13 +136,34 @@
     try {
       document.execCommand('copy');
     } catch (e) {
-      // Ignore copy failure in restricted contexts
+      // Ignore copy failure
     }
     document.body.removeChild(ta);
     if (onDone) onDone();
   }
 
-  // 1. Theme Toggle (Daylight default, Dark secondary)
+  // 1. Mobile Hamburger Menu
+  function initMobileNav() {
+    var btn = $('nav-toggle');
+    var nav = $('primary-nav');
+    if (!btn || !nav) return;
+
+    btn.addEventListener('click', function () {
+      var open = !nav.classList.contains('is-open');
+      nav.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    var links = nav.querySelectorAll('a');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () {
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+  }
+
+  // 2. Theme Toggle (Daylight default, Dark secondary)
   function initTheme() {
     var saved = 'day';
     try {
@@ -146,7 +202,7 @@
     }
   }
 
-  // 2. Language Switcher
+  // 3. Language Switcher
   function initLangSwitcher() {
     var sel = $('lang-switcher');
     if (!sel) return;
@@ -168,7 +224,7 @@
     });
   }
 
-  // 3. Service Worker Registration (if available)
+  // 4. Service Worker Registration
   function initServiceWorker() {
     if ('serviceWorker' in navigator && window.location.protocol.indexOf('http') === 0) {
       window.addEventListener('load', function () {
@@ -177,7 +233,7 @@
     }
   }
 
-  // 4. Homepage Multi-Country Tax Calculator
+  // 5. Homepage Multi-Country Tax Calculator
   function initHomeCalculator(engine) {
     var country = 'us';
     var activeTab = document.querySelector('.tab-btn[data-country].active') ||
@@ -189,16 +245,110 @@
     var stateSelect = $('inp-state');
     var statusSelect = $('inp-status');
     var qbiInput = $('inp-qbi');
+    var pretaxInput = $('inp-pretax');
+    var healthInput = $('inp-health');
     var usStateHtml = stateSelect ? stateSelect.innerHTML : '';
     var lastUsState = stateSelect ? (stateSelect.value || 'CA') : 'CA';
     var lastCaProv = 'ON';
 
     var stateField = stateSelect ? stateSelect.closest('.field') : null;
     var stateLabel = stateField ? stateField.querySelector('label') : null;
-    var usStateLabelText = stateLabel ? stateLabel.textContent : 'State';
-
     var statusField = statusSelect ? statusSelect.closest('.field') : null;
     var qbiField = qbiInput ? qbiInput.closest('.field') : null;
+    var healthField = healthInput ? healthInput.closest('.field') : null;
+    var pretaxField = pretaxInput ? pretaxInput.closest('.field') : null;
+
+    var grossField = $('inp-gross') ? $('inp-gross').closest('.field') : null;
+    var expField = $('inp-expenses') ? $('inp-expenses').closest('.field') : null;
+    var w2Field = $('inp-w2') ? $('inp-w2').closest('.field') : null;
+    var paidField = $('inp-paid') ? $('inp-paid').closest('.field') : null;
+
+    var grossLabel = grossField ? grossField.querySelector('label') : null;
+    var grossHint = grossField ? grossField.querySelector('small') : null;
+    var expLabel = expField ? expField.querySelector('label') : null;
+    var expHint = expField ? expField.querySelector('small') : null;
+    var w2Label = w2Field ? w2Field.querySelector('label') : null;
+    var w2Hint = w2Field ? w2Field.querySelector('small') : null;
+    var pretaxLabel = pretaxField ? pretaxField.querySelector('label') : null;
+    var paidLabel = paidField ? paidField.querySelector('label') : null;
+    var advBtnLabel = $('toggle-advanced') ? $('toggle-advanced').querySelector('span') : null;
+
+    var presetBtns = document.querySelectorAll('.preset-btn');
+    var origPresets = [];
+    for (var pb = 0; pb < presetBtns.length; pb++) {
+      origPresets.push(presetBtns[pb].textContent);
+    }
+
+    var origUs = {
+      stateLabel: stateLabel ? stateLabel.textContent : 'State',
+      grossLabel: grossLabel ? grossLabel.textContent : '',
+      grossHint: grossHint ? grossHint.textContent : '',
+      expLabel: expLabel ? expLabel.textContent : '',
+      expHint: expHint ? expHint.textContent : '',
+      w2Label: w2Label ? w2Label.textContent : '',
+      w2Hint: w2Hint ? w2Hint.textContent : '',
+      pretaxLabel: pretaxLabel ? pretaxLabel.textContent : '',
+      paidLabel: paidLabel ? paidLabel.textContent : '',
+      advToggle: advBtnLabel ? advBtnLabel.textContent : '',
+      subQuarterly: $('kpi-quarterly-sub') ? $('kpi-quarterly-sub').textContent : '',
+      seTaxTitle: $('kpi-se-title') ? $('kpi-se-title').textContent : '',
+      legSe: $('leg-se-text') ? $('leg-se-text').textContent : '',
+      legFed: $('leg-fed-text') ? $('leg-fed-text').textContent : ''
+    };
+
+    var COUNTRY_UI = {
+      uk: {
+        grossLabel: 'Self-Employed Trading Income (£)',
+        grossHint: 'Total sole trader revenue before expenses (HMRC Self Assessment)',
+        expLabel: 'Allowable Business Expenses (£)',
+        expHint: 'Travel, office costs, software, equipment (SA103)',
+        w2Label: 'PAYE Employment Salary (Optional £)',
+        w2Hint: 'Combined salary taxed before your self-employed profits',
+        pretaxLabel: 'Pension / SIPP Contribution (£)',
+        paidLabel: 'Payments on Account Already Paid (£)',
+        advToggle: 'Pension & Payments Already Paid',
+        subQuarterly: 'HMRC Payment on Account (Jan 31 / Jul 31)',
+        seTaxTitle: 'Class 4 National Insurance',
+        legSe: 'Class 4 NIC',
+        legFed: 'UK Income Tax',
+        presets: ['£30k Side Hustle', '£50k Freelancer', '£100k Contractor', '£80k + £50k PAYE'],
+        p4w2: '50000'
+      },
+      ca: {
+        grossLabel: 'Self-Employed Business Income (CA$)',
+        grossHint: 'Total freelance, gig, or T2125 business income',
+        expLabel: 'Business Expenses (T2125)',
+        expHint: 'Vehicle, home office, supplies, software',
+        w2Label: 'T4 Employment Salary (Optional CA$)',
+        w2Hint: 'Counts toward the CA$74,600 CPP pensionable ceiling',
+        pretaxLabel: 'RRSP Contribution (CA$)',
+        paidLabel: 'CRA Instalments Already Paid (CA$)',
+        advToggle: 'RRSP & Instalments Paid',
+        subQuarterly: 'CRA Quarterly Instalment Target',
+        seTaxTitle: 'Self-Employed CPP (11.9%)',
+        legSe: 'CPP Contribution',
+        legFed: 'Federal Tax',
+        presets: ['CA$30k Side Hustle', 'CA$50k Freelancer', 'CA$100k Contractor', 'CA$100k + CA$60k T4'],
+        p4w2: '60000'
+      },
+      au: {
+        grossLabel: 'Sole Trader Business Income (A$)',
+        grossHint: 'Total ABN freelance or gig revenue before GST & deductions',
+        expLabel: 'ATO Business Deductions (A$)',
+        expHint: 'Work vehicle, tools, office expenses, software',
+        w2Label: 'PAYG Salary / Wages (Optional A$)',
+        w2Hint: 'Combined employment income sets your ATO tax bracket',
+        pretaxLabel: 'Concessional Super Contribution (A$)',
+        paidLabel: 'PAYG Instalments Already Paid (A$)',
+        advToggle: 'Super & PAYG Paid',
+        subQuarterly: 'ATO PAYG Quarterly Instalment',
+        seTaxTitle: 'Medicare Levy (2%)',
+        legSe: 'Medicare Levy',
+        legFed: 'ATO Income Tax',
+        presets: ['A$30k Side Hustle', 'A$50k Freelancer', 'A$100k Contractor', 'A$100k + A$80k PAYG'],
+        p4w2: '80000'
+      }
+    };
 
     var lastResult = null;
     var lastRows = [];
@@ -216,7 +366,7 @@
         if (country === 'us') {
           if (usStateHtml) stateSelect.innerHTML = usStateHtml;
           stateSelect.value = lastUsState;
-          if (stateLabel) stateLabel.textContent = usStateLabelText;
+          if (stateLabel) stateLabel.textContent = origUs.stateLabel;
           if (stateField) stateField.removeAttribute('hidden');
         } else if (country === 'ca') {
           var provs = engine.CA_PROVINCES_2026 || {};
@@ -235,14 +385,48 @@
         }
       }
 
-      if (statusField) {
-        if (country === 'us') statusField.removeAttribute('hidden');
-        else statusField.setAttribute('hidden', '');
-      }
+      if (statusField) statusField.toggleAttribute('hidden', country !== 'us');
+      if (qbiField) qbiField.toggleAttribute('hidden', country !== 'us');
+      if (healthField) healthField.toggleAttribute('hidden', country !== 'us');
+      if ($('bar-state-legend')) $('bar-state-legend').toggleAttribute('hidden', country === 'uk' || country === 'au');
 
-      if (qbiField) {
-        if (country === 'us') qbiField.removeAttribute('hidden');
-        else qbiField.setAttribute('hidden', '');
+      var meta = COUNTRY_UI[country];
+      if (!meta) {
+        if (grossLabel) grossLabel.textContent = origUs.grossLabel;
+        if (grossHint) grossHint.textContent = origUs.grossHint;
+        if (expLabel) expLabel.textContent = origUs.expLabel;
+        if (expHint) expHint.textContent = origUs.expHint;
+        if (w2Label) w2Label.textContent = origUs.w2Label;
+        if (w2Hint) w2Hint.textContent = origUs.w2Hint;
+        if (pretaxLabel) pretaxLabel.textContent = origUs.pretaxLabel;
+        if (paidLabel) paidLabel.textContent = origUs.paidLabel;
+        if (advBtnLabel) advBtnLabel.textContent = origUs.advToggle;
+        if ($('kpi-quarterly-sub')) $('kpi-quarterly-sub').textContent = origUs.subQuarterly;
+        if ($('kpi-se-title')) $('kpi-se-title').textContent = origUs.seTaxTitle;
+        if ($('leg-se-text')) $('leg-se-text').textContent = origUs.legSe;
+        if ($('leg-fed-text')) $('leg-fed-text').textContent = origUs.legFed;
+        for (var p0 = 0; p0 < presetBtns.length; p0++) {
+          presetBtns[p0].textContent = origPresets[p0];
+          if (p0 === 3) presetBtns[p0].setAttribute('data-w2', '150000');
+        }
+      } else {
+        if (grossLabel) grossLabel.textContent = meta.grossLabel;
+        if (grossHint) grossHint.textContent = meta.grossHint;
+        if (expLabel) expLabel.textContent = meta.expLabel;
+        if (expHint) expHint.textContent = meta.expHint;
+        if (w2Label) w2Label.textContent = meta.w2Label;
+        if (w2Hint) w2Hint.textContent = meta.w2Hint;
+        if (pretaxLabel) pretaxLabel.textContent = meta.pretaxLabel;
+        if (paidLabel) paidLabel.textContent = meta.paidLabel;
+        if (advBtnLabel) advBtnLabel.textContent = meta.advToggle;
+        if ($('kpi-quarterly-sub')) $('kpi-quarterly-sub').textContent = meta.subQuarterly;
+        if ($('kpi-se-title')) $('kpi-se-title').textContent = meta.seTaxTitle;
+        if ($('leg-se-text')) $('leg-se-text').textContent = meta.legSe;
+        if ($('leg-fed-text')) $('leg-fed-text').textContent = meta.legFed;
+        for (var p1 = 0; p1 < presetBtns.length && p1 < meta.presets.length; p1++) {
+          presetBtns[p1].textContent = meta.presets[p1];
+          if (p1 === 3) presetBtns[p1].setAttribute('data-w2', meta.p4w2);
+        }
       }
     }
 
@@ -260,7 +444,7 @@
         rows.push(['Medicare Tax (2.9% + 0.9% Addl)', fmtMoney(res.medicareTax + res.addMedicareSE, c)]);
         rows.push(['Half-SE Tax Deduction', '-' + fmtMoney(res.halfSE, c)]);
         if (res.solo401k > 0 || res.seHealthIns > 0) {
-          rows.push(['Solo 401(k) & SE Health Insurance', '-' + fmtMoney(res.solo401k + res.seHealthIns, c)]);
+          rows.push(['Retirement & SE Health Insurance', '-' + fmtMoney(res.solo401k + res.seHealthIns, c)]);
         }
         rows.push(['Adjusted Gross Income (Combined)', fmtMoney(res.agi, c)]);
         rows.push(['2026 Standard Deduction (' + res.filingStatus.toUpperCase() + ')', '-' + fmtMoney(res.stdDeduction, c)]);
@@ -268,20 +452,24 @@
         rows.push(['Federal Taxable Income (Combined)', fmtMoney(res.taxableIncome, c)]);
         rows.push(['Federal Income Tax (1099 Portion)', fmtMoney(res.fedIncomeTax, c)]);
         rows.push(['State Income Tax (' + res.stateCode + ')', fmtMoney(res.stateTax, c)]);
+        rows.push(['Marginal Federal Bracket', fmtPct(res.marginalRate)]);
       } else if (c === 'uk') {
         rows.push(['Personal Allowance (2026/27)', fmtMoney(res.personalAllowance, c)]);
         rows.push(['Taxable Income (Combined)', fmtMoney(res.taxableIncome, c)]);
         rows.push(['UK Income Tax (20% / 40% / 45%)', fmtMoney(res.fedIncomeTax, c)]);
         rows.push(['Class 4 NIC (6% / 2%)', fmtMoney(res.seTax, c)]);
+        rows.push(['Marginal UK Income Tax Band', fmtPct(res.marginalRate)]);
       } else if (c === 'ca') {
         rows.push(['Basic Personal Amount (2026)', fmtMoney(res.bpa, c)]);
         rows.push(['Self-Employed CPP (11.90%)', fmtMoney(res.seTax, c)]);
         rows.push(['Federal Income Tax (14% - 33%)', fmtMoney(res.fedIncomeTax, c)]);
         rows.push(['Provincial Tax (' + res.province + ')', fmtMoney(res.stateTax, c)]);
+        rows.push(['Marginal Federal Bracket', fmtPct(res.marginalRate)]);
       } else if (c === 'au') {
         rows.push(['ATO Taxable Income (2026-27)', fmtMoney(res.taxableIncome, c)]);
         rows.push(['Australian Income Tax (0% - 45%)', fmtMoney(res.fedIncomeTax, c)]);
         rows.push(['Medicare Levy (2%)', fmtMoney(res.seTax, c)]);
+        rows.push(['Marginal ATO Tax Bracket', fmtPct(res.marginalRate)]);
       }
 
       rows.push(['Total Estimated Tax', fmtMoney(res.totalTax, c)]);
@@ -291,12 +479,11 @@
       }
       rows.push(['Quarterly Set-Aside (per quarter)', fmtMoney(res.quarterlySetAside, c)]);
       rows.push(['Effective Tax Rate on Net Profit', fmtPct(res.effectiveRate)]);
-      rows.push(['Marginal Federal Bracket', fmtPct(res.marginalRate)]);
       rows.push(['Take-Home Net Profit', fmtMoney(res.takeHome, c)]);
       return rows;
     }
 
-    function recalculateHome() {
+    function recalculateHome(persistUserEdit) {
       var gross = numVal('inp-gross', 0);
       var expenses = numVal('inp-expenses', 0);
       var w2 = numVal('inp-w2', 0);
@@ -332,14 +519,50 @@
       lastResult = res;
       lastRows = buildRows(res);
 
-      setText('res-total-tax', fmtMoney(res.totalTax, res.country));
+      if (persistUserEdit && country === 'us') {
+        saveSharedProfile({
+          gross: gross,
+          expenses: expenses,
+          w2: w2,
+          status: status,
+          state: region,
+          totalTax: Math.round(res.totalTax)
+        });
+      }
+
+      var taxFormatted = fmtMoney(res.totalTax, res.country);
+      var qFormatted = fmtMoney(res.quarterlySetAside, res.country);
+      setText('res-total-tax', taxFormatted);
       setText('res-eff-rate', fmtPct(res.effectiveRate));
       setText('res-take-home', fmtMoney(res.takeHome, res.country));
-      setText('res-quarterly', fmtMoney(res.quarterlySetAside, res.country));
+      setText('res-quarterly', qFormatted);
       setText('res-se-tax', fmtMoney(res.seTax, res.country));
-      setText('res-fed-tax', fmtMoney(res.fedIncomeTax, res.country));
-      setText('res-state-tax', fmtMoney(res.stateTax, res.country));
       setText('res-setaside-pct', fmtPct(res.setAsidePct));
+
+      // Country-clean KPI sub-line (never show "Fed / State: £0" for UK or AU)
+      var breakdownSubEl = $('kpi-income-sub');
+      if (breakdownSubEl) {
+        if (country === 'uk' || country === 'au') {
+          breakdownSubEl.innerHTML = 'Income Tax: <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedIncomeTax, res.country)) + '</strong>';
+        } else if (country === 'ca') {
+          breakdownSubEl.innerHTML = 'Federal: <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedIncomeTax, 'ca')) + '</strong> | Prov: <strong id="res-state-tax">' +
+            escapeHtml(fmtMoney(res.stateTax, 'ca')) + '</strong>';
+        } else {
+          breakdownSubEl.innerHTML = 'Federal: <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedIncomeTax, 'us')) + '</strong> | State: <strong id="res-state-tax">' +
+            escapeHtml(fmtMoney(res.stateTax, 'us')) + '</strong>';
+        }
+      } else {
+        setText('res-fed-tax', fmtMoney(res.fedIncomeTax, res.country));
+        setText('res-state-tax', fmtMoney(res.stateTax, res.country));
+      }
+
+      updateStickyBar(
+        'Est. Tax: ' + taxFormatted + ' (' + fmtPct(res.effectiveRate) + ')',
+        'Quarterly: ' + qFormatted + ' | Take-Home: ' + fmtMoney(res.takeHome, res.country)
+      );
 
       // Stacked breakdown bar
       var denom = res.netProfit > 0 ? res.netProfit : 1;
@@ -362,8 +585,13 @@
       }
       setHtml('worksheet-body', tbodyHtml);
 
-      if ($('scorp-callout') && res.sCorp && res.sCorp.note) {
-        setText('scorp-callout', res.sCorp.note);
+      if ($('scorp-callout')) {
+        if (res.sCorp && res.sCorp.note) {
+          setText('scorp-callout', res.sCorp.note);
+          $('scorp-callout').removeAttribute('hidden');
+        } else {
+          $('scorp-callout').setAttribute('hidden', '');
+        }
       }
     }
 
@@ -374,30 +602,23 @@
         var targetCountry = this.getAttribute('data-country');
         if (targetCountry) {
           syncCountryControls(targetCountry);
-          recalculateHome();
+          recalculateHome(false);
         }
       });
     }
 
-    // Wire presets
-    var presets = document.querySelectorAll('.preset-btn');
-    for (var p = 0; p < presets.length; p++) {
-      presets[p].addEventListener('click', function () {
+    // Wire presets: NEVER overwrite user's current State or Country!
+    for (var p = 0; p < presetBtns.length; p++) {
+      presetBtns[p].addEventListener('click', function () {
         var ds = this.dataset || {};
-        if (ds.country) syncCountryControls(ds.country);
+        for (var j = 0; j < presetBtns.length; j++) {
+          presetBtns[j].classList.remove('active');
+        }
+        this.classList.add('active');
         if (ds.gross != null && $('inp-gross')) $('inp-gross').value = ds.gross;
         if (ds.expenses != null && $('inp-expenses')) $('inp-expenses').value = ds.expenses;
-        if (ds.w2 != null && $('inp-w2')) $('inp-w2').value = ds.w2;
-        if (ds.status && $('inp-status')) $('inp-status').value = ds.status;
-        if (ds.state && $('inp-state')) $('inp-state').value = ds.state;
-        if (ds.pretax != null && $('inp-pretax')) $('inp-pretax').value = ds.pretax;
-        if (ds.health != null && $('inp-health')) $('inp-health').value = ds.health;
-        if (ds.paid != null && $('inp-paid')) $('inp-paid').value = ds.paid;
-        if (ds.qbi != null && $('inp-qbi')) {
-          if ($('inp-qbi').type === 'checkbox') $('inp-qbi').checked = ds.qbi !== 'false' && ds.qbi !== '0';
-          else $('inp-qbi').value = ds.qbi;
-        }
-        recalculateHome();
+        if ($('inp-w2')) $('inp-w2').value = ds.w2 != null ? ds.w2 : '0';
+        recalculateHome(true);
       });
     }
 
@@ -406,8 +627,8 @@
     for (var j = 0; j < inputIds.length; j++) {
       var el = $(inputIds[j]);
       if (el) {
-        el.addEventListener('input', recalculateHome);
-        el.addEventListener('change', recalculateHome);
+        el.addEventListener('input', function () { recalculateHome(true); });
+        el.addEventListener('change', function () { recalculateHome(true); });
       }
     }
 
@@ -479,12 +700,18 @@
       });
     }
 
-    recalculateHome();
+    recalculateHome(false);
   }
 
-  // 5. Split Page 1: Quarterly Safe Harbor Calculator
+  // 6. Split Page 1: Quarterly Safe Harbor Calculator
   function initQuarterlyCalculator(engine) {
+    var prof = loadSharedProfile();
+    if (prof && prof.totalTax > 0 && $('q-current-tax')) {
+      $('q-current-tax').value = prof.totalTax;
+    }
+
     var ids = ['q-current-tax', 'q-prior-tax', 'q-prior-high-agi', 'q-withholding', 'q-paid', 'q-quarter-sel'];
+    var todayIso = new Date().toISOString().slice(0, 10);
 
     function recalc() {
       var res = engine.calcQuarterlySafeHarbor({
@@ -493,13 +720,19 @@
         priorHighAgi: boolVal('q-prior-high-agi', false),
         withholding: numVal('q-withholding', 0),
         paidSoFar: numVal('q-paid', 0),
-        remainingQuarters: numVal('q-quarter-sel', 4)
+        remainingQuarters: numVal('q-quarter-sel', 4),
+        todayIso: todayIso
       });
 
       setText('q-safe-harbor-amt', fmtMoney(res.safeHarborTotal, 'us'));
       setText('q-remaining-due', fmtMoney(res.remainingDue, 'us'));
       setText('q-per-payment', fmtMoney(res.perPayment, 'us'));
       setText('q-rule-used', res.ruleUsed);
+
+      updateStickyBar(
+        'Quarterly Payment: ' + fmtMoney(res.perPayment, 'us'),
+        'Safe Harbor: ' + fmtMoney(res.safeHarborTotal, 'us') + ' (' + res.ruleUsed + ')'
+      );
 
       var rowsHtml = '';
       for (var i = 0; i < res.schedule.length; i++) {
@@ -523,14 +756,23 @@
     recalc();
   }
 
-  // 6. Split Page 2: Deductions & 2026 Mileage Calculator
+  // 7. Split Page 2: Deductions & 2026 Mileage Calculator
   function initDeductionsCalculator(engine) {
-    var ids = ['d-gross', 'd-status', 'd-miles-h1', 'd-miles-h2', 'd-home-sqft', 'd-health', 'd-retire', 'd-equip', 'd-other'];
+    var prof = loadSharedProfile();
+    if (prof) {
+      if (prof.gross && $('d-gross')) $('d-gross').value = prof.gross;
+      if (prof.status && $('d-status')) $('d-status').value = prof.status;
+      if (prof.state && $('d-state')) $('d-state').value = prof.state;
+    }
+
+    var ids = ['d-gross', 'd-status', 'd-state', 'd-miles-h1', 'd-miles-h2', 'd-home-sqft', 'd-health', 'd-retire', 'd-equip', 'd-other'];
 
     function recalc() {
+      var stateCode = strVal('d-state', 'TX');
       var res = engine.calcDeductionsSavings({
         gross1099: numVal('d-gross', 90000),
         filingStatus: strVal('d-status', 'single'),
+        stateCode: stateCode,
         milesH1: numVal('d-miles-h1', 4000),
         milesH2: numVal('d-miles-h2', 4000),
         homeSqFt: numVal('d-home-sqft', 200),
@@ -546,17 +788,22 @@
       setText('d-tax-saved', fmtMoney(res.taxSaved, 'us'));
       setText('d-new-profit', fmtMoney(res.newNetProfit, 'us'));
 
+      updateStickyBar(
+        'Tax Saved: ' + fmtMoney(res.taxSaved, 'us'),
+        'Deductions: ' + fmtMoney(res.totalDeductions, 'us') + ' | New Profit: ' + fmtMoney(res.newNetProfit, 'us')
+      );
+
       var breakdown = [
         ['2026 H1 Mileage (Jan 1 - Jun 30 @ $0.725/mi)', fmtMoneyExact(res.mileageH1Value, 'us')],
         ['2026 H2 Mileage (Jul 1 - Dec 31 @ $0.76/mi)', fmtMoneyExact(res.mileageH2Value, 'us')],
         ['Simplified Home Office ($5/sq ft, max 300 sq ft)', fmtMoney(res.homeOfficeValue, 'us')],
         ['Equipment, Software & Supplies', fmtMoney(res.equipment, 'us')],
         ['Other Schedule C Expenses', fmtMoney(res.otherExpenses, 'us')],
-        ['Self-Employed Health Insurance (Above-the-Line)', fmtMoney(res.healthIns, 'us')],
+        ['Self-Employed Health Insurance', fmtMoney(res.healthIns, 'us')],
         ['Solo 401(k) / SEP IRA Contribution', fmtMoney(res.retirement, 'us')],
         ['Total Tax-Reducing Deductions', fmtMoneyExact(res.totalDeductions, 'us')],
         ['SE Tax Saved', fmtMoney(res.seTaxSaved, 'us')],
-        ['Federal Income Tax Saved', fmtMoney(res.incomeTaxSaved, 'us')],
+        ['Federal + State (' + stateCode + ') Income Tax Saved', fmtMoney(res.incomeTaxSaved, 'us')],
         ['Total Estimated Tax Saved', fmtMoney(res.taxSaved, 'us')]
       ];
 
@@ -580,8 +827,16 @@
     recalc();
   }
 
-  // 7. Split Page 3: 1099 vs W-2 Calculator
+  // 8. Split Page 3: 1099 vs W-2 Calculator
   function initCompareCalculator(engine) {
+    var prof = loadSharedProfile();
+    if (prof) {
+      if (prof.gross && $('c-1099-rev')) $('c-1099-rev').value = prof.gross;
+      if (prof.expenses != null && $('c-1099-exp')) $('c-1099-exp').value = prof.expenses;
+      if (prof.status && $('c-status')) $('c-status').value = prof.status;
+      if (prof.state && $('c-state')) $('c-state').value = prof.state;
+    }
+
     var ids = ['c-w2-salary', 'c-w2-match', 'c-w2-health', 'c-w2-pto', 'c-1099-rev', 'c-1099-exp', 'c-status', 'c-state'];
 
     function recalc() {
@@ -602,6 +857,11 @@
       setText('c-breakeven-annual', fmtMoney(res.breakEvenAnnual, 'us'));
       setText('c-breakeven-hourly', fmtMoneyExact(res.breakEvenHourly1840, 'us') + '/hr (1,840h) | ' +
         fmtMoneyExact(res.breakEvenHourly2080, 'us') + '/hr (2,080h)');
+
+      updateStickyBar(
+        'Break-Even 1099: ' + fmtMoney(res.breakEvenAnnual, 'us'),
+        fmtMoneyExact(res.breakEvenHourly1840, 'us') + '/hr (1,840h billable)'
+      );
 
       var rows = [
         ['Gross Pay / Revenue', fmtMoney(res.w2Salary, 'us'), fmtMoney(res.contractorRev, 'us')],
@@ -634,7 +894,7 @@
     recalc();
   }
 
-  // 8. Contact Form (inline validation + safe clickable mailto fallback)
+  // 9. Contact Form
   function initContactForm() {
     var form = $('contact-form');
     if (!form) return;
@@ -671,6 +931,7 @@
 
   // Bootstrap on DOM Ready
   function init() {
+    initMobileNav();
     initTheme();
     initLangSwitcher();
     initServiceWorker();

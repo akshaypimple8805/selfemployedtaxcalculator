@@ -607,21 +607,33 @@
     var perPayment = remainingDue / remainingQuarters;
 
     var deadlines = [
-      { quarter: 'Q1', period: 'Jan 1 - Mar 31, 2026', dueDate: 'Apr 15, 2026' },
-      { quarter: 'Q2', period: 'Apr 1 - May 31, 2026', dueDate: 'Jun 15, 2026' },
-      { quarter: 'Q3', period: 'Jun 1 - Aug 31, 2026', dueDate: 'Sep 15, 2026' },
-      { quarter: 'Q4', period: 'Sep 1 - Dec 31, 2026', dueDate: 'Jan 15, 2027' }
+      { quarter: 'Q1', period: 'Jan 1 - Mar 31, 2026', dueDate: 'Apr 15, 2026', dueIso: '2026-04-15' },
+      { quarter: 'Q2', period: 'Apr 1 - May 31, 2026', dueDate: 'Jun 15, 2026', dueIso: '2026-06-15' },
+      { quarter: 'Q3', period: 'Jun 1 - Aug 31, 2026', dueDate: 'Sep 15, 2026', dueIso: '2026-09-15' },
+      { quarter: 'Q4', period: 'Sep 1 - Dec 31, 2026', dueDate: 'Jan 15, 2027', dueIso: '2027-01-15' }
     ];
 
     var startIndex = 4 - remainingQuarters;
+    var todayIso = o.todayIso || '';
+    var nextAssigned = false;
     var schedule = [];
     for (var i = 0; i < deadlines.length; i++) {
       var active = i >= startIndex;
+      var statusLabel = active ? 'Upcoming' : 'Past / Paid';
+      if (todayIso && active) {
+        if (deadlines[i].dueIso < todayIso) {
+          statusLabel = 'Past Due Date';
+        } else if (!nextAssigned) {
+          statusLabel = 'Next Due';
+          nextAssigned = true;
+        }
+      }
       schedule.push({
         quarter: deadlines[i].quarter,
         period: deadlines[i].period,
         dueDate: deadlines[i].dueDate,
-        status: active ? 'Upcoming' : 'Past / Paid',
+        dueIso: deadlines[i].dueIso,
+        status: statusLabel,
         amount: active ? round2(perPayment) : 0
       });
     }
