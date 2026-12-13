@@ -55,20 +55,37 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Tax Calculator</a> / <span>Disclaimer</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Disclaimer</h1>
-      <p><em>Effective Date: December 12, 2026 &bull; Last updated: December 12, 2026</em></p>
-      <p><strong>SelfEmployedTaxCalculator</strong> (<code>https://selfemployedtaxcalculator.maharashtraboardsolutions.net/</code>) is provided free as an educational planning and estimation tool for self-employed workers, freelancers, and independent contractors.</p>
-
-      <h2>1. Not CPA, Legal, or Official Tax Filing Advice</h2>
-      <p>Results displayed across our calculators do not constitute certified public accounting (CPA), legal, or official tax preparation advice. Real tax returns depend on additional rules not modeled in simplified calculators, including local city taxes (such as NYC or Philadelphia), tax credits, Alternative Minimum Tax, itemized deductions, capital gains, phase-outs, and entity-specific elections. Always verify quarterly payments and annual filings using official tax software or a licensed CPA, Enrolled Agent, or Chartered Accountant.</p>
-
-      <h2>2. Explicit Non-Affiliation Statement</h2>
-      <p>SelfEmployedTaxCalculator is an independent static web utility developed by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by the Internal Revenue Service (IRS), HM Revenue &amp; Customs (HMRC), Canada Revenue Agency (CRA), Australian Taxation Office (ATO), Intuit TurboTax, H&amp;R Block, QuickBooks, or Google</strong>.</p>
-    </section>
+<style>
+.setc-shell{padding-block:8px 18px}
+.setc-badge{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.setc-steps{display:flex;flex-direction:column;gap:12px;margin:16px 0 22px}
+.setc-step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:15px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-num{width:44px;height:44px;border-radius:10px;background:var(--primary,#0f766e);color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.setc-step h3{margin:0 0 4px;font-size:1rem;color:var(--ink,#0f172a)}
+.setc-step p{margin:0;color:var(--muted,#475569);font-size:.91rem}
+.setc-dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 20px}
+.setc-box{min-width:0;padding:17px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.setc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.setc-field input,.setc-field select,.setc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--ink,#0f172a);font:inherit}
+@media(max-width:760px){.setc-dual{grid-template-columns:minmax(0,1fr)}.setc-step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="setc-shell">
+  <div class="breadcrumb"><a href="/">Self-Employed Tax Calculator</a> / <span>Disclaimer</span></div>
+  <span class="setc-badge">Non-CPA Boundary</span>
+  <h1>Disclaimer &amp; Official Filing Separation</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <div class="setc-dual">
+    <div class="setc-box">
+      <h3>Educational Projection Only</h3>
+      <p>Quarterly 1040-ES figures, Schedule SE adjustments, UK Class 4 NIC, and Canadian CPP projections illustrate baseline statutory mechanics. Complex deductions (home office depreciation, Section 179, S-Corp salaries, or VAT/GST) require review by a qualified tax practitioner.</p>
+    </div>
+    <div class="setc-box">
+      <h3>Independent Entity &amp; Non-Affiliation</h3>
+      <p>Operated independently by Akshay Pimple. <strong>Not affiliated with, endorsed by, or sponsored by the IRS, HMRC, CRA, ATO, QuickBooks, Xero, FreshBooks, or Google</strong>.</p>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

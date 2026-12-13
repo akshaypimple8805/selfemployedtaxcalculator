@@ -55,57 +55,59 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Tax Calculator</a> / <span>Contact Us</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Contact Us &amp; Tax Engine Feedback</h1>
-      <p><em>Last updated: December 12, 2026</em></p>
-      <p>Spotted an updated state bracket, translation nuance, or UI bug? Email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> directly or prepare an email locally using the interactive form below. We provide Worldwide remote support with a 24 to 48 hour response SLA. Do not submit Social Security numbers, Tax IDs, or personal tax return documents.</p>
+<style>
+.setc-shell{padding-block:8px 18px}
+.setc-badge{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.setc-steps{display:flex;flex-direction:column;gap:12px;margin:16px 0 22px}
+.setc-step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:15px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-num{width:44px;height:44px;border-radius:10px;background:var(--primary,#0f766e);color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.setc-step h3{margin:0 0 4px;font-size:1rem;color:var(--ink,#0f172a)}
+.setc-step p{margin:0;color:var(--muted,#475569);font-size:.91rem}
+.setc-dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 20px}
+.setc-box{min-width:0;padding:17px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.setc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.setc-field input,.setc-field select,.setc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--ink,#0f172a);font:inherit}
+@media(max-width:760px){.setc-dual{grid-template-columns:minmax(0,1fr)}.setc-step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="setc-shell">
+  <div class="breadcrumb"><a href="/">Self-Employed Tax Calculator</a> / <span>Contact Us</span></div>
+  <span class="setc-badge">Contractor Rate &amp; Bug Support</span>
+  <h1>Contact the Maintainer Desk</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Spot a state bracket tweak, Class 4 NIC adjustment, or wording suggestion in any of our 72 supported languages? Prepare a local email below or reach <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> directly.</p>
 
+  <div class="setc-dual">
+    <div class="setc-box">
+      <h3>Send Estimator Feedback</h3>
       <form id="contact-form">
-        <div class="field">
-          <label for="cf-name">Your Name</label>
-          <input id="cf-name" type="text" required placeholder="Enter your name">
-        </div>
-        <div class="field">
-          <label for="cf-email">Your Email</label>
-          <input id="cf-email" type="email" required placeholder="you@example.com">
-        </div>
-        <div class="field">
+        <div class="setc-field"><label for="cf-name">Your Name</label><input id="cf-name" type="text" required placeholder="Enter name"></div>
+        <div class="setc-field"><label for="cf-email">Reply Email</label><input id="cf-email" type="email" required placeholder="you@example.com"></div>
+        <div class="setc-field">
           <label for="cf-topic">Topic</label>
           <select id="cf-topic">
-            <option value="Tax Bracket or Formula Question">Tax Bracket or Formula Question</option>
-            <option value="Bug Report">Bug Report</option>
-            <option value="72-Language Translation Feedback">72-Language Translation Feedback</option>
-            <option value="General Inquiry">General Inquiry</option>
+            <option value="1099 / Schedule SE Math Note">1099 / Schedule SE Math Note</option>
+            <option value="UK / CA / AU Self-Employed Preset">UK / CA / AU Self-Employed Preset</option>
+            <option value="Quarterly Dates or UI Feedback">Quarterly Dates or UI Feedback</option>
+            <option value="Translation Improvement">Translation Improvement</option>
           </select>
         </div>
-        <div class="field">
-          <label for="cf-msg">Message</label>
-          <textarea id="cf-msg" required placeholder="Describe your feedback, browser, or calculation scenario (never include SSNs or private return files)..."></textarea>
-        </div>
-        <div>
-          <button type="submit" class="btn-primary">Prepare Email Locally</button>
-        </div>
-        <div id="cf-status" hidden role="status"></div>
+        <div class="setc-field"><label for="cf-msg">Details</label><textarea id="cf-msg" rows="4" required placeholder="Include region, revenue test number, and browser details (no SSNs or EINs)..."></textarea></div>
+        <button type="submit" class="btn-primary">Validate &amp; Prepare Feedback</button>
+        <div id="cf-status" class="form-status" style="margin-top:10px"></div>
       </form>
+    </div>
 
-      <div class="trust-strip" style="margin-top:20px">
-        <div class="trust-item">
-          <h3>Direct Support Email</h3>
-          <p><a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a></p>
-        </div>
-        <div class="trust-item">
-          <h3>Worldwide Support SLA</h3>
-          <p>Remote worldwide assistance within 24 to 48 hours</p>
-        </div>
-        <div class="trust-item">
-          <h3>Maintainer</h3>
-          <p><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
-        </div>
-      </div>
-    </section>
+    <aside class="setc-box">
+      <h3>Checklist Before Submitting</h3>
+      <p><strong>1. Business Expenses Input:</strong> Verify deductible expenses were entered before comparing Schedule C net profit.</p>
+      <p><strong>2. Filing Status Preset:</strong> Single, Married Filing Jointly, and Head of Household change standard deductions and QBI phaseouts.</p>
+      <p><strong>3. Confidentiality Notice:</strong> Keep real EINs, UTR numbers, and client invoices out of messages.</p>
+      <hr style="border:none;border-top:1px solid var(--border,#dce3ef);margin:14px 0">
+      <p><strong>Email:</strong> <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a><br><strong>SLA:</strong> 24 to 48 hour Worldwide remote support<br><strong>Maintainer:</strong> <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a></p>
+    </aside>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

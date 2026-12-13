@@ -55,27 +55,43 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Tax Calculator</a> / <span>Privacy Policy</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 12, 2026 &bull; Last updated: December 12, 2026</em></p>
-      <p><strong>SelfEmployedTaxCalculator</strong> (<code>https://selfemployedtaxcalculator.maharashtraboardsolutions.net/</code>) is built to protect your financial privacy. This Privacy Policy explains how local browser tax calculations, browser storage, and third-party advertising technologies operate when you visit our pages.</p>
+<style>
+.setc-shell{padding-block:8px 18px}
+.setc-badge{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.setc-steps{display:flex;flex-direction:column;gap:12px;margin:16px 0 22px}
+.setc-step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:15px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-num{width:44px;height:44px;border-radius:10px;background:var(--primary,#0f766e);color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.setc-step h3{margin:0 0 4px;font-size:1rem;color:var(--ink,#0f172a)}
+.setc-step p{margin:0;color:var(--muted,#475569);font-size:.91rem}
+.setc-dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 20px}
+.setc-box{min-width:0;padding:17px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.setc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.setc-field input,.setc-field select,.setc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--ink,#0f172a);font:inherit}
+@media(max-width:760px){.setc-dual{grid-template-columns:minmax(0,1fr)}.setc-step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="setc-shell">
+  <div class="breadcrumb"><a href="/">Self-Employed Tax Calculator</a> / <span>Privacy Policy</span></div>
+  <span class="setc-badge">Local Worksheet Privacy</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Your freelance revenue, deductible business costs, and quarterly tax scenarios on <strong>Self-Employed Tax Calculator</strong> stay strictly inside local browser memory.</p>
 
-      <h2>1. Zero Server Transmission of Income or Tax Figures</h2>
-      <p>Every gross revenue amount, Schedule C expense, W-2 wage, mileage log, and filing selection entered into our calculators runs strictly inside your browser using local JavaScript. We do not maintain a backend database, require user accounts, or transmit, store, or log your financial inputs on any server. Only your Light/Dark theme selection (<code>setc_theme</code>) is saved locally inside browser <code>localStorage</code>.</p>
-
-      <h2>2. Google AdSense &amp; Partner Sites Disclosure</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites on the internet.</li>
-        <li>Learn how Google uses data when you visit partners' sites or apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>You may opt out of personalized advertising anytime by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR, CCPA &amp; COPPA Compliance</h2>
-      <p>In accordance with GDPR (EEA/UK) and CCPA/CPRA (California), we do not sell personal information, and visitors may request access or deletion of any direct support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. Consistent with COPPA, this financial utility is not directed toward children under 13, and we do not knowingly collect personal registration information from minors.</p>
-    </section>
+  <div class="setc-steps">
+    <div class="setc-step">
+      <div class="setc-num">1</div>
+      <div><h3>Zero Revenue or Write-Off Collection</h3><p>Every tax slider, country preset, and Schedule SE estimate runs on your own CPU without posting income or expenses to any server or analytics database.</p></div>
+    </div>
+    <div class="setc-step">
+      <div class="setc-num">2</div>
+      <div><h3>AdSense Cookies &amp; Google Partner Sites</h3><p>Google AdSense and third-party vendors serve ads using cookies based on prior web visits. Inspect how Google handles partner sites at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and manage ad preferences at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p></div>
+    </div>
+    <div class="setc-step">
+      <div class="setc-num">3</div>
+      <div><h3>GDPR, CCPA / CPRA &amp; COPPA Safeguards</h3><p>We never sell visitor data. EEA/UK residents retain GDPR erasure control over voluntary emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>, California visitors retain full CCPA non-sale protection, and the estimator is not aimed at minors under 13 (COPPA).</p></div>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

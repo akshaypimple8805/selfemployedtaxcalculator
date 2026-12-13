@@ -55,29 +55,56 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Tax Calculator</a> / <span>About Us</span></div>
-    </section>
-    <section class="section-card">
-      <h1>About Us | SelfEmployedTaxCalculator</h1>
-      <p><em>Last updated: December 12, 2026</em></p>
-      <p><strong>SelfEmployedTaxCalculator</strong> (<code>https://selfemployedtaxcalculator.maharashtraboardsolutions.net/</code>) is developed and maintained by <strong>Akshay Pimple</strong>, an independent software developer building fast, private browser utilities for freelancers, sole proprietors, gig drivers, and consultants worldwide. Many online tax calculators hide behind email lead walls, omit state taxes, skip W-2 Social Security cap coordination, or send sensitive income figures to remote analytics servers. This project was built to solve every one of those flaws in a clean, zero-dependency static web suite.</p>
+<style>
+.setc-shell{padding-block:8px 18px}
+.setc-badge{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.setc-steps{display:flex;flex-direction:column;gap:12px;margin:16px 0 22px}
+.setc-step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:15px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-num{width:44px;height:44px;border-radius:10px;background:var(--primary,#0f766e);color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.setc-step h3{margin:0 0 4px;font-size:1rem;color:var(--ink,#0f172a)}
+.setc-step p{margin:0;color:var(--muted,#475569);font-size:.91rem}
+.setc-dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 20px}
+.setc-box{min-width:0;padding:17px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--card,#fff)}
+.setc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.setc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.setc-field input,.setc-field select,.setc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--ink,#0f172a);font:inherit}
+@media(max-width:760px){.setc-dual{grid-template-columns:minmax(0,1fr)}.setc-step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="setc-shell">
+  <div class="breadcrumb"><a href="/">Self-Employed Tax Calculator</a> / <span>About Us</span></div>
+  <span class="setc-badge">Schedule SE &amp; Freelance Engine</span>
+  <h1>Engineering Behind Our Independent Contractor Tax Workbench</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Sole proprietors, 1099 freelancers, and UK self-assessment earners face double payroll taxes that salaried employees never calculate by hand. <strong>Self-Employed Tax Calculator</strong> (<code>https://selfemployedtaxcalculator.maharashtraboardsolutions.net/</code>) was built by <strong>Akshay Pimple</strong> so solo earners can test deductions, quarterly installments, and net take-home cash instantaneously inside their browser.</p>
 
-      <h2>1. Authoritative Tax Verification Methodology</h2>
-      <p>Every calculation inside our open client-side engine (<code>tax-engine.js</code>) is cross-checked against published tax authority formulas and automated unit tests prior to deployment:</p>
-      <ul>
-        <li><strong>United States (IRS 2026):</strong> Modeled against IRS Publication 334, Schedule SE (92.35% net earnings factor, 12.4% Social Security capped at $184,500 combined with W-2 wages, 2.9% Medicare plus 0.9% Additional Medicare), 2026 standard deductions ($16,100 Single / $32,200 MFJ / $24,150 HoH), 2026 seven-tier federal brackets, Section 199A 20% QBI deduction phase-outs, all 50 US states plus DC, Form 1040-ES Safe Harbor rules, and dual 2026 IRS business mileage rates ($0.725/mi H1 under Notice 2026-10 and $0.76/mi H2 under Announcement 2026-11).</li>
-        <li><strong>United Kingdom (HMRC 2026/27):</strong> Models the &pound;12,570 Personal Allowance (including the &pound;1-per-&pound;2 taper between &pound;100,000 and &pound;125,140), 20%/40%/45% Income Tax bands, and Class 4 National Insurance (6% from &pound;12,570 to &pound;50,270 and 2% above).</li>
-        <li><strong>Canada (CRA 2026):</strong> Incorporates the 14% lowest federal bracket, Basic Personal Amount taper ($16,452 to $14,829), 2026 self-employed CPP at 11.90% ($3,500 exemption up to $74,600 YMPE, $8,460.90 cap) with 50% deduction and 50% credit, plus all 13 provincial and territorial schedules.</li>
-        <li><strong>Australia (ATO 2026-27):</strong> Applies updated resident tax rates (0% up to A$18,200, 15%, 30%, 37%, and 45%) alongside the 2% Medicare Levy with low-income shade-in.</li>
-      </ul>
+  <h2>Three Calculation Stages Inside Every Quote</h2>
+  <div class="setc-steps">
+    <div class="setc-step">
+      <div class="setc-num">A</div>
+      <div><h3>Net Business Profit &amp; Statutory Base Factor</h3><p>Business expenses are subtracted from gross 1099/freelance revenue first, then multiplied by statutory net-earnings rules (such as the IRS <code>92.35%</code> Schedule SE multiplier) before computing self-employment contributions.</p></div>
+    </div>
+    <div class="setc-step">
+      <div class="setc-num">B</div>
+      <div><h3>Deduction Offset &amp; QBI Relief</h3><p>Half of calculated self-employment tax adjusts gross income alongside your filing status standard deduction and Section 199A QBI logic to isolate taxable ordinary income cleanly.</p></div>
+    </div>
+    <div class="setc-step">
+      <div class="setc-num">C</div>
+      <div><h3>Quarterly Payment Schedule Alignment</h3><p>Annual tax obligations split straight into calendar-verified quarterly installment targets (or UK January/July payments on account) with zero data written to external servers.</p></div>
+    </div>
+  </div>
 
-      <h2>2. Zero Server Logging &amp; Disclosure</h2>
-      <p>All numbers you type remain inside your browser's local memory and never touch a database or backend endpoint. The site is free to use and may display clearly labeled advertisements via Google AdSense to fund hosting and annual tax-schedule maintenance without paywalls or mandatory registration. Editorial notices, rate revisions, and bug corrections are logged immediately when tax agencies issue mid-year updates.</p>
-
-      <h2>3. Worldwide Remote Support</h2>
-      <p>We provide worldwide remote support for bug reports, state or provincial rate corrections, and 72-language translation improvements. Reach us at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or use the interactive <a href="/contact/">Contact Us</a> page (24 to 48 hour response SLA). Connect with Akshay Pimple via <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, or <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+  <div class="setc-dual">
+    <div class="setc-box">
+      <h3>Accuracy Limits &amp; Free Access</h3>
+      <p>Rates follow published 2026 statutory schedules across US, UK, Canada, and Australia presets. Because state local levies, S-Corp elections, and business write-offs vary, always confirm filings with a certified tax advisor. Free operation is supported solely through Google AdSense ads.</p>
+    </div>
+    <div class="setc-box">
+      <h3>Maintainer &amp; Worldwide Support</h3>
+      <p>Questions or rate corrections? Write via <a href="/contact/">Contact Us</a> or <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h Worldwide remote response).</p>
+      <p style="margin-bottom:0"><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a></p>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
