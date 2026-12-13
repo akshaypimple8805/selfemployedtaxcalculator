@@ -111,7 +111,7 @@
         <a href="/mn/" class="active" aria-current="page">Татварын тоолол</a>
         <a href="/quarterly-tax-calculator/">Цэвэрлэх 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">Хасагдлыг болон Машины машны хэмжээ</a>
-        <a href="/1099-vs-w2-calculator/">1099 үүсгэлтэд хэвлэлт vs W-2 үүсгэлтэд хэвлэлт</a>
+        <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>
         <a href="#tax-guide">Татварын санал</a>
         <a href="/contact/">Холбогдох</a>
       </nav>
@@ -138,7 +138,7 @@
       <a href="/mn/" class="micro-pill active" aria-current="page">1099 &amp; SE Татвар</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">Цэвэрлэх 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">Хасагдлыг болон Машины машны хэмжээ</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 ба W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 vs W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">ИС 2026</button>
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">$30k татаж ажиллах</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">$50k фрилансер</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">$100k шилжүүлэгч</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100к + $150к W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85,000 чист орлогын төлбөрт S-Corp сайжруулгаар ~$46,750 зөвлөх W-2 цалин FICA-г ~$4,857/он (~$2,357 чист хэмжээнд ~$2,500 цалин/1120-S төлбөртэй) хэмжээнд хэвлэн боломжтой.</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Тайлбарын хуулж авах</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Үндсэн өөрийн ажлын орлогын дүн</td><td class="num">$100,000</td></tr>
+              <tr><td>Бизнес тратт</td><td class="num">-$15,000</td></tr>
+              <tr><td>Бизнес чист нара</td><td class="num">$85,000</td></tr>
+              <tr><td>Татварлах SE дүн (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Социалд хамгаалах төлбөр (12.4% $184,500 хүртэл)</td><td class="num">$9,734</td></tr>
+              <tr><td>Медээний төлбөр (2.9% + 0.9% нэмэлт)</td><td class="num">$2,276</td></tr>
+              <tr><td>SE төлбөрийн нэг хэсгийн татвар хаягдлага</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI татвар хаягдлага (Sec. 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Федерал орлогын татвар (1099 хэсэг)</td><td class="num">$5,790</td></tr>
+              <tr><td>Орон нутгийн орлогын татвар (КАНА)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Нийт үл мэдээлэлтэй татвар</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Хүлээж авах чист нара</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Бүслэндээг үүсгэж, Акшай Пимплээр шалгагдсан IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, ба ATO 2026-27 хувилбарууд дээр. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Зохиогч &amp; шалгагч:</strong> Бүслэндээг үүсгэж, Акшай Пимплээр шалгагдсан IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, ба ATO 2026-27 хувилбарууд дээр. Биднийг харьцуулж <a href="/about/">Эд about &amp; Формула Методологи</a> хавтас орчин үеийн тохиргоог ашиглах ёстой: <a href="/quarterly-tax-calculator/">Цэвэрлэх 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Хасагдлыг болон Машины машны хэмжээ</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>2026 он SelfEmployedTaxCalculator болон 1099-NEC, 1099-K татварын хөтөлбөр (Формулууд, татварын хэмжээ, ажиллалтай жишээ)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Хэрэглээч, 1099 төлбөрийн татварыг 2026 онд хэрхэн тооцоолох (АШ, ХХ, КАНА, АВСТРАЛИ)</h2>
+      <p>Үүнийгээр ажиллаж байгаа хүмүүсийн татварыг дүгнээнд тооцоолох нь цалингийн төлбөртэй ашигтай Социал ХүмүүнийҮйлчилгээ, Медикэр татварыг progressive federal болон state income tax brackets-аас тусгаж харах юм. Өмнөх онлайн хэрэгслүүд 92.35% Schedule SE adjustment-ыг алгасah, 20% Section 199A QBI deduction-ыг уншиж өгөхгүй, эсвэл W-2 цалин аваж байгаа бол Social Security татварыг хоёр удаа төлөхөөр боловсруулж байна. Дараах нь 2026 оны тооцооны бүтэн framework юу болохыг илэрхийлнэ.</p>
 
       <h2>$30,000-д $4,590, $50,000-д $7,650, $100,000-д $15,300.</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Нэгэн хүн төлөх болон zero-income-tax state-тэй 2026 standard deduction ($16,100) болон 20% QBI deduction-ыг ашиглаж байгаа бол, $30,000 net profit дээр 17.27% ($5,181), $50,000 net profit дээр 19.46% ($9,732), $100,000 net profit дээр 22.36% ($22,365) дүнтэй federal plus self-employment tax үүснэ. California эсвэл New York state income tax нэмэгдэж байвал тотголийн татвар 3% ees 7% хүртэл нэмэгдэнэ.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 чист налгаа (Нэгэн, 0% дэлгэрэнгүй)</h3><p>SE tax $4,239 (14.13%), $2,119 хоёр үнэнгийн SE хугацаагийн бууцлал, $2,356 QBI хугацаагийн бууцлал. Дадлагагийн түгээмэл орчин $9,424, 942 долларгийн орчин үгийн орчин үгийн дандал, 5,181 орчин үгийн орчин үгийн дандал ($1,295гийн хоёр цагаар).</p></div>
+        <div class="eave-box"><h3>$50,000 чист налгаа (Нэгэн, 0% дэлгэрэнгүй)</h3><p>SE tax $7,065, $3,532 хоёр үнэнгийн SE хугацаагийн бууцлал, QBI-ын $6,074 хугацаагийн бууцлал. $16,100гийн стандарт хугацаагийн бууцлал дараа, $24,294 10% ба 12%гийн орчин үгийн орчин үгийн дандал 2,667 долларгийн орчин үгийн дандал ба 9,732 орчин үгийн орчин үгийн дандал ($2,433гийн хоёр цагаар).</p></div>
+        <div class="eave-box"><h3>$100,000 чист налгаа (Нэгэн, 0% дэлгэрэнгүй)</h3><p>SE tax $14,130 ($7,065 хоёр үнэнгийн SE хугацаагийн бууцлал), QBI $15,367гийн хугацаагийн бууцлал, дадлагагийн түгээмэл орчин $61,468. Орчин үгийн дандал $8,235, 22,365 орчин үгийн орчин үгийн дандал (22.36% үнэн орчин үгийн төлбөр, 5,591гийн хоёр цагаар).</p></div>
+        <div class="eave-box"><h3>$400 гаргах хязгаар vs. 1099 хязгаар</h3><p>Үндсэнний Schedule SE дансаар нь $400-ын эхлэлттэй хэв маяг үүсгэхэд дамжуулан, 1099-NEC, 1099-MISC, эсвэл 1099-K оролдогүй боловсролын DoorDash, Uber, Etsy, Upwork, эсвэл Airbnb-ээс гарахын тул ярьдаг. Өнгөрсөн үнэнийг Schedule Cгийн үйлдвэрлэлтэдээс гаднаар $400-ын төслийн төсөлд хэв маяг үүсгэхгүй.</p></div>
       </div>
 
       <h2>15.3% SE Rate-ы 14.13% Effective Rate-ыг Net Profit-ын дээдлэгт тэнцүү байна.</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>УС-ын өөрийнхөө өөрчилөгдлийн дансаар 15.3% (12.4% Сэтгэлийн хувийн 12.4% эсвэл 2.9% Медиг) гэж тооцохыг хүсч байна. Сэдэвт Schedule SE-гээр 15.3% нь бизнесын үнэн орлогоын 92.35% дээрээгээрээ тооцохыг хүсч байна. 0.153 * 0.9235 = 0.1412955 гэж тооцохыг хүсч байна, түүнийгөөс өөрчилөгдлийн орлогоын Schedule Cгийн үнэн үнэнийгээс 14.13% хүртэл Сэтгэлийн хувийн үнэгийн цэнгүй орлогоор дамжуулан.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Сtep 1 (Net Earnings): SE Base = Net Profit * 0.9235 (эсрэг Net Profit &gt;= $400 дараа)</code><br>
+        <code>Сtep 2 (Social Security 12.4%): SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
+        <code>Сtep 3 (Medicare 2.9% + 0.9%): Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
+        <code>Сtep 4 (Half-SE Adjustment): Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>ИРС үндэслэн 100% үүсгэхээс 92.35% үүсгэх гэж байна. Традиционные W-2 employees не платят доходный налог или FICA на 7.65% налоговый взнос, который работодатель платит от их имени. Үйлчлэгчдийн SE таксийн тооцоололд 7.65% хөнгөлөлт (100% - 7.65% = 92.35%) өгөх боломжтой болон үр дүнгээрх SE таксийн халбыг дээд хэсэгт хасаж болох нь үйлчлэгчдийн төлбөрт W-2 төлбөртэй тэнцүү байдлыг хангаж байна.</p>
 
       <h2>2026 онд Федерал орлогын татварын талбарууд, W-2 харилцаа болон 20% QBI хэмжээндээс хасагдсан хэмжээ</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Төдийн хуулийн дансны орчин үеийн 2026 оны 10%-ас 37% хүртэлх өнгөрсөн багтах цэсгийн дагуу, 2026 оны стандарт хуулийн дагуу ($16,100 эх сурвалж, $32,200 эх сурвалж эсвэл эх сурвалж эсвэл $24,150 эх сурвалж) ашиглан ашиглагддаг. Хэрэглэгчийн бизнесийн ихэвчлэн Schedule C бизнесийн нөөцлөгдөлдээс 20% хүртэлх нөөцлөгдөлд оролдогүй байдлын оролдогүй бизнесийн нөөцлөгдөл оролдог.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 онд татварын хэмжээ</th>
+              <th>Нэгэн (Үндсэн дэмжигч: $16,100)</th>
+              <th>Гүйцэтгэж нэгэнтэй ($32,200)</th>
+              <th>Гэр бүлийн дэлгэрэнгүй ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
             <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 цалин $184,500 сөцлийн хязгаарлалтаар хэрхэн харилцаж байгааг</h3>
+      <p>Олон консультант болон gig ажилч W-2 өдөр ажлаар хослогдоод 1099-NEC төслүүдээр ажиллаж байна. 2026 онд IRS-ийн Социал Сэклийн дүнгийн хязгаар $184,500 байна, энэ нь W-2 болон өөрийн өмнөх орлогын нэгдсэн дүнг хамаална. $150,000 W-2 цалин болон $100,000 1099-NEC нийтлэл орлогоор $34,500 12.4% Социал Сэклийн ($4,278), 2.9% Медикерийн ($2,678) болон 0.9% Нэмэлт Медикерийн ($381) агууллалтай болж, нийт $7,337 өөрийн өмнөх ажлын татвар гарч ирээдэг, $14,130-с буугаarai.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI дэмжлэг (Section 199A) хязгаарлууд</h3>
+      <p>199A хэсгийн QBI (Өөрийн өмнөх бизнесийн орлогын) татварын хэмжээн Schedule C бизнесийн нийтлэл орлогын 20%-ыг (өөрийн өмнөх ажлын татварын хalf, Solo 401(k), өөрийн өмнөх ажлын эмчлэхийн хамгаалалтын дараа) эсвэл QBI-йн өмнөх татварлах орлогын 20%-ыг хамгийн бага байдлаар хямсүүлнэ. Татварлах орлогын дүнгээр $201,775 (Single/HoH) болон $403,500 (MFJ)-тэй доош 20% QBI бүгдээрээ гарч ирээдэг.</p>
 
       <h2>Эд 25% хэв маягад хүчирхэнд оролдогүй хүмүүс болон өөрчлөлттэй ажилладаг хүмүүс хэрхэн төлөөлөгддог вэ?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Эрүүл мэндийн 25% хувилбарыг хэрэглэнэ үү, хүн төрөлхтнийг ашиглахын тулд хэрэгсэлт хүний 50000-100000 долларгийн орлого болон Schedule C хувилбараасаа хялбар хадгалахын тулд. $85000 орлого болон Калифорний дээрх нийт дандалт нь $21158 (24.9%) гэж тооцдог, үнэн орчин үеийн 9%+ дандалтын орчин үеийн эрэлхүүн 30-35% хүртэл байдаг.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18%-22% тохируулна уу:</strong> $45,000-аас хэтрэхгүй нийтийн өсвөлтэй тасалгад ажиллаж байгаа, эсвэл өмнөх татваргүй штэт (TX, FL, WA, NV, TN, SD, WY, AK, NH) дээр ажиллаж байгаа, эсвэл өргөн машгийн дэмжлэгтэй харилцагч.</li>
+        <li><strong>25%-28% тохируулна уу:</strong> $60,000-$120,000 орлогын бүтэн freelancer-үүд (CO, IL, NC, PA, AZ, GA штэт).</li>
+        <li><strong>30%-35% тохируулна уу:</strong> $130,000-аас дээш нийтийн өсвөлтэй харилцагч, эсвэл CA, NY, NJ, OR, MN, DC дээр амьдарч байгаа, эсвэл дээш W-2 цалин дээр 1099 орлогын нэмэлт авагч.</li>
       </ul>
 
       <h2>S-Corp Сэвлэлт vs. Хүндийн үйлчлүүлэгчийн LLC: Хэрэв хэрэгжүүлэлт (incorporation) татварыг хэрхэн хадгалдаг вэ?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS Form 2553-ээр S-Corporation тогтмолын төлөвлөгөөд оролдог, үндсэн орчин үеийн нийт оролдог $75000-90000 доллар үүсгэхэд нийт оролдог төсөлний дамжуудыг хасах боломжтой. $184500 доторх оролдог 14.13% SE дандалтыг төсөлдогүй, S-Corp нь тодорхойлолттой W-2 Officer salary (FICA ашиглагддаг) ба FICA хасах орчин үеийн owner distributions хувааж авагддаг.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Нийт өсвөл (Нэгэн, 0% Штэт)</th>
+              <th>Нэгэн хүн SE салбарт төлбөр</th>
+              <th>Федерал орлогын татвар</th>
+              <th>Нэгдсэн татвар (Эвд %)</th>
+              <th>Тодорхой S-Corp хэмжээ ($2.5k төлбөрт)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Шилжүүлэхгүй (төлбөр хэмжээ ашигтай)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Шилжүүлэхгүй ($0 нийтийн өсвөл)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/ж ($55,000 W-2 цалин)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/ж ($82,500 W-2 цалин)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/ж ($137,500 W-2 цалин)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Ажилчинд төлөх пакет болон харилцагчийн өдрийн үнэгээг хослолт ашиглан хараарай: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Он 1040-ES Хугацааны Төрийн Татварын Хугацааны Чиг Хугацаа &amp; Аюулгүй Байдлын Зөвшөөрлүүд</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Харилцагчид Form 1099 төлбөрүүдээс аялал болон FICA салбарыг уухгүй боловч, IRS таныг Form 1040-ES ашиглан дөрөвдүгээр сарын цэвэрлэлийн төлбөр хийх шаардлагатай болдог. Үлдэгдэл $1,000-ээс дээш байвал Safe Harbor tulgaар 2026 оны салбарын 90% эсвэл 2025 оны нийт салбарын 100% ($150k AGI-ээс дээш байвал 110%) төлөж хөрөнгийн хэмжээг өмнө нь заавал төлөхийг анхаарна уу.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Сэдэв</th>
+              <th>Орлогын хөдөлгөөн</th>
+              <th>Form 1040-ES хүргэх огноо</th>
+              <th>IRS онлайн төлбөрийн хэлбэрууд</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026 оны 1 дугаар сар 1 - 3 дугаар сар 31</td><td>2026 оны 4 дугаар сар 15</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026 оны 4 дугаар сар 1 - 5 дугаар сар 31</td><td>2026 оны 6 дугаар сар 15</td><td>IRS Direct Pay, EFTPS, карт/валлет</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026 оны 6 дугаар сар 1 - 8 дугаар сар 31</td><td>2026 оны 9 дугаар сар 15</td><td>ИРС Дэди Пэй, EFTPS, Форм 1040-ES хувилбаа</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026 оны 9 дугаар сар 1 - 12 дугаар сар 31</td><td>2027 оны 1 дугаар сар 15</td><td>2026 оны бүлгийг 2027 оны 2 дугаар сар 1-нд хүргэж төлөх</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS цэвэрлэлийн цагаа тэнцүү биш: Q2 4-6 сар, Q3 6-8 сар. W-2 ууraaltsaa хасаж тодорхой хэсэгт төлбөрийг тооцоолоно уу: <a href="/quarterly-tax-calculator/">Цэвэрлэх 1040-ES</a></p>
 
       <h2>Schedule C дээд зарцуулгууд &amp; 2026 IRS стандартын машны хэмжээ</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Schedule C бизнесийн $1,000 хэмжээний зардал 14.13% хэмжээний SE салбар болон өмнөх болон дундын аялал салбарыг хэмнэж, хэдийгээр $240-$420 хүртэлх цэвэр салбарыг хадгална. 2026 онд IRS машгийн үнэ $0.725/мил (H1 Jan-Jun) болон $0.76/мил (H2 Jul-Dec) байна.</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Хослол 2026 авчирсан дундаж:</strong> 4,000 миль (H1 $2,900) болон 4,000 миль (H2 $3,040) хөдөлгөөнөөр $5,940 Schedule C төлбөр үүсгэнэ.</li>
+        <li><strong>Эргэн байр ($5/кв.фут):</strong> 300 кв.фут хүртэлх байрлалд $1,500 хүртэлх төлбөр үүсгэнэ.</li>
+        <li><strong>Эрүүл мэндний сагсанчлал &amp; Solo 401(k):</strong> Тусгайлан төлбөр төлөх боломжтой болон Solo 401(k) эсвэл SEP IRA төлбөр AGI-ийг хэтрүүлнэ.</li>
+        <li><strong>Үйлдвэрлэлийн хэрэгсэл, программчлэл болон хэрэгслийн төлбөрүүд:</strong> Ноутбук, боловсруулах үйлчилгээ, Stripe/PayPal өргөлт төлбөрүүд болон хариуцлагааны сагсангуудыг Schedule C-д шууд хааж болно.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Өөрийн зөв боловсруулах төлбөр болон H1/H2 машны хуваарьыг тусгай хэрэглээгээр шалгаарай: <a href="/self-employed-deductions-calculator/">Хасагдлыг болон Машины машны хэмжээ</a></p>
 
       <h2>Хэлэлцэх ажиллаж буй хүний татварын дүрэм: АМД vs Хүн төрөл (HMRC), Канада (CRA) &amp; Австрали (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Өөрийн ажлын tulgaд суурилсан tulgaд ялгаатай байна, тиймээс бидний calculator-д HMRC (UK), CRA (Canada), болон ATO (Australia) тусгай табуудтай US IRS 2026 tulgaд нэмэлтэй байна.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Юрисдикц (2026-27)</th>
+              <th>Төлбөргүй хязгаар / BPA</th>
+              <th>Өөрийн ажлын сэтгэл / эмчлэхийн tulga</th>
+              <th>Ажилласан tulgaд tulgaд болон tulgaд</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Аймгийн Улс (IRS 2026)</strong></td><td>$16,100 стандарт хагалаа (Нэгэн) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 үлдвэрлэлт (0% аймагийн дан): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>Үнэтнийгдсан Улс (HMRC 2026/27)</strong></td><td>£12,570 хүн амын зөвшөөрөл (£100к-с дээш хэмжээнд хэмнэж байна)</td><td>4-р ангийн NIC: 6% (£12,570 до £50,270) + 2% над 50,270</td><td>£60,000 profit: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Федерал БПА (14% хамгийн дээд талбай)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Австралия (ATO 2026-27)</strong></td><td>A$18,200 Нэгжлэгчлэгчийн хүрээлэн (Stage 3 rates)</td><td>2.0% Медикэлийн хүслэг (A$27,222-ээс өмнөх)</td><td>A$100,000 орчин үеийн орлого: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Гиг эхлэлтийн татварын тусгай tulbar (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Хэв маягаар түгээмэл оролдогч оролдог (Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), эсвэл Form 1099-MISC), ангиллын оролдогч оролдог нь annual net profit $400-ээс их бол Schedule C-д орж болно.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Хүлээн авагчийн эсвэл хүлээн авагчийн ажил (Uber, Lyft, DoorDash, Instacart):</strong> Schedule C-д төлөөлөгдөхөөрөөр платформгийн үнэгийн бүхэл тоотогтунгад нэмэгдүүлэхүүдээс гадна үнэнүүдээс гадна ашиглагдсан мобил үйлчилгээний үнэнийг хасах.</li>
+        <li><strong>Электрон засах эсвэл үүсгэхч (Etsy, Shopify, YouTube, Upwork):</strong> Үйл ажиллагааны үнэ, почта, орчин үүсгэх, даftar орчин, програм хангамжийн хувилбара, эсвэл кино эсвэл студийн орчин үүсгэх үнэгүүдээс гадна хасах.</li>
+        <li><strong>Үнэн үйлчилгээний орчин (Airbnb, VRBO):</strong> Эсвэл гадна орчин үеийн орчин үеийн оролдогч оролдоггүй үйлчилгээг Schedule E-д орж болно, үнэн газар үйлчилгээг ашиглах нь Schedule C-д орж болно.</li>
       </ul>
     </article>
 

@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Em lucro líquido de $85.000, uma eleição S-Corp com um salário W-2 razoável de ~$46.750 poderia reduzir FICA em ~$4.857/ano (~$2.357 líquido após ~$2.500 custo de folha/1120-S)</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Copiar Resumo</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Revenue Bruto do Autônomo</td><td class="num">$100,000</td></tr>
+              <tr><td>Despesas Empresariais</td><td class="num">-$15,000</td></tr>
+              <tr><td>Lucro Líquido do Negócio</td><td class="num">$85,000</td></tr>
+              <tr><td>Base Tributável SE (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Imposto de Segurança Social (12,4% até $184.500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Imposto de Medicare (2,9% + 0,9% Adicional)</td><td class="num">$2,276</td></tr>
+              <tr><td>Dedução de Metade do Imposto SE</td><td class="num">-$6,005</td></tr>
+              <tr><td>Dedução QBI de 20% (Seção 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Imposto de Renda Federal (Porção 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>Imposto de Renda Estadual (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Imposto Total Estimado</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Lucro Líquido Líquido</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Criado e verificado por Akshay Pimple com base na Publicação 334 do IRS, Schedule SE, Formulário 1040-ES, Aviso 2026-10, Anúncio 2026-11, HMRC 2026/27, CRA 2026 e ATO 2026-27. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Autor &amp; Verificação:</strong> Criado e verificado por Akshay Pimple com base na Publicação 334 do IRS, Schedule SE, Formulário 1040-ES, Aviso 2026-10, Anúncio 2026-11, HMRC 2026/27, CRA 2026 e ATO 2026-27. Veja nosso <a href="/about/">Sobre e Metodologia da Fórmula</a> página ou abra calculadoras dedicadas: <a href="/quarterly-tax-calculator/">1040-ES Trimestral</a>, <a href="/self-employed-deductions-calculator/">Deduções &amp; Milhagem</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Guia Completo de Impostos 2026 para Autônomos e 1099 (Fórmulas, Quadros e Exemplos Práticos)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Como calcular impostos de Autônomo &amp; 1099 em 2026 (EUA, Reino Unido, CA &amp; AU)</h2>
+      <p>Estimando impostos de autônomos com precisão significa separar os impostos equivalentes à folha de pagamento de Seguro Social e Medicare dos escalões progressivos de imposto federal e estadual. A maioria das ferramentas online falha ao pular o ajuste do Schedule SE de 92,35%, ignorar a dedução QBI de 20% do Section 199A ou cobrar imposto de Seguro Social duas vezes quando você já tem um emprego W-2. Abaixo está o framework numérico completo de 2026 que alimenta este calculador.</p>
 
       <h2>Quanto é o Imposto de Trabalho Autônomo para $30k, $50k e $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Para um declarante solteiro em um estado com imposto de renda zero, reivindicando a dedução padrão de 2026 ($16.100) e a dedução QBI de 20%, o total de imposto federal mais imposto de autônomo equivale a $5.181 em lucro líquido de $30.000 (17,27%), $9.732 em lucro líquido de $50.000 (19,46%) e $22.365 em lucro líquido de $100.000 (22,36%). Adicionar imposto de renda estadual na Califórnia ou em Nova York aumenta a responsabilidade total em 3% a 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30.000 de Lucro Líquido (Solteiro, 0% Estadual)</h3><p>O imposto de SE atinge $4.239 (14,13%), resultando em uma dedução de metade do SE de $2.119 e dedução QBI de $2.356. A renda tributável cai para $9.424, gerando apenas $942 em imposto federal de renda e $5.181 de imposto total ($1.295 por trimestre).</p></div>
+        <div class="eave-box"><h3>$50.000 de Lucro Líquido (Solteiro, 0% Estadual)</h3><p>O imposto de SE é de $7.065, metade do SE é de $3.532, e o QBI remove $6.074. Após a dedução padrão de $16.100, $24.294 enfrentam os alíquotas federais de 10% e 12% para $2.667 de imposto federal e $9.732 de imposto total ($2.433 por trimestre).</p></div>
+        <div class="eave-box"><h3>$100.000 de Lucro Líquido (Solteiro, 0% Estadual)</h3><p>O imposto de SE atinge $14.130 (dedução de metade do SE de $7.065), o QBI remove $15.367, e a renda tributável fica em $61.468. O imposto federal de renda adiciona $8.235 para $22.365 de imposto total (taxa efetiva de 22,36%, $5.591 por trimestre).</p></div>
+        <div class="eave-box"><h3>Limite de Arquivamento de $400 vs. Limite de 1099</h3><p>Você deve pagar o imposto do Schedule SE quando o lucro líquido anual atingir $400, mesmo sem receber o Formulário 1099-NEC, 1099-MISC ou 1099-K da DoorDash, Uber, Etsy, Upwork ou Airbnb. Os recibos brutos sozinhos não geram imposto se as despesas legítimas do Schedule C reduzirem o lucro líquido abaixo de $400.</p></div>
       </div>
 
       <h2>Por Que a Taxa SE de 15,3% Equivale a uma Taxa Efetiva de 14,13% sobre o Lucro Líquido</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>A taxa legal de imposto de trabalho por conta própria dos EUA é de 15,3% (12,4% de Previdência Social mais 2,9% de Medicare), mas o Schedule SE aplica essa taxa de 15,3% apenas a 92,35% do lucro líquido do seu negócio. Como 0,153 * 0,9235 = 0,1412955, a taxa efetiva real de imposto de trabalho por conta própria sobre o lucro líquido do Schedule C é de 14,13% até o limite de salário da Previdência Social.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Passo 1 (Ganhos Líquidos): Base SE = Lucro Líquido * 0,9235 (aplica-se quando Lucro Líquido &gt;= $400)</code><br>
+        <code>Passo 2 (Previdência Social 12,4%): Imposto SS = min(Base SE, max(0, $184.500 - Salários W-2)) * 0,124</code><br>
+        <code>Passo 3 (Medicare 2,9% + 0,9%): Medicare = (Base SE * 0,029) + Medicare adicional 0,9% acima de $200k/$250k</code><br>
+        <code>Passo 4 (Ajuste de Metade do SE): Dedução SE = (Imposto SS + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Por que o IRS multiplica por 92,35% em vez de 100%? Os funcionários tradicionais de W-2 não pagam imposto de renda ou FICA sobre os 7,65% de imposto de folha de pagamento que seu empregador paga em seu nome. Dando aos contratados independentes um desconto de 7,65% antes de calcular o SE tax (100% - 7,65% = 92,35%) mais uma dedução acima da linha para metade do SE tax resultante mantém os sole proprietários em paridade com as estruturas de compensação W-2.</p>
 
       <h2>Quadros de Imposto de Renda Federal de 2026, Coordenação W-2 e Dedução QBI de 20%</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Após subtrair metade do imposto de autônomo, contribuições do Solo 401(k) e seguro de saúde para autônomos da renda total, o imposto federal de renda aplica-se em sete faixas progressivas de 2026 (10% a 37%) acima da dedução padrão de 2026 ($16.100 Solteiro, $32.200 Casado declarando conjuntamente, $24.150 Chefe de Família). A maioria dos negócios Schedule C também deduz até 20% da renda bruta qualificada sob a Seção 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>Alíquota de Imposto 2026</th>
+              <th>Solteiro (Dedução Padrão: $16.100)</th>
+              <th>Casado Declarando Conjunto ($32.200)</th>
+              <th>Chefe de Família ($24.150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Acima de $640.600</td><td>Acima de $768.700</td><td>Acima de $640.600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Como os Salários W-2 Coordenam o Limite de $184.500 da Previdência Social</h3>
+      <p>Muitos consultores e trabalhadores de gig mantêm um emprego diário com W-2 junto com projetos 1099-NEC. Em 2026, o limite da base salarial do IRS para a Previdência Social é de $184.500 em rendimentos combinados de W-2 e trabalho autônomo. Ganhar $150.000 em salários W-2 mais $100.000 de lucro líquido 1099 deixa apenas $34.500 expostos a 12,4% de Previdência Social ($4.278), mais 2,9% de Medicare ($2.678) e 0,9% de Medicare Adicional ($381), resultando em $7.337 de imposto de trabalho autônomo em vez de $14.130.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>Limites da Dedução QBI (Seção 199A)</h3>
+      <p>A dedução de Renda de Negócio Qualificada da Seção 199A reduz 20% do seu rendimento líquido do negócio no Schedule C (após metade do imposto de trabalho autônomo, 401(k) individual e seguro de saúde de trabalho autônomo) ou 20% da renda tributável antes do QBI, o que for menor. Os 20% completos do QBI se aplicam abaixo de $201.775 de renda tributável para Solteiro/Chefe de Família e $403.500 para Casados Declarando Conjuntamente.</p>
 
       <h2>A Regra dos 25% é Suficiente para Freelancers e Contratados Independentes?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>A regra popular de 25% funciona como um atalho prático de poupança quando um trabalhador autônomo ganha entre $50.000 e $100.000 em um estado sem imposto de renda ou reivindica fortes deduções no Schedule C. Com lucro líquido de $85.000 na Califórnia, o imposto total equivale a $21.158 (24,9%), enquanto contribuintes de alta renda em estados com imposto de 9%+ enfrentam taxas efetivas de 30% a 35%.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Reserve de 18% a 22%:</strong> Bicos laterais com lucro líquido abaixo de US$ 45.000 em estados com zero imposto de renda (TX, FL, WA, NV, TN, SD, WY, AK, NH), ou declarantes com deduções pesadas de milhagem.</li>
+        <li><strong>Reserve de 25% a 28%:</strong> Freelancers de tempo integral ganhando entre US$ 60.000 e US$ 120.000 em estados com imposto moderado (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Reserve de 30% a 35%:</strong> Contratantes com lucro líquido acima de US$ 130.000, vivendo em CA, NY, NJ, OR, MN ou DC, ou sobrepondo receita 1099 a um salário W-2 alto.</li>
       </ul>
 
       <h2>Eleição S-Corp vs. LLC Unipessoal: Quando a Incorporação Economiza Impostos?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Eleger a tributação de S-Corporation via IRS Form 2553 geralmente gera economia líquida de imposto após taxas uma vez que o lucro anual consistente excede $75.000 a $90.000. Em vez de pagar 14,13% de imposto sobre o trabalho em cada dólar até $184.500, uma S-Corp divide o lucro em um salário razoável de oficial W-2 (com FICA) e distribuições isentas de FICA para o dono.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Lucro Líquido (Solteiro, 0% de Imposto Estadual)</th>
+              <th>Imposto SE do Autônomo</th>
+              <th>Imposto de Renda Federal</th>
+              <th>Imposto Total (Eff. %)</th>
+              <th>Economia Líquida S-Corp (Após $2.5k Despesa Operacional)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Não recomendado (despesa operacional excede economia)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Não recomendado (ganho líquido zero)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3.215/ano líquido (considerando salário W-2 de US$ 55.000)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6.072/ano líquido (considerando salário W-2 de US$ 82.500)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6.314/ano líquido (considerando salário W-2 de US$ 137.500)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Compare pacotes equivalentes a funcionários contra tarifas diárias de contratantes usando nossa ferramenta dedicada: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>Prazos Trimestrais de Imposto Estimado do Formulário 1040-ES de 2026 e Regras de Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Como os clientes não retêm impostos de renda ou FICA dos pagamentos do Formulário 1099, o IRS espera pagamentos estimados trimestrais via Formulário 1040-ES sempre que você deva $1.000 ou mais no momento da declaração. Evite penalidades sob a regra Safe Harbor pagando 90% do imposto de 2026 ou 100% do imposto total de 2025 (110% acima de $150k AGI).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Trimestre</th>
+              <th>Período de Renda Coberto</th>
+              <th>Data de vencimento do Formulário 1040-ES</th>
+              <th>Opções de pagamento online do IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 de janeiro a 31 de março de 2026</td><td>15 de abril de 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 de abril a 31 de maio de 2026</td><td>15 de junho de 2026</td><td>IRS Direct Pay, EFTPS, cartão/carteira</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 de junho a 31 de agosto de 2026</td><td>15 de setembro de 2026</td><td>IRS Direct Pay, EFTPS, cupom do Formulário 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 de setembro a 31 de dezembro de 2026</td><td>15 de janeiro de 2027</td><td>Ou declare a declaração completa de 2026 + pague até 1 de fevereiro de 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>Os períodos trimestrais do IRS são desiguais: o Q2 cobre apenas abril e maio, enquanto o Q3 cobre junho a agosto. Calcule sua parcela exata após subtrair a retenção do W-2: <a href="/quarterly-tax-calculator/">1040-ES Trimestral</a></p>
 
       <h2>Principais Deduções Schedule C &amp; Taxas Padrão IRS 2026</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Cada $1.000 em deduções do Schedule C reduz tanto seu imposto de trabalho autônomo efetivo de 14,13% quanto seu imposto federal e estadual marginal, economizando normalmente de $240 a $420 em impostos em dinheiro. Em 2026, as taxas de quilometragem do IRS são de $0,725/milha (H1 jan-jun) e $0,76/milha (H2 jul-dez).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Quilometragem comercial dupla de 2026:</strong> Dirigir 4.000 milhas no H1 ($2.900) e 4.000 milhas no H2 ($3.040) gera uma dedução de $5.940 no Schedule C para carona compartilhada, entrega e imóveis.</li>
+        <li><strong>Escritório em casa simplificado ($5/pé quadrado):</strong> Espaço de trabalho exclusivo e regular de até 300 pés quadrados rende até $1.500 sem acompanhar porcentagens de utilidade ou depreciação.</li>
+        <li><strong>Seguro de saúde para autônomos e Solo 401(k):</strong> Prêmios médicos elegíveis mais contribuições para Solo 401(k) ou SEP IRA reduzem o AGI acima da linha (embora não reduzam o imposto do Schedule SE).</li>
+        <li><strong>Equipamento, Software &amp; Taxas de Mercado:</strong> Notebooks, hospedagem na nuvem, taxas de processamento Stripe/PayPal e seguro de responsabilidade são deduzidos diretamente no Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Teste suas deduções exatas e a divisão de milhagem H1/H2 em nossa ferramenta dedicada: <a href="/self-employed-deductions-calculator/">Deduções &amp; Milhagem</a></p>
 
       <h2>Imposto para Freelancers Internacionais: EUA vs. UK (HMRC), Canadá (CRA) &amp; Austrália (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>As regras de autônomo diferem drasticamente fora dos Estados Unidos, por isso nossa calculadora inclui abas dedicadas para HMRC (Reino Unido), CRA (Canadá) e ATO (Austrália) ao lado das regras do IRS 2026 dos EUA.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Jurisdicão (2026-27)</th>
+              <th>Limite Isento de Imposto / BPA</th>
+              <th>Imposto Social / de Saúde para Autônomos</th>
+              <th>Exemplo Prático de Imposto e Taxa Efetiva</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Estados Unidos (IRS 2026)</strong></td><td>Dedução Padrão de $16.100 (Solteiro) + 20% QBI</td><td>15.3% SE sobre 92,35% ($184.500 teto SS)</td><td>Lucro de $100.000 (0% estadual): $22.365 (22,4%)</td></tr>
+            <tr><td><strong>Reino Unido (HMRC 2026/27)</strong></td><td>Limite Pessoal de £12.570 (taperiza sobre £100k)</td><td>Class 4 NIC: 6% (£12.570 a £50.270) + 2% acima</td><td>Lucro de £60.000: £13.889 (23,1%)</td></tr>
+            <tr><td><strong>Canadá (CRA 2026, ON)</strong></td><td>BPA Federal CA$16.452 (14% menor faixa)</td><td>CPP 11,90% ($3.500 a $74.600 YMPE, máximo $8.461)</td><td>Lucro de CA$80.000 (ON): CA$21.201 (26,5%)</td></tr>
+            <tr><td><strong>Austrália (ATO 2026-27)</strong></td><td>Limite de isenção de A$18.200 (alíquotas da Etapa 3)</td><td>Levy de Medicare de 2,0% (acima de A$27.222)</td><td>Lucro de A$100.000: A$22.520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Regras de Imposto Gig Economy (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Seja o rendimento recebido no Formulário 1099-NEC, Formulário 1099-K (Stripe, PayPal, Etsy, eBay) ou Formulário 1099-MISC, a receita tributável de trabalho autônomo é declarada no Anexo C quando o lucro líquido anual atingir US$ 400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Caronas e entregas (Uber, Lyft, DoorDash, Instacart):</strong> Declare os pagamentos brutos da plataforma mais as gorjetas no Anexo C, depois subtraia os quilômetros comerciais H1/H2 do IRS, taxas de serviço e custos do plano móvel empresarial.</li>
+        <li><strong>Comércio eletrônico e criadores (Etsy, Shopify, YouTube, Upwork):</strong> Deduza o custo dos bens vendidos, postagem, embalagem, taxas de listagem, assinaturas de software e equipamentos de câmera ou estúdio.</li>
+        <li><strong>Aluguéis de curta temporada (Airbnb, VRBO):</strong> Aluguéis passivos geralmente são declarados no Anexo E sem imposto do Anexo SE, enquanto estadias com serviços substanciais aos hóspedes são classificadas no Anexo C.</li>
       </ul>
     </article>
 

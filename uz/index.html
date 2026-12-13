@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85 000 toza foyda bo‘lganda, S-Corp tanlovasi va taxminan $46 750 miqdordagi munosib W-2 maosh FICA-ni yillikka taxminan $4 857 (qarzdorlikdan keyin taxminan $2 357, ish haqi/1120-S xarajatlari taxminan $2 500) kamaytirishi mumkin.</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Xulmasini nusxalash</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Jami shaxsiy ishchi daromadi</td><td class="num">$100,000</td></tr>
+              <tr><td>Biznes xarajatlari</td><td class="num">-$15,000</td></tr>
+              <tr><td>Biznes toza foydasi</td><td class="num">$85,000</td></tr>
+              <tr><td>Soliqga javobdar SE asos (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Ijtimoiy xavfsizlik soligi (12,4% $184 500 gacha)</td><td class="num">$9,734</td></tr>
+              <tr><td>Medicare soligi (2,9% + 0,9% qo‘shimcha)</td><td class="num">$2,276</td></tr>
+              <tr><td>Yarim SE soligi ayirilmasi</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI ayirilmasi (199A-bob)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Federal daromad soligi (1099 qismi)</td><td class="num">$5,790</td></tr>
+              <tr><td>Shahar daromad soligi (Kaliforniya)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Jami taxminan soliq</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Toza foyda (olingan)</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,49 +326,37 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple tomonidan qurib, IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 va ATO 2026-27 jadvallariga ko‘ra tasdiqlangan. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Muallif va tekshirish:</strong> Akshay Pimple tomonidan qurib, IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 va ATO 2026-27 jadvallariga ko‘ra tasdiqlangan. Bizning <a href="/about/">Haqida va Formulaviy Metodika</a> sahifa yoki maxsus kalkulyatorlarni oching: <a href="/quarterly-tax-calculator/">Choraklik 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Chegarmalar va masofa</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>To‘liq 2026 Self-Employed &amp; 1099 Tax Navbat (Formulas, Darholar va Amal qilish misollar)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>2026-yilda shaxsiy ishchi va 1099 soliqni hisoblash usuli (AQSh, Britaniya, Kanada va Avstraliya)</h2>
+      <p>Ish uchun o‘z-o‘ziga ishga olgan (self-employed) sodalarni to‘g‘ri hisoblash degani, ish haqi ekvivalenti bo‘lgan Sotsial Xavfsizlik va Medicare sodalarini progressiv federal va davlat daromadiqdagi sodalardan ajratishdir. Ko‘p onlayn vositalar 92,35% Schedule SE to‘g‘risini o‘tkazib yuborgan, 20% Section 199A QBI chegarmasini e’tibor bermagan yoki W-2 ish o‘rininigiz bo‘lgan holda Sotsial Xavfsizlik sodasini ikki marta hisoblash xatosini qilsa bo‘ladi. Quyida ushbu kalkulyatorni quvvatlash uchun to‘liq 2026 raqamli freamvork berilgan.</p>
 
       <h2>Qancha Self-Employment Tax $30k, $50k va $100k-da?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Bitta e’lon beruvchi (single filer) uchun, daromadiqdagi sodasi bo‘lmagan shtatda, 2026 standart chegirma ($16,100) va 20% QBI chegirmaning foydalanilishi bo‘yicha, federal va ish uchun o‘z-o‘ziga ishga olgan sodalar yig‘indisi $30,000 net foyda uchun $5,181 (17,27%), $50,000 net foyda uchun $9,732 (19,46%) va $100,000 net foyda uchun $22,365 (22,36%) teng. Kaliforniyada yoki New York’da davlat daromadiqdagi sodasini qo‘shganda, umumiy yuk 3% dan 7% gacha oshadi.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 Net Profit (Tarkibiy, 0% Viloyat)</h3><p>SE tax $4,239 (14.13%), $2,119 yarim SE cheklovi va $2,356 QBI cheklovi. Taxable income $9,424 ga tushib, $942 federal income tax va $5,181 umumiy tax ($1,295 har kvartalga).</p></div>
+        <div class="eave-box"><h3>$50,000 Net Profit (Tarkibiy, 0% Viloyat)</h3><p>SE tax $7,065 ga teng, yarim SE $3,532, va QBI $6,074 o‘chiradi. $16,100 standart cheklovi o‘tgandan so‘ng, $24,294 10% va 12% federal kesimlarga muvofiq $2,667 federal tax va $9,732 umumiy tax ($2,433 har kvartalga).</p></div>
+        <div class="eave-box"><h3>$100,000 Net Profit (Tarkibiy, 0% Viloyat)</h3><p>SE tax $14,130 ga yetadi ($7,065 yarim SE cheklovi), QBI $15,367 o‘chiradi, va taxable income $61,468 ga tushadi. Federal income tax $8,235 qo‘shiladi $22,365 umumiy tax (22.36% samarali kazanim, $5,591 har kvartalga).</p></div>
+        <div class="eave-box"><h3>$400 To‘ldirish Cheklari vs. 1099 Cheklari</h3><p>Yillik net foyda 400 dollarga yetganida Schedule SE pulini to‘lash kerak, DoorDash, Uber, Etsy, Upwork yoki Airbnb dan Form 1099-NEC, 1099-MISC yoki 1099-K qabul qilmasdan ham. Faqat bruto daromad Schedule C xarajatlari net foydani 400 dollarga pastlasa verga to‘loviga sabab bo‘lmaydi.</p></div>
       </div>
 
       <h2>15.3% SE Fee 14.13% nafiiya keskinlikga teng bo‘lishi nima uchun?</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>AQSH shunchaki ishchi o‘ziga oid vergi stavkasi 15,3% (12,4% Ijtimoiy xavfsizlik va 2,9% Medicare), ammo Schedule SE faqat net biznes foydasining 92,35% ga 15,3% ni qo‘llaydi. 0,153 * 0,9235 = 0,1412955 bo‘lgani uchun, net Schedule C foydasiga qo‘llaniladigan haqiqiy effektiv o‘ziga oid vergi stavkasi Ijtimoiy xavfsizlik oylash chegara gacha 14,13% ga teng.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Bosqich 1 (Net Earnings): SE Base = Net Profit * 0.9235 (Net Profit &gt;= $400 ga kirganda qo’llaniladi)</code><br>
+        <code>Bosqich 2 (Social Security 12.4%): SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
+        <code>Bosqich 3 (Medicare 2.9% + 0.9%): Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
+        <code>Bosqich 4 (Half-SE Adjustment): Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>IRS nima uchun 92.35% koeffitsiyentiga ko‘ra ko‘paytiradi, balki 100% emas? Oddiy W-2 xodimlari, xodimlari tomonidan to‘langan 7.65% payroll tax-masofasiga, o‘zlarining o‘rtasidagi income tax yoki FICA emas. Mustahkam kontraktorlarga, SE tax (100% - 7.65% = 92.35%) hisoblanishidan oldin 7.65% chegirmasi beriladi va natijasini yuqori taxga solishtirib keladigan yariq SE taxning yarim qismining ustuniga yetishadigan yuqori cheklovdan oldingi (above-the-line) cheklov soliqini qo‘shadi. Bu butunlay o‘z-o‘ziga xizmat qilovchi (sole proprietors)larni W-2 o‘lchamiyligina solishtiradi.</p>
 
       <h2>2026 Federal Income Tax Darholar, W-2 koordinationi va 20% QBI cheklovi</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Jami income-dan yarim SE tax, Solo 401(k) kontributlari va mustahkam mustahsillik sig‘orati xarajatlarini ayirishdan keyin, federal income tax 2026 yilda 10% dan 37% gacha bo‘lgan yetti qadamli progressiv darholarga (brackets) asoslanadi 2026 standart chegirmasi ($16,100 Bitta, $32,200 Tazminan bog‘liq yig‘indi, $24,150 Sarlavha boshida) yuqori. Qayincha Schedule C bizneslari ham, Section 199A asosida to‘liq amaliyotga solingan moliyaviy faollik daromadining (QBI) gacha 20% gacha cheklovlarni cheklaydi.</p>
 
       <div class="table-wrap">
         <table class="data-table">
@@ -381,117 +369,117 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
             <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 ish haqi $184,500 ijtimoiy xavfsizlik chegarasiga qanday mos keladi</h3>
+      <p>Koʻp konsultantlar va ish berish xizmatida ishlaydiganlar W-2 ish bilan birga 1099-NEC loyihalarini ham davom ettiradi. 2026-yilda IRS ijtimoiy xavfsizlik maosh cheggisi birlashtirilgan W-2 va ish oʼziga oʼziga ishdan olingan daromadlar boʼyicha $184,500 ga teng. $150,000 W-2 maosh va $100,000 net 1099 foyda boʼlgan holda faqat $34,500 12,4% ijtimoiy xavfsizlik ($4,278), 2,9% Medicare ($2,678) va 0,9% Qoʻshimcha Medicare ($381) ga muzlatiladi, natija sifatida $7,337 umumiy SE soliq boʼladi, $14,130 emas.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI chegirmasi (199A-bolim)</h3>
+      <p>199A-bob QSIB (Kesib Olish Daromadi) chegarmasi net Schedule C biznes daromadingizning 20%ini (yarim SE, Solo 401(k) va SE sogʻliq sigortasi keyin) yoki QBI dan oldin qabil daromadning 20%ini, qaysi biri kichikroq boʼlsa, uni kamaytiradi. Toʻliq 20% QBI $201,775 Single/HoH va $403,500 MFJ qabil daromadan pastda qoʼllaniladi.</p>
 
       <h2>25% Qoidasi freelancerlar va mustaqilliy kontraktantlar uchun yetmi?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>25 foiz qoidasi, yagona egaga ega xodim bo‘lgan shaxsiy ishchi $50 000 dan $100 000 gacha daromad olgan yoki kuchli Schedule C ayirishlariga ega bo‘lgan, daromad soliqsiz shtatda bo‘lgan holda amaliy tejamkorlik usuli sifatida ishlaydi. Kaliforniyada $85 000 toza foyda bo‘lganda, umumi soliq $21 158 (24,9%) teng, ammo 9%+ daromad soliqga ega shtatdagi yuqori daromadli shaxslar 30% dan 35% gacha samarali soliq stavkasiga duch keladi.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18% dan 22% ga ajrating:</strong> $45,000 dan kam foydali foyda olgan yan ishlar (nol davlat soligi bo‘lgan shaharlarda: TX, FL, WA, NV, TN, SD, WY, AK, NH), yoki ko‘p mashina xarajatlarini ajratib olgan beyanot beruvchilar.</li>
+        <li><strong>25% dan 28% ga ajrating:</strong> $60,000 dan $120,000 gacha daromad olgan to‘liq vaqt freelancerlari (o‘rtacha soliq bo‘lgan shaharlarda: CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>30% dan 35% ga ajrating:</strong> $130,000 dan yuqori foydali foyda olgan shartnomadorlar, CA, NY, NJ, OR, MN yoki DC da yashaganlar, yoki yuqori W-2 maosh ustiga 1099 daromadini qo‘shganlar.</li>
       </ul>
 
       <h2>S-Corp Tanlov vs. Sole Proprietor LLC: Qachon Inkorporatsiya taksilashni saqlaydi?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS Form 2553 orqali S-Korporatsiya soliqdorligini tanlash, yilliy toza foyda doimiy $75 000 dan $90 000 gacha oshganda, asosan xarajatlardan keyin toza soliq tejamkorligini beradi. Har bir dollarga 14,13% SHS soliq to‘lashdan o‘tgan holda, S-Korporatsiya foydani munosob W-2 amaldor ish haqi (FICA bilan) va FICA-mustahkam egaga tegishli taqsimotlarga ajratadi.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Foydali foyda (Ayxona, 0% Davlat)</th>
+              <th>Boshqaruvchi SE Soliqi</th>
+              <th>Federal Davlat Soliqi</th>
+              <th>Jami Soliq (Eff. %)</th>
+              <th>Taxminiy S-Corp Foyda ($2.5k Boshqaruvdan keyin)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Tavsiya etilmaydi (boshqaruv foydadan oshadi)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Tavsiya etilmaydi ($0 net foyda)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yil net (agar $55,000 W-2 maosh bo‘lsa)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yil net (agar $82,500 W-2 maosh bo‘lsa)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yil net (agar $137,500 W-2 maosh bo‘lsa)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Ishchi-egarcha paketlarini shartnomador kunlik tariflar bilan bizning alohida vositamiz orqali solishtiring: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES Estimated Tax Qtalar va Safe Harbor Qoidalar</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Mijozlar 1099 to‘lovlarida chilish tax yoki FICA taxini saqlab qolmaslikdan, IRS oylik hisoblangan to‘lovlarni Form 1040-ES orqali to‘lashtiradi. 1000 dan ko‘p to‘lov bo‘lsa, xatoliklarni himoya qilish uchun 2026 taxining 90% yoki 2025 yig‘indigining 100% (150k AGI ustida 110%) to‘lashi kerak.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Chorak</th>
+              <th>Qaysi Davrni Qamiradi</th>
+              <th>Form 1040-ES To&#x27;g&#x27;ri sanasi</th>
+              <th>IRS Onlayn to&#x27;lov imkoniyatlari</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>Yanvar 1-Mart 31, 2026</td><td>Aprel 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>Aprel 1-May 31, 2026</td><td>Iyun 15, 2026</td><td>IRS Direct Pay, EFTPS, kart/telefon</td></tr>
+            <tr><td><strong>Q3</strong></td><td>Iyun 1-Avgust 31, 2026</td><td>Sentyabr 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES to&#x27;lov cheki</td></tr>
+            <tr><td><strong>Q4</strong></td><td>Sentyabr 1-Dekabr 31, 2026</td><td>Yanvar 15, 2027</td><td>Yakuniy 2026 hisobotini yuborish + to&#x27;lov Feb 1, 2027 gacha</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS kvartal daralayotgan muddatlari teng emas: Q2 faqat Aprel va May oylarini, Q3 esa Iyun-gusht oylarini o&#x27;z ichiga oladi. To&#x27;liq miqdorni hisoblash uchun W-2 o&#x27;tsinishini ayirishdan oldin hisoblang: <a href="/quarterly-tax-calculator/">Choraklik 1040-ES</a></p>
 
       <h2>Eng ko‘p Schedule C xarajatlar va 2026 IRS standart yuraklik stavkasi</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Har bir 1000 so‘mlik Schedule C biznes xarajatlari, 14.13% samarali SE tax va hududiy va davlat chilish taxini kamaytiradi, umuman 240 dan 420 g‘azaga oshiradi. 2026 yilda IRS masofa taklifi 0.725$/mile (I yarimyan 1-oktababr) va 0.76$/mile (II yarimyan 1-yulydan 31-dekabr).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Ikki 2026 yillik Masofaviy ishlov berish:</strong> H1-da 4000 km, H2-da 4000 km yuritib o&#x27;tish - bu rideshare, yetkazib berish va real estate uchun Schedule C hisobotida $5,940 miqdorli cheklov.</li>
+        <li><strong>Qisman uyxona xonasining ($5/taxta ft):</strong> Maxsus o&#x27;z xonasining 300 sq ft gacha - bu utility foizlarini yoki depretsiyani hisobga olmasdan $1,500 gacha cheklov.</li>
+        <li><strong>Mustahkamlar sig&#x27;ohati va Solo 401(k):</strong> Rahbariyatga mos keladigan tibbiy xarajatlar Solo 401(k) yoki SEP IRA qo&#x27;shimchalari AGI ni yuqori qismga (standartdan tashqari) yetkazadi, lakin ular Schedule SE oqimini kamaytirmaydi.</li>
+        <li><strong>Uskunalar, dasturlar va sotuvchi to&#x27;lovlar:</strong> Noutbuklar, bulut xizmetlari, Stripe/PayPal qayta ishlash to&#x27;lovlari va javolonlik sigortasining deduct qismi Schedule C bo&#x27;yida to&#x27;g&#x27;ridan-to&#x27;g&#x27;ri deduct qilinadi.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Aniq write-offlaringiz va H1/H2 masofa bo&#x27;linishini maxsus xonimizda sinab ko&#x27;ring: <a href="/self-employed-deductions-calculator/">Chegarmalar va masofa</a></p>
 
       <h2>Xalqaro bepul ishchi soligi: AQSH vs. Britaniya (HMRC), Kanada (CRA) va Avstraliya (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Sharq-davlatlar tashqarida ish-onlik qoidalari AQSH&#x27;dan sharqdan farqli, shuning uchun bizning kalkulyatorimizda HMRC (UK), CRA (Kanada) va ATO (Avstraliya) uchun maxsus sekmeler AQSH IRS 2026 qoidalari yanada mavjud.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Yuristik hudud (2026-27)</th>
+              <th>Soliqdan ozod chegara / BPA</th>
+              <th>Ish-onlik ijtimoiy / sog&#x27;liq soligi</th>
+              <th>Hisoblangan soliq va effektiv stavka misoli</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>AQSH (IRS 2026)</strong></td><td>$16,100 standart ded (yaksalar) + 20% QBI</td><td>15,3% SE 92,35% ($184,500 SS chegara)</td><td>$100,000 foyda (0% davlat): $22,365 (22,4%)</td></tr>
+            <tr><td><strong>Birliq Qiralligi (HMRC 2026/27)</strong></td><td>£12,570 shaxsiy imkoniyat (£100k dan oshsa kamayadi)</td><td>4-sinf NIC: 6% (£12,570 dan £50,270 gacha) + 2% undan yuqori</td><td>£60,000 foyda: £13,889 (23,1%)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$16,452 federal BPA (14% eng past bosqich)</td><td>CPP 11,90% ($3,500 dan $74,600 gacha YMPE, maksimal $8,461)</td><td>CA$80,000 foyda (ON): CA$21,201 (26,5%)</td></tr>
+            <tr><td><strong>Avstraliya (ATO 2026-27)</strong></td><td>A$18,200 Bruto cheklov to‘g‘ri (Stage 3 darajalari)</td><td>2.0% Medicare Levy (A$27,222 ustida)</td><td>A$100,000 foyda: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K va gig iqtisodiyoti soligi qoidalari (Uber, DoorDash, Etsy va Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Foyda Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) yoki Form 1099-MISC orqali kelganda, soliq to‘labsiz o‘z ish daromadlari yillik $400 dan oshganda Schedule C ga o‘tadi.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Transport &amp; Yetkazib berish (Uber, Lyft, DoorDash, Instacart):</strong> Schedule C ga bruto platform to‘lovi va baholarni yozing, keyin H1/H2 IRS biznes yo‘l masofasini, xizmat xarajatlarini va biznes mobil plan xarajatlarini ayirish.</li>
+        <li><strong>E-Trade &amp; Yaratuvchilar (Etsy, Shopify, YouTube, Upwork):</strong> Mahsulot sotilg‘an narxi, pochtaning xarajatlari, ambargo, ro‘yxatdan o‘tish xarajatlari, dastur abonementlari va kameraning yoki studio texnikasini ayirish.</li>
+        <li><strong>Qisqa muddatli Ijara (Airbnb, VRBO):</strong> Avtomatik ijara oddiy ravishda Schedule E ga yoziladi va Schedule SE soliq emas, balki mijozlarga xizmat ko‘rsatishning keng bo‘lgan holatlari Schedule C ga o‘tadi.</li>
       </ul>
     </article>
 

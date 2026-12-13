@@ -138,13 +138,13 @@
       <a href="/bn/" class="micro-pill active" aria-current="page">১০৯৯ এবং এসই ট্যাক্স</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">ত্রৈমাসিক 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">ছাড় ও মাইলেজ</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 বনাম W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">১০৯৯ বনাম ডব্লিউ-২</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">মার্কিন যুক্তরাষ্ট্র (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">যুক্তরাজ্য (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">কানাডা (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">অস্ট্রেলিয়া (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">অস্ট্রেলিয়া (এটিও ২০২৬-২৭)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">$৩০ক সাইড হাসল</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">$৫০ক ফ্রিল্যান্সার</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">$100k কন্ট্রাক্টর</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">১০০,০০০ ডলার + ১৫০,০০০ ডলার W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$১০০k + $১৫০k ডব্লিউ-২</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$৮৫,০০০ নিট লাভে, একটি এস-কর্প নির্বাচন এবং ~$৪৬,৭৫০ যুক্তিসঙ্গত ডব্লিউ-২ বেতন দিয়ে FICA ~$৪,৮৫৭/বছর কমানো সম্ভব (~$২,৫০০ পেরোল/১১২০-এস ওভারহেডের পর ~$২,৩৫৭ নিট বাঁচানো)।</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">সারসংক্ষেপ কপি করুন</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>স্ব-নিযুক্ত মোট রাজস্ব</td><td class="num">$100,000</td></tr>
+              <tr><td>ব্যবসায়িক খরচ</td><td class="num">-$15,000</td></tr>
+              <tr><td>নিট ব্যবসায়িক লাভ</td><td class="num">$85,000</td></tr>
+              <tr><td>করযোগ্য এসই বেস (৯২.৩৫%)</td><td class="num">$78,498</td></tr>
+              <tr><td>সামাজিক নিরাপত্তা কর (১২.৪% $১৮৪,৫০০ পর্যন্ত)</td><td class="num">$9,734</td></tr>
+              <tr><td>মেডিকেয়ার কর (২.৯% + ০.৯% অতিরিক্ত)</td><td class="num">$2,276</td></tr>
+              <tr><td>আধ SE ট্যাক্স ছাড়</td><td class="num">-$6,005</td></tr>
+              <tr><td>২০% কিউবিআই ছাড় (সেকশন ১৯৯এ)</td><td class="num">-$12,579</td></tr>
+              <tr><td>ফেডারেল ইনকাম ট্যাক্স (১০৯৯ অংশ)</td><td class="num">$5,790</td></tr>
+              <tr><td>স্টেট ইনকাম ট্যাক্স (সিএ)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>মোট অনুমানিত ট্যাক্স</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>হোম নেট প্রফিট</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> আইআরএস পাবলিকেশন ৩৩৪, শেডিউল এসই, ফর্ম ১০৪০-ইএস, নোটিস ২০২৬-১০, আনাউন্সমেন্ট ২০২৬-১১, এইচএমআরসি ২০২৬/২৭, সিআরএ ২০২৬ এবং এটিও ২০২৬-২৭ শেডিউলের বিরুদ্ধে অক্ষয় পিম্পল দ্বারা তৈরি এবং যাচাইকৃত। See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>লেখক ও যাচাইকরণ:</strong> আইআরএস পাবলিকেশন ৩৩৪, শেডিউল এসই, ফর্ম ১০৪০-ইএস, নোটিস ২০২৬-১০, আনাউন্সমেন্ট ২০২৬-১১, এইচএমআরসি ২০২৬/২৭, সিআরএ ২০২৬ এবং এটিও ২০২৬-২৭ শেডিউলের বিরুদ্ধে অক্ষয় পিম্পল দ্বারা তৈরি এবং যাচাইকৃত। আমাদের দেখুন <a href="/about/">অবাউন্ড ফর্মুলা মেথডোলজি</a> পৃষ্ঠা অথবা ডেডিকেটেড ক্যালকুলেটর খুলুন: <a href="/quarterly-tax-calculator/">ত্রৈমাসিক ১০৪০-ইএস</a>, <a href="/self-employed-deductions-calculator/">কেটে নেওয়া এবং মাইলেজ</a>, <a href="/1099-vs-w2-calculator/">১০৯৯ বনাম ডব্লিউ-২</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>সম্পূর্ণ ২০২৬ সেলফ-এমপ্লয়েড ও ১০৯৯ ট্যাক্স গাইড (সূত্র, ট্যাক্স ব্র্যাকেট ও উদাহরণসহ)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>২০২৬ সালে স্ব-নিযুক্ত এবং ১০৯৯ কর কীভাবে গণনা করবেন (ইউএস, ইউকে, সিএ এবং এউ)</h2>
+      <p>স্ব-নিযুক্ত কর সঠিকভাবে অনুমান করা মানে পেরোল-সমতুল্য সামাজিক নিরাপত্তা এবং মেডিকেয়ার করকে প্রগতিশীল ফেডারেল এবং রাজ্য আয়কর ব্র্যাকেট থেকে পৃথক করা। অধিকাংশ অনলাইন টুল ৯২.৩৫% শিডিউল এসই সমন্বয় এড়িয়ে যায়, ২০% সেকশন ১৯৯এ কিউবিআই কাটতি উপেক্ষা করে, বা যখন আপনার ইতিমধ্যে একটি ডব্লিউ-২ চাকরি থাকে তখন সামাজিক নিরাপত্তা কর দ্বিগুণ চার্জ করে। নিচে এই ক্যালকুলেটরকে চালিত করে ২০২৬-এর সম্পূর্ণ সংখ্যাগত কাঠামো দেওয়া হল।</p>
 
       <h2>$৩০k, $৫০k এবং $১০০k এ সেলফ-এমপ্লয়মেন্ট ট্যাক্স কত?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>একক ফাইলারের জন্য একটি শূন্য-আয়কর রাজ্যে ২০২৬-এর মানক কাটতি ($১৬,১০০) এবং ২০% কিউবিআই কাটতি দাবি করলে, মোট ফেডারেল প্লাস স্ব-নিযুক্তি কর $৩০,০০০ নিট লাভে $৫,১৮১ (১৭.২৭%), $৫০,০০০ নিট লাভে $৯,৭৩২ (১৯.৪৬%), এবং $১০০,০০০ নিট লাভে $২২,৩৬৫ (২২.৩৬%)। ক্যালিফোর্নিয়া বা নিউইয়র্কে রাজ্য আয়কর যোগ করলে মোট দায়িত্ব ৩% থেকে ৭% বৃদ্ধি পায়।</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$৩০,০০০ নেট প্রফিট (সিঙ্গেল, ০% স্টেট)</h3><p>SE ট্যাক্স হয় $৪,২৩৯ (১৪.১৩%), যা $২,১১৯ আধ-SE ছাড় এবং $২,৩৫৬ কিউবিআই ছাড় দেয়। করযোগ্য আয় কমে $৯,৪২৪ হয়, যা মাত্র $৯৪২ ফেডারেল ইনকাম ট্যাক্স এবং মোট $৫,১৮১ ট্যাক্স ($১,২৯৫ প্রতি কোয়ার্টারে) তৈরি করে।</p></div>
+        <div class="eave-box"><h3>$50,000 নেট লাভ (একক, ০% রাজ্য)</h3><p>এসই ট্যাক্স $7,065, অর্ধ-এসই $3,532, এবং কিউবিআই $6,074 কমায়। $16,100 মানক কাটোত্তরের পর $24,294 ১০% এবং ১২% ফেডারেল ব্র্যাকেটে পড়ে $2,667 ফেডারেল ট্যাক্স এবং $9,732 মোট ট্যাক্স ($2,433 প্রতি কোয়ার্টার)।</p></div>
+        <div class="eave-box"><h3>$100,000 নেট লাভ (একক, ০% রাজ্য)</h3><p>এসই ট্যাক্স $14,130 ($7,065 অর্ধ-এসই কাটোত্তর), কিউবিআই $15,367 কমায়, এবং করযোগ্য আয় $61,468 এ পড়ে। ফেডারেল আয়কর $8,235 যোগ হয় $22,365 মোট ট্যাক্সের জন্য (২২.৩৬% কার্যকর হার, $5,591 প্রতি কোয়ার্টার)।</p></div>
+        <div class="eave-box"><h3>$400 ফাইলিং ফ্লোর বনাম 1099 থ্রেশহোল্ড</h3><p>সালানিক নিট মুনাফা ৪০০ ডলার পৌঁছালে আপনার শিডিউল সিই ট্যাক্স দিতে হবে, এমনকি ডোরড্যাশ, উবার, এটসি, আপওয়ার্ক বা এয়ারবিএনব থেকে ফর্ম ১০৯৯-এনইসি, ১০৯৯-এমআইএসসি বা ১০৯৯-কে পেলেও না। শুধু মোট রশিদ কর করের সৃষ্টি করে না যদি বৈধ শিডিউল সি খরচ নিট মুনাফাকে ৪০০ ডলারের নিচে নামিয়ে আনে।</p></div>
       </div>
 
       <h2>কেন ১৫.৩% সেলফ-এমপ্লয়মেন্ট রেট নেট প্রফিটের ওপর কার্যকরভাবে ১৪.১৩%?</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>আইনি US স্ব-নিযোগ কর হার ১৫.৩% (১২.৪% সামাজিক নিরাপত্তা প্লাস ২.৯% মেডিকেয়ার), কিন্তু Schedule SE সেই ১৫.৩% কেবল আপনার নেট ব্যবসা লাভের ৯২.৩৫%–এ প্রয়োগ করে। যেহেতু ০.১৫৩ × ০.৯২৩৫ = ০.১৪১২৯৫৫, সুতরাং নেট Schedule C লাভের ওপর প্রকৃত কার্যকর স্ব-নিযোগ কর হার সোশ্যাল সিকিউরিটি বেতন সীমার পর্যন্ত ১৪.১৩%।</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>ধাপ ১ (নেট আয়ের): এসই বেস = নেট লাভ * ০.৯২৩৫ (প্রযোজ্য যখন নেট লাভ &gt;= $400)</code><br>
+        <code>ধাপ ২ (সোশ্যাল সিকিউরিটি ১২.৪%): এসএস ট্যাক্স = min(এসই বেস, max(০, $184,500 - ডব্লিউ২ বেতন)) * ০.১২৪</code><br>
+        <code>ধাপ ৩ (মেডিকেয়ার ২.৯% + ০.৯%): মেডিকেয়ার = (এসই বেস * ০.০২৯) + অতিরিক্ত মেডিকেয়ার ০.৯% $200k/$250k এর উপরে</code><br>
+        <code>ধাপ ৪ (অর্ধ-এসই সমন্বয়): কাটোত্তরযোগ্য এসই = (এসএস ট্যাক্স + মেডিকেয়ার ২.৯%) * ০.৫০</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>ইরস (IRS) ৭৬.৫% (৯২.৩৫% এর বিপরীত) কাটিয়ে কেন করে? wages (বেতন) পাওয়ারা W-2 কর্মচারীরা তাদের বেতনের ৭.৬৫% (FICA) কর না। বসও সেই ৭.৬৫% দেয়। তাই স্বাধীন কর্মকর্তা (independent contractors) কে ৭.৬৫% ছাড়া (১০০% - ৭.৬৫% = ৯২.৩৫%) কাটি করে SE tax (স্ব-নিযুক্ত কর) হিসাব করা হয়। এর ফলে একা ব্যবসাowner (sole proprietor) W-2 কর্মচারির মতোই পরিশ্রমের মূল্যে পahun (পায়) পায়।</p>
 
       <h2>২০২৬ ফেডারেল আয়ের কর ব্র্যাকেট, W-2 সমন্বয় এবং ২০% QBI ছাড়</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>আপনার মোট আয় থেকে আপনার স্ব-রোজগার ট্যাক্সের অর্ধেক, Solo 401(k) অবদান এবং স্ব-নিযুক্ত স্বাস্থ্য বীমা বাদ দিয়ে, ফেডারেল আয়কর ২০২৬ সালের সাতটি প্রগতিশীল ব্র্যাকেট (১০% থেকে ৩৭%) অনুযায়ী প্রযোজ্য হয়, যা ২০২৬ সালের স্ট্যান্ডার্ড ডিডাকশন ($১৬,১০০ একক, $৩২,২০০ যৌথ ফাইলিং, $২৪,১৫০ হেড অফ হাউসহোল্ড) এর উপরে। অধিকাংশ Schedule C ব্যবসা Section 199A অনুযায়ী যোগ্য ব্যবসায়িক আয়ের ২০% পর্যন্ত ডিডাক্ট করতে পারে।</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>২০২৬ ট্যাক্স রেট</th>
+              <th>একক (স্ট্যান্ডার্ড ডিডাকশন: $16,100)</th>
+              <th>বিবাহিত যৌথ ফাইলিং ($32,200)</th>
+              <th>পরিবারের প্রধান ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>$640,600 এর বেশি</td><td>$768,700 এর বেশি</td><td>$640,600 এর বেশি</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 মজুরি কীভাবে $184,500 সোশ্যাল সিকিউরিটি ক্যাপের সাথে সমন্বয় করে</h3>
+      <p>অনেক পরামর্শদাতা এবং গিগ কর্মীরা W-2 দিনের চাকরির পাশাপাশি 1099-NEC প্রকল্পে কাজ করেন। ২০২৬ সালে, IRS-এর সোশ্যাল সিকিউরিটি বেতন সীমা যৌথ W-2 এবং স্ব-নিযুক্ত আয়ের জন্য $১৮৪,৫০০। W-2 বেতনে $১৫০,০০০ এবং ১০৯৯ নিট লাভে $১০০,০০০ অর্জন করলে শুধুমাত্র $৩৪,৫০০ ১২.৪% সোশ্যাল সিকিউরিটির ($৪,২৭৮), ২.৯% মেডিকেয়ারের ($২,৬৭৮) এবং ০.৯% অতিরিক্ত মেডিকেয়ারের ($৩৮১) আওতায় পড়ে, যার ফলে মোট SE কর $৭,৩৩৭ হয় $১৪,১৩০-এর পরিবর্তে।</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>২০% কিউবিআই ছাড় (ধারা ১৯৯এ) সীমাবদ্ধতা</h3>
+      <p>ধারা ১৯৯এ যোগ্য ব্যবসায়িক আয় (QBI) কাটতি আপনার নিট শিডিউল সি ব্যবসায়িক আয় থেকে ২০% কমানো করে (অর্ধেক SE, সোলো ৪০১(কে), এবং SE স্বাস্থ্য বীমার পরে) বা QBI-এর আগে করযোগ্য আয়ের ২০%, যেটি ছোট। পূর্ণ ২০% QBI একক/এইচওএইচ-এর জন্য $২০১,৭৭৫ এবং এমএফজের জন্য $৪০৩,৫০০ করযোগ্য আয়ের নিচে প্রযোজ্য।</p>
 
       <h2>ফ্রিল্যান্সার ও স্বতন্ত্র কন্ট্রাক্টরদের জন্য ২৫% নিয়ম কি যথেষ্ট?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>জনপ্রিয় ২৫% নিয়মটি একটি ব্যবহারিক সঞ্চয় শর্টকাট হিসেবে কাজ করে যখন একজন একক মালিক ৫০,০০০ থেকে ১,০০,০০০ ডলার উপার্জন করেন একটি নো-ইনকাম-ট্যাক্স রাজ্যে বা শক্তিশালী Schedule C কেটোতি দাবি করেন। $৮৫,০০০ নিট মুনাফায় ক্যালিফোর্নিয়ায় মোট কর $২১,১৫৮ (২৪.৯%), যেখানে ৯%+ আয়কর রাজ্যের উচ্চ আয়কারীর কার্যকরী হারের পরিসর ৩০% থেকে ৩৫%।</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18% থেকে 22% সেট আপ করুন:</strong> শূন্য রাজ্য আয়কর রাজ্য (টেক্সাস, ফ্লোরিডা, ওয়াশিংটন, নেভাদা, টেনেসি, সাউথ ডাকোটা, ওয়াইমিং, অ্যালাসকা, নিউ হ্যাম্পশায়ার) এর মধ্যে $45,000 নেট লভের নিচে সাইড হাসল, অথবা ভারী মাইলেজ কাটৌটিতে ফাইলার।</li>
+        <li><strong>25% থেকে 28% সেট আপ করুন:</strong> মাঝারি কর রাজ্যের রাজ্য (কোলোরাডো, ইলিনয়, নর্থ ক্যারোলাইনা, পেনসিলভানিয়া, অ্যারিজোনা, জর্জিয়া) এর মধ্যে $60,000 থেকে $120,000 আয়ের ফুল-টাইম ফ্রিল্যান্সার।</li>
+        <li><strong>30% থেকে 35% সেট আপ করুন:</strong> ক্যালিফোর্নিয়া, নিউ ইয়র্ক, নিউ জার্সি, ওরেগন, মিনেসোটা, বা ডিসি-তে বসবাসকারী $130,000 নেট লভের বেশি আয়ের কন্ট্রাক্টর, অথবা উচ্চ W-2 বেতনের উপর 1099 রেভেন্যু স্ট্যাক করা।</li>
       </ul>
 
       <h2>S-কর্প নির্বাচন বনাম সোল প্রprietorship LLC: কখন নিবন্ধন ট্যাক্স সাশ্রয় করে?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>আইআরএস ফর্ম ২৫৫৩-এর মাধ্যমে এস-কর্পোরেশন কর নির্বাচন করা সাধারণত নেট আফ্টার-ফি কর বাঁচাতে সাহায্য করে, যখন সামঞ্জস্যপূর্ণ বার্ষিক নেট লাভ ৭৫,০০০ ডলার থেকে ৯০,০০০ ডলারের বেশি হয়। প্রতিটি ডলারের ওপর ১৮৪,৫০০ ডলার পর্যন্ত ১৪.১৩% সেলফ-এমপ্লয়মেন্ট ট্যাক্সের বদলে, একটি এস-কর্প মুনাফাকে একটি যুক্তিসঙ্গত ডব্লু-২ অফিসার বেতন (এফআইসিএ সহ) এবং এফআইসিএ-মুক্ত মালিকানা বিতরণে বিভক্ত করে।</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>নেট লভ (সিঙ্গেল, 0% রাজ্য কর)</th>
+              <th>একক মালিকানা SE কর</th>
+              <th>ফেডারেল আয়কর</th>
+              <th>মোট কর (প্রভাবশালী %)</th>
+              <th>আনুমানিক S-Corp নিট বাঁচানো (২.৫k ওভারহেডের পরে)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>সুপারিশ করা হয় না (ওভারহেড বাঁচানো থেকে বেশি)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>সুপারিশ করা হয় না ($০ নিট লাভ)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$৩,২১৫/বছর নিট (আনুমানিক $৫৫,০০০ W-2 বেতন ধরে)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$৬,০৭২/বছর নিট (আনুমানিক $৮২,৫০০ W-2 বেতন ধরে)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$৬,৩১৪/বছর নিট (আনুমানিক $১৩৭,৫০০ W-2 বেতন ধরে)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>কর্মচারী-সমতুল্য প্যাকেজের সাথে কন্ট্রাক্টর দিনের হারের তুলনা করুন আমাদের বিশেষ টুলের মাধ্যমে: <a href="/1099-vs-w2-calculator/">১০৯৯ বনাম ডব্লিউ-২</a></p>
 
       <h2>২০২৬ ফর্ম ১০৪০-ইএস ত্রৈমাসিক অনুমানিত ট্যাক্স শেষ তারিখ ও সেফ হারবর নিয়ম</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>ক্লায়েন্টরা ফর্ম 1099 পেমেন্ট থেকে আয় বা ফিকা ট্যাক্স কেটে নেয় না, তাই আইআরএস ফর্ম 1040-ES এর মাধ্যমে ত্রৈমাসিক অনুমানিক পেমেন্টের আশা করে যখন ফাইলিং সময়ে আপনার $১,০০০ বা তার বেশি বকি থাকবে। সেফ হারবর রুলের অধীনে পেনাল্টি এড়াতে ২০২৬ সালের ট্যাক্সের ৯০% অথবা ২০২৫ সালের মোট ট্যাক্সের ১০০% ($১৫০k এজিআই এর উপরে ১১০%) পেমেন্ট করুন।</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>২০২৬ ত্রৈমাসিক</th>
+              <th>আয়কাল আচ্ছাদিত</th>
+              <th>ফর্ম ১০৪০-ইএস-এর মেয়াদ শেষ হওয়ার তারিখ</th>
+              <th>আইআরএস অনলাইন পেমেন্ট বিকল্প</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>১ জানুয়ারি থেকে ৩১ মার্চ, ২০২৬</td><td>১৫ এপ্রিল, ২০২৬</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>১ এপ্রিল থেকে ৩১ মে, ২০২৬</td><td>১৫ জুন, ২০২৬</td><td>আইআরএস ডায়রেক্ট পে, ইএফটিপিএস, কার্ড/ওয়ালেট</td></tr>
+            <tr><td><strong>Q3</strong></td><td>১ জুন থেকে ৩১ আগস্ট, ২০২৬</td><td>১৫ সেপ্টেম্বর, ২০২৬</td><td>আইআরএস ডায়রেক্ট পে, ইএফটিপিএস, ফর্ম ১০৪০-ইএস ভাউচার</td></tr>
+            <tr><td><strong>Q4</strong></td><td>১ সেপ্টেম্বর থেকে ৩১ ডিসেম্বর, ২০২৬</td><td>১৫ জানুয়ারি, ২০২৭</td><td>অথবা পূর্ণ ২০২৬ রিটার্ন ফাইল করুন + ১ ফেব্রুয়ারি, ২০২৭-এর মধ্যে প্রদান করুন</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>আইআরএস ত্রৈমাসিক সময়কালগুলি অসমান: Q2 শুধু এপ্রিল এবং মে কভার করে, যখন Q3 জুন থেকে আগস্ট পর্যন্ত কভার করে। W-2 ধারন বাদ দিয়ে আপনার সঠিক কিস্তি গণনা করুন: <a href="/quarterly-tax-calculator/">ত্রৈমাসিক ১০৪০-ইএস</a></p>
 
       <h2>শীর্ষ Schedule C কর ছাড় এবং দ্বৈত ২০২৬ IRS স্ট্যান্ডার্ড মাইলেজ হার</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>প্রতি $১,০০০ শিডিউল সি বিজনেস রাইট-অফ আপনার ১৪.১৩% কার্যকর সিই ট্যাক্স এবং মার্জিনাল ফেডারেল ও স্টেট ইনকাম ট্যাক্স উভয়ই কমায়, সাধারণত $২৪০ থেকে $৪২০ নগদ ট্যাক্স সাশ্রয় করে। ২০২৬ সালে আইআরএস মাইলেজ রেট $০.৭২৫/মাইল (এইচ১ জানু-জুন) এবং $০.৭৬/মাইল (এইচ২ জুল-ডিসে)।</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>দ্বৈত ২০২৬ ব্যবসায়িক মাইলেজ:</strong> H1-এ ৪,০০০ মাইল ($২,৯০০) এবং H2-এ ৪,০০০ মাইল ($৩,০৪০) চালানো রাইডশেয়ার, ডেলিভারি এবং রিয়েল এস্টেটের জন্য $৫,৯৪০ Schedule C কাটোত্তর উৎপন্ন করে।</li>
+        <li><strong>সরলীকৃত হোম অফিস ($৫/বর্গ ফুট):</strong> শুধুমাত্র নিয়মিত কর্মক্ষেত্র ৩০০ বর্গ ফুট পর্যন্ত দিয়ে সর্বোচ্চ $১,৫০০ লাভ করা যায়, ইউটিলিটি শতাংশ বা অবচয় ট্র্যাক করার প্রয়োজন নেই।</li>
+        <li><strong>স্ব-নিযুক্ত স্বাস্থ্য বীমা এবং সোলো ৪০১(কে):</strong> যোগ্য চিকিৎসা প্রিমিয়াম প্লাস সোলো ৪০১(কে) বা SEP IRA অবদান AGI-কে লাইন-এর উপরে কমিয়ে দেয় (যদিও এগুলো Schedule SE কর কমাতে না)।</li>
+        <li><strong>উপকরণ, সফ্টওয়্যার এবং মার্চেন্ট ফি:</strong> ল্যাপটপ, ক্লাউড হোস্টিং, Stripe/PayPal প্রসেসিং ফি, এবং দায়বদ্ধতা বীমা সরাসরি Schedule C-এ কাটোত্তর যোগ্য।</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>আমাদের নিবেদিত টুলে আপনার সঠিক রাইট-অফ এবং H1/H2 মাইলেজ বিভাজন পরীক্ষা করুন: <a href="/self-employed-deductions-calculator/">কেটে নেওয়া এবং মাইলেজ</a></p>
 
       <h2>আন্তর্জাতিক ফ্রিল্যান্স ট্যাক্স: ইউএস বনাম ইউকে (এইচএমআরসি), কানাডা (সিআরএ) ও অস্ট্রেলিয়া (এটিও)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>যুক্তরাষ্ট্রের বাইরে স্ব-নিযুক্তি নিয়মগুলি খুব ভিন্ন, তাই আমাদের ক্যালকুলেটরে HMRC (UK), CRA (কানাডা), এবং ATO (অস্ট্রেলিয়া) এর পাশাপাশি US IRS ২০২৬ নিয়মের জন্য সমর্পিত ট্যাব রয়েছে।</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>আধিকারিক এলাকা (২০২৬-২৭)</th>
+              <th>কর-মুক্ত থ্রেশহোল্ড / বি পি এ</th>
+              <th>স্ব-নিযুক্ত সামাজিক / স্বাস্থ্য কর</th>
+              <th>কাজের উদাহরণ কর ও কার্যকর হার</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>মার্কিন যুক্তরাষ্ট্র (IRS ২০২৬)</strong></td><td>$১৬,১০০ স্ট্যান্ডার্ড ডিডাকশন (সিঙ্গেল) + ২০% QBI</td><td>১৫.৩% SE ৯২.৩৫% এর ওপর ($১৮৪,৫০০ SS ক্যাপ)</td><td>$১,০০,০০০ লাভ (০% রাজ্য): $২২,৩৬৫ (২২.৪%)</td></tr>
+            <tr><td><strong>যুক্তরাজ্য (HMRC ২০২৬/২৭)</strong></td><td>£১২,৫৭০ ব্যক্তিগত ভাতা (£১০০,০০০-এর ওপর টেপার হয়)</td><td>ক্লাস ৪ NIC: ৬% (£১২,৫৭০ থেকে £৫০,২৭০) + ২% উপরে</td><td>£৬০,০০০ লাভ: £১৩,৮৮৯ (২৩.১%)</td></tr>
+            <tr><td><strong>কানাডা (CRA 2026, ON)</strong></td><td>CA$16,452 ফেডারেল BPA (১৪% নিম্নতম ব্র্যাকেট)</td><td>CPP ১১.৯০% ($৩,৫০০ থেকে $৭৪,৬০০ YMPE, সর্বোচ্চ $৮,৪৬১)</td><td>CA$৮০,০০০ লাভ (ON): CA$২১,২০১ (২৬.৫%)</td></tr>
+            <tr><td><strong>অস্ট্রেলিয়া (ATO 2026-27)</strong></td><td>A$১৮,২০০ ট্যাক্স-ফ্রি থ্রেশহোল্ড (স্টেজ ৩ রেট)</td><td>২.০% মেডিকেয়ার লেভি (A$২৭,২২২-এর উপরে শেড-ইন)</td><td>A$১০০,০০০ লাভ: A$২২,৫২০ (২২.৫%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>১০৯৯-এনইসি, ১০৯৯-কে ও গিগ ইকোনমি ট্যাক্স নিয়ম (উবের, ডোরড্যাশ, ইটসি ও এয়ারবিএনবি)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>আয় Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), অথবা Form 1099-MISC-এ আসুক না কেন, বার্ষিক নিট লাভ $৪০০ পৌঁছালে করযোগ্য স্ব-নিয়োগ রাজস্ব Schedule C-এ প্রবাহিত হয়।</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>রাইডশেয়ার ও ডেলিভারি (Uber, Lyft, DoorDash, Instacart):</strong> Schedule C-এ টিপসসহ মোট প্ল্যাটফর্ম পে-আউট রিপোর্ট করুন, তারপর H1/H2 IRS ব্যবসায়িক মাইল, সার্ভিস ফি, এবং ব্যবসায়িক মোবাইল প্ল্যান খরচ বাদ দিন।</li>
+        <li><strong>ই-কমার্স ও ক্রিয়েটররা (Etsy, Shopify, YouTube, Upwork):</strong> পণ্য বিক্রয়ের খরচ, ডাকখরচ, প্যাকেজিং, তালিকা ফি, সফটওয়্যার সাবস্ক্রিপশন এবং ক্যামেরা বা স্টুডিও সরঞ্জামের খরচ কাটিয়ে নিন।</li>
+        <li><strong>অল্প সময়ের ভাড়া (Airbnb, VRBO):</strong> সাধারণ নিষ্ক্রিয় ভাড়া Schedule E-এ রিপোর্ট করা হয় এবং Schedule SE কর প্রযোজ্য হয় না, যেখানে উল্লেখযোগ্য অতিথি সেবা সহ থাকার ক্ষেত্রে Schedule C প্রযোজ্য।</li>
       </ul>
     </article>
 

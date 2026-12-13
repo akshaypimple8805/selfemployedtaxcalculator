@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Avustraliya (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85 000 net profit-da, S-Corp seçimi ilə ~$46 750 reasonable W-2 maaşı ilə FICA ~$4 857/ylı (~-~$2 357 net ~$2 500 payroll/1120-S xaricə)</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Xəbərnəyi Kopyala</button>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple tərəfindən qurulub və IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 və ATO 2026-27 schemalara görə təsdiq olub. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Author &amp; Verification:</strong> Akshay Pimple tərəfindən qurulub və IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 və ATO 2026-27 schemalara görə təsdiq olub. See our <a href="/about/">Əsas və Formulə Metodologiyası</a> səhifə və ya mütəxəssəs kalkulyatorlara keçin: <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; Mileage</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Tam 2026 Self-Employed &amp; 1099 Vergı Rehberi (Formüller, Bracket &amp; Məşq Məsələləri)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>1099 və W-2 taxes 2026-ci il üçün (ABD, UK, CA və AZ)</h2>
+      <p>Əməkdaş vergilərni düzgün hesablamaq, əməkdaş SS və Medicare sosial sigorta taxlarını proqressiv federal və eyalət gəlgir tax bracketlarından ayırt etməyə daxildir. Çox internet instrumentləri 92.35% Schedule SE təyyarəsinə, 20% Section 199A QBI inkazına və ya W-2 işi var olduğunda sosial sigortanın iki dəfə cəldirilməsi səbəbindən səhvliklər yaradır. Aşağı 2026-cı il numerical frameworku bu hesabatçıya malikdir.</p>
 
       <h2>Nə qədər Self-Employment Vergı $30k, $50k və $100k-da?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Sadətax payers (tek dəfəə) sıfır gəlgir tax eyalətində 2026 standart cəxd ($16,100) və 20% QBI inkazı əhatə edərək, ümumi federal plus əməkdaş vergisi $5,181 ($30,000 net cəddə 17.27%), $9,732 ($50,000 net cəddə 19.46%) və $22,365 ($100,000 net cəddə 22.36%) bərabərdir. Kalifornya və New York eyalətində eyalət gəlgir tax əlavə edərək ümumi cəhd 3% və 7% arasında artır.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 Nəticə (Bekar, 0% Dövlət)</h3><p>SG vergisi $4,239 (14,13%) təşkil edir, bu da $2,119 yarım-SG kəsintisi və $2,356 QBI kəsintisinə səbəb olur. Vergi olmazlığı $9,424-a düşürülür, nəticədə yalnız $942 federal əməkdar vergi və ümumi $5,181 vergi ($1,295 hər çeyrekdə).</p></div>
+        <div class="eave-box"><h3>$50,000 Nəticə (Bekar, 0% Dövlət)</h3><p>SG vergisi $7,065, yarım-SG $3,532, QBI isə $6,074-ü silir. $16,100 standart kəsintidən sonra $24,294 10% və 12% federal vergilərə məruz qalır, nəticədə $2,667 federal vergi və ümumi $9,732 vergi ($2,433 hər çeyrekdə).</p></div>
+        <div class="eave-box"><h3>$100,000 Nəticə (Bekar, 0% Dövlət)</h3><p>SG vergisi $14,130 ($7,065 yarım-SG kəsintisi), QBI $15,367-ü silir və vergi olmazlığı $61,468-a çatır. Federal əməkdar vergi $8,235 artırır, ümumi vergi $22,365 (22,36% effektiv faiz, $5,591 hər çeyrekdə).</p></div>
+        <div class="eave-box"><h3>$400 Təqdim Etmə Səhi vs. 1099 Səhi</h3><p>Yıllıq net gəliriniz 400 dollara çatdıqda Schedule SE vergi ödeməklə məcburulsunuz, DoorDash, Uber, Etsy, Upwork və ya Airbnb-dən Form 1099-NEC, 1099-MISC və ya 1099-K almasa da. Yalnız brüt gəlir vergiyi aktivləşdirmir, əgər həqiqi Schedule C xərcləri net gəliri 400 dollardan aşağı salarsa.</p></div>
       </div>
 
       <h2>15.3% SE Rate Necə 14.13% Etkilə Qeyd Olunur Net Kar Üstününde</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Amerikanın qonunşu işə gönülschərci vergisi oranı 15,3%dir (12,4% Sosial Təminat və 2,9% Medicare), lakin Schedule SE bu 15,3%-i yalnız işinizdən əldə etdiyiniz net gəlirin 92,35%-inə tətbiq edir. Çünki 0,153 * 0,9235 = 0,1412955, net Schedule C gəliri üzrə həqiqi effektiv işə gönülschərci vergisi oranı Sosial Təminat əməka limitinə qədər 14,13%dir.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>1 addım (Nəticə Gelir): SG Bazası = Nəticə * 0,9235 (Nəticə $400 və ya daha çox olduqda tətbiq olunur)</code><br>
+        <code>2 addım (Sosial Təminat 12,4%): SS Vergisi = min(SG Bazası, max(0, $184,500 - W-2 Maaş)) * 0,124</code><br>
+        <code>3 addım (Medicare 2,9% + 0,9%): Medicare = (SG Bazası * 0,029) + Əlavə Medicare 0,9% ($200k/$250k-dən yuxarı)</code><br>
+        <code>4 addım (Yarım-SG Düzeltməsi): Kəsilə Ola Bilən SG = (SS Vergisi + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Nəzarətçilər 92.35% ilə 100% arasında fərqlənməsini necə təhlil edir? Tədrisiyyat xadimləri (W-2) tərəfindən ödənilən 7.65% gəlir və FICA gəlir vergisi employer tərəfindən ödənilən payroll tax məqsədi ilə bərabərdir. Bağımsız xadimlərə SE tax (100% - 7.65% = 92.35%) hesabı edərkən 7.65% in discount verilməsi və nəticə yaradığından sonraki yarım yaradılma yaradılmalarının above-the-line deductionu, məzənnə sahiblərini W-2 compensation strukturaları ilə bərabər tutmaq üçün nəzərdə tutulub.</p>
 
       <h2>2026 Federal Income Tax Bracketları, W-2 Koordinasyon &amp; 20% QBI Reduction</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Əhalinin yarım yaradılma yaradılma SE taxı, Solo 401(k) katkıları və xadimlərə aid sağlıq sigortası cəmlənən gəlirdən çıxarıldıktan sonra, federal gəlir vergisi 2026 progressive bracketlar (10% ilə 37% arasında) 2026 standart cəkmə ($16,100 Tek, $32,200 Əhli həyəcan, $24,150 Baş verən ev sərtlisi) yuxarıda tətbiq edilir. Ən çox Schedule C xidmətləri, Section 199A əsasında yaxın gəlirdən 20% qədər yaxın iş gəlirini dəyektirə bilər.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 Vergili Qiyməti</th>
+              <th>Bekar (Standart Kəsintə: $16,100)</th>
+              <th>Uğurlu Evlədlər Birlikte Təqdim ($32,200)</th>
+              <th>Aile Başçısı ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>$640,600-dən çox</td><td>$768,700-dən çox</td><td>$640,600-dən çox</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 Maaşın $184,500 Sosial Təminat Səhi ilə Nəzərdən Keçirilməsi</h3>
+      <p>Köhnə müşavirlər və gig işçilər W-2 günlük işini 1099-NEC layihələri ilə birgə saxlaya bilərlər. 2026-cı ildə IRS Sosyal Təminat əməkdaşlığı limiti birləşmiş W-2 və öz-ə işə götürən gəlirlər üzrə 184 500 dollardır. 150 000 dollarlıq W-2 maaş və 100 000 dollarlıq net 1099 profit 34 500 dolları 12,4% Sosyal Təminat (4 278 dollar), 2,9% Medicare (2 678 dollar) və 0,9% Əlavə Medicare (381 dollar)ə açar, nəticədə ümumi SE vergisi 7 337 dollar olur, 14 130 dollar əvəzində.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI Deduction (Section 199A) Sınırları</h3>
+      <p>199A Səxsi İş Gəliri kəsintisi net Schedule C iş gelirinin 20%-ini (yarım SE, Solo 401(k) və SE sağlık sığortası sonra) və ya QBI-dən əvvəl vergi əldə gəlirinin 20%-ini kəsir, hansı kiçikdirsə o. Tam 20% QBI 201 775 dollar Single/HoH və 403 500 dollar MFJ vergi əldə gəlirindən aşağı tətbiq olunur.</p>
 
       <h2>25% Qeydiyyatın Müstəqil İstənədlər və Bağımsız İşçilər üçün Yeterli Mi?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Populyar 25% qaydası, əyləncəli qazanc qısayolu kimi asıl proprietor (solo işçi) $50 000-dən $100 000 qədər qazanc edərkən, əmək haqqı mərcsiz eyalətdə və ya Scheduled C (köməkçılıq xarçamlara) inzibatiyyat indirmlərini əhəmiyyətli görürsə işlədilir. $85 000 net qazancda Kaliforniyada, ümumi vergi məbləği $21 158 (24.9%) bərabərdir, əksə 9%+ əmək haqqı mərcsiz eyaletlərindəki yüksək gəlirli şəxslər 30%-35% etibarlı effektli vergi nisbələri yuxarıda qalır.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18% ile 22% arasında ayırabilirsiniz:</strong> 45.000 AZN altında net kar olan yan işleri veya yüksek yol harcaması yapan vergi dışı eyaletlerdeki dosyalar (TX, FL, WA, NV, TN, SD, WY, AK, NH),</li>
+        <li><strong>25% ile 28% arasında ayırabilirsiniz:</strong> Tam zamanlı serbest çalışanlar 60.000 ile 120.000 AZN kazanımlarıyla orta vergi eyaletlerinde (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>30% ile 35% arasında ayırabilirsiniz:</strong> 130.000 AZN üzeri net kar eden sözleşmenliler, CA, NY, NJ, OR, MN veya DC eyaletlerinde yaşayanlar veya yüksek W-2 maaşının üzerine 1099 geliri ekleyenler.</li>
       </ul>
 
       <h2>S-Corp Seçimi və Sole Proprietor LLC: Qəddə Incorporation Vergı Spardar?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS Form 2553 vasitəsilə S-Korporasiya vergi rejiminə seçmək, consistently (consistent) net qazancın $75 000-dan $90 000-ə qədər artdıqda, net vergi məbləklərindən sonraki cəmlə qazanc artışı yaradır. $184 500-dən qədər hər dollara 14.13% əmək haqqı vergi (SE tax) ödəmək əvəzinə, S-Korporasiya officer (w-2) maasının FICA ilə, və ya əmək haqqı mərcsiz sahibə təminatlarının (owner distributions) FICA məhdudiyyatı ilə ayrılır.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Net Kar (Tek kişi, 0% Eyalet)</th>
+              <th>Sole Prop SE Vergisi</th>
+              <th>Federal Gelir Vergisi</th>
+              <th>Toplam Vergisi (Etkili %)</th>
+              <th>Tahmini S-Corp Net Tasarruf (£2.5k Üst Masraf)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Önerilmiyor (masraf tasarrufu aştı)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Önerilmiyor (net kazanım yok)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~3.215 AZN/ Yıl (£55.000 W-2 maaşı varsayımıyla)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~6.072 AZN/ Yıl (£82.500 W-2 maaşı varsayımıyla)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~6.314 AZN/ Yıl (£137.500 W-2 maaşı varsayımıyla)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Dedicated tool ile çalışan paketlerini sözleşme gün oranlarıyla karşılaştırın: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026-ci il 1040-ES forması: rüblük təxmini vergi müddətləri və təhlükəsiz liman qaidaları</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Müştərilər Form 1099 ödəmələrindən gəlir və FICA vergisini geri tutmadığı üçün, IRS Form 1040-ES ilə rüblük təxmini ödəmələr tələb edir, əgər təxvirləmə vaxtında 1 000 dollardan çox borcunuz olarsa. Safe Harbor qidesinə uyğun olaraq 2026-cı il vergisinin 90% və ya 2025-ci il cəmi vergisinin 100% (150 000 dollardan çox AGI olarsa 110%) ödənərək cəzələrdən qaçının.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Çeyrek</th>
+              <th>Kapsanan Gelir Dönemi</th>
+              <th>Form 1040-ES ödəniş müddəti</th>
+              <th>IRS onlayn ödəniş variantları</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026-ci il 1 yanvar – 31 mart</td><td>2026-ci il 15 aprel</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026-ci il 1 aprel – 31 may</td><td>2026-ci il 15 iyun</td><td>IRS Direct Pay, EFTPS, karta/elektron cüzdan</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026-ci il 1 iyun – 31 avqust</td><td>2026-ci il 15 sentyabr</td><td>IRS Direct Pay, EFTPS, Form 1040-ES kuponu</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026-ci il 1 sentyabr – 31 dekabr</td><td>2027-ci il 15 yanvar</td><td>Və ya tam 2026-ci il beyannamasını təqdim edərək 1 fevral 2027-ci ilə qədər ödəyin</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS rüblük müddətləri bərabər deyil: Q2 yalnız aprel və mayı, Q3 isə iyun-dan avqust-a qədər əhatə edir. W-2-də tutulan məbləği çıxaraq əksər ödənişinizi hesablayın: <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a></p>
 
       <h2>Əhəmiyyətli Schedule C məbləkləri və 2026-ci IRS standart məsafə nisbə nərvələri</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Hər 1 000 dollarlıq Schedule C iş xərcləri həm 14,13% effektiv SE vergisini, həm də marginal federal və dövlət gəlir vergisini azaldır, təpik olaraq 240–420 dollarlık pul vergisi təmiri verir. 2026-cı ildə IRS kilometr qiymətləri 1 kilometrə 0,725 dollar (H1 Yanvar–İyun) və 1 kilometrə 0,76 dollar (H2 İyul–Dekabr) təşkil edir.</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>İki 2026-ci il avtomobil yolu mesafəsi:</strong> H1-də 4 000 mil ($2 900) və H2-də 4 000 mil ($3 040) sürüş, sərvislər, təchizat və emlak üçün Schedule C-də $5 940 kəsinti yaradır.</li>
+        <li><strong>Sadəcə ofis xərcləri ($5/kvadrat fut):</strong> 300 kvadrat futa qədər olan icraətli iş yerinə qədər $1 500-ə qədər kəsinti verilir, elektrik faizləri və amortizasiya izləməyə ehtiyac olmadan.</li>
+        <li><strong>İşə gönüllü olanlar üçün sağlama sığortası və Solo 401(k):</strong> Təqaüd olmaqla tibbi premiyalar və Solo 401(k) və ya SEP IRA töhfəkləri AGI-nı yuxarıdan kəsə bilər (ancaq Schedule SE vergisini azaldır).</li>
+        <li><strong>Məbləclik, Təminat &amp; Xidmət Daxiləri:</strong> Laptoplar, bulut barındırma, Stripe/PayPal xidmət ücretləri və məsuliyyət sigortası doğrudan Schedule C-də atalınır.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Əksinatları və H1/H2 km məsafə ayrılmayı təkliflərimizdə yoxlayın: <a href="/self-employed-deductions-calculator/">Deductions &amp; Mileage</a></p>
 
       <h2>Beynəlxalq serbest işçi vergisi: ƏS (HMRC), Kanada (CRA) və Avusturya (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Öz işçilik qaydaları Ədəbiyyətdə bəzi fərqlərlə fərqlidir, bu səbəbdən hesabatımızda HMRC (Vəziyyət), CRA (Kanada) və ATO (Avusturya) üçün ayrılmış səhifələr var, həmçinin IRS 2026 qaydaları da var.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Ceyhənmərcilik (2026-27)</th>
+              <th>Vergisiz Əl Hazirçə / BPA</th>
+              <th>Öz İşçiliq Sosial / Sağlık Vergisi</th>
+              <th>Vergilən Məsəl və Etkinlik Nisbəti</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Amerika Birləşmişliyi (IRS 2026)</strong></td><td>$16,100 Standart Daxil (Ajandan) + 20% QBI</td><td>15.3% Öz İşçiliq 92.35%-də (%184,500 SS tavanı)</td><td>$100,000 gəlir (0% eyalət): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>Vəziyyət (HMRC 2026/27)</strong></td><td>£12,570 Kişi Əl Hazirçəsi (£100k-dan artıqda qalib)</td><td>Class 4 NIC: 6% (£12,570-dan £50,270-qe qədər) + 2% aşağı</td><td>£60,000 gəlir: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% ən düşük bracket)</td><td>CPP 11.90% ($3,500-dan $74,600 YMPE, max $8,461)</td><td>CA$80,000 gəlir (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Avstraliya (ATO 2026-27)</strong></td><td>A$18,200 vergisiz məhdudiyyət (3-dərəcəli tarifələr)</td><td>2,0% Medicare Levy (A$27,222-dən yuxarıda artırılır)</td><td>A$100,000 profit: A$22,520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K və Gig economy tax qaydaları (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Gəlir Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) və ya Form 1099-MISC ilə gəlsə, illik net profit $400-ə çatdıqda vergilənəbilən işə gönülschərən gəliri Schedule C-də göstərilir.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Sürücü və çatdırılma xidməti (Uber, Lyft, DoorDash, Instacart):</strong> Platforma ödəmələrini və məşqləri Schedule C-də göstərin, sonra H1/H2 IRS iş məsafələri, xidmət əməlləri və iş mobil planını çıxarın.</li>
+        <li><strong>E-ticarət və yaradıcılar (Etsy, Shopify, YouTube, Upwork):</strong> Malların satış qiymətini, poçt xərclərini, ambalajı, elan ücreti, proqram təminatı abunəsini və kamerə və ya stexnadan çıxarın.</li>
+        <li><strong>Qısa müddətli kirayə (Airbnb, VRBO):</strong> Pasiv kirayələr ümumilikdə Schedule SE vergisi olmadan Schedule E-də göstərilir, amma ziyarətçilərə geniş xidmət göstərilən qalanlar Schedule C-də göstərilir.</li>
       </ul>
     </article>
 

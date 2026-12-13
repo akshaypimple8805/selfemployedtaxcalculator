@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">VS (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australië (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Bij $85.000 nettowinst kan een S-Corp-besluitname met een redelijke W-2-salaris van ~$46.750 jaarlijks FICA met ~$4.857/jaar verminderen (~$2.357 netto na ~$2.500 payroll/1120-S overhead).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Samenvatting Kopiëren</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Brutto ZZP-omzet</td><td class="num">$100,000</td></tr>
+              <tr><td>Bedrijfsuitgaven</td><td class="num">-$15,000</td></tr>
+              <tr><td>Netto bedrijfswinst</td><td class="num">$85,000</td></tr>
+              <tr><td>Belastbaar SE-basis (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Socialezekerheidsbelasting (12,4% tot $184.500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Medicarebelasting (2,9% + 0,9% Extra)</td><td class="num">$2,276</td></tr>
+              <tr><td>Halve SE-betaling aftrek</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI-afdracht (Art. 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Federaal inkomenbelasting (1099-onderdeel)</td><td class="num">$5,790</td></tr>
+              <tr><td>Staatbelasting (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Geschatte totaalbelasting</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Neem-huis netto-winst</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Gebouwd en geverifieerd door Akshay Pimple tegenover IRS Publicatie 334, Schedule SE, Form 1040-ES, Notice 2026-10, Aankondiging 2026-11, HMRC 2026/27, CRA 2026, en ATO 2026-27 schema&#x27;s. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Auteur &amp; controle:</strong> Gebouwd en geverifieerd door Akshay Pimple tegenover IRS Publicatie 334, Schedule SE, Form 1040-ES, Notice 2026-10, Aankondiging 2026-11, HMRC 2026/27, CRA 2026, en ATO 2026-27 schema&#x27;s. Zie ons <a href="/about/">Over &amp; Formule-methodologie</a> pagina of open specifieke calculators: <a href="/quarterly-tax-calculator/">Kwartaal 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Kortingen &amp; Kilometer</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Complete 2026 Zelfstandigen &amp; 1099 Gids (Formules, Brackets &amp; Werkende Voorbeelden)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Hoe bereken je ZZP- &amp; 1099-belastingen in 2026 (VS, UK, CA &amp; AU)</h2>
+      <p>Accuraat schatten van zelfstandigenbelastingen betekent het scheiden van loon-gelijkwaardige Sociale Zekerheid en Ziektekostenbelasting van progressieve federale en staatsinkomstenbelastingcijfers. De meeste online tools falen door het 92,35% Schema SE-aanpassing over te slaan, de 20% Sectie 199A QBI-afdracht te negeren of dubbel in rekening te brengen voor Sociale Zekerheid als je al een W-2 baan hebt. Hieronder staat het complete 2026 numerieke kader dat deze calculator aandrijft.</p>
 
       <h2>Hoeveel is Zelfstandigenbelasting bij $30k, $50k en $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Voor een alleenstaande belastingplichtige in een staat zonder inkomenbelasting die de standaardaftrek van $16.100 voor 2026 en de 20% QBI-afdracht claimt, komt de totale federale plus zelfstandigenbelasting op $5.181 uit bij $30.000 nettowinst (17,27%), op $9.732 bij $50.000 nettowinst (19,46%) en op $22.365 bij $100.000 nettowinst (22,36%). Het toevoegen van staatsbelasting in Californië of New York verhoogt de totale aansprakelijkheid met 3% tot 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30.000 nettowinst (alleenstaand, 0% staat)</h3><p>SE-belasting bedraagt $4.239 (14,13%), met een aftrekbare halve SE van $2.119 en een QBI-aftrek van $2.356. Het belastbare inkomen daalt naar $9.424, wat leidt tot slechts $942 federale inkomstenbelasting en $5.181 totale belasting ($1.295 per kwartaal).</p></div>
+        <div class="eave-box"><h3>$50.000 nettowinst (alleenstaand, 0% staat)</h3><p>SE-belasting bedraagt $7.065, halve SE $3.532, en QBI verwijdert $6.074. Na de standaardaftrek van $16.100 komt $24.294 in aanmerking voor de federale schijven van 10% en 12% voor $2.667 federale belasting en $9.732 totale belasting ($2.433 per kwartaal).</p></div>
+        <div class="eave-box"><h3>$100.000 nettowinst (alleenstaand, 0% staat)</h3><p>SE-belasting bedraagt $14.130 ($7.065 aftrekbare halve SE), QBI verwijdert $15.367, en het belastbare inkomen komt uit op $61.468. Federale inkomstenbelasting voegt $8.235 toe voor $22.365 totale belasting (22,36% effectief tarief, $5.591 per kwartaal).</p></div>
+        <div class="eave-box"><h3>$400 aangifte-drempel vs. 1099-drempel</h3><p>U bent verschuldigd aan Schedule SE-belasting zodra de jaarlijkse nettowinst $400 bereikt, zelfs zonder Formulier 1099-NEC, 1099-MISC of 1099-K te ontvangen van DoorDash, Uber, Etsy, Upwork of Airbnb. Alleen bruto-inkomsten leiden niet tot belasting als legitieme Schedule C-uitgaven de nettowinst onder de $400 brengen.</p></div>
       </div>
 
       <h2>Waarom de 15,3% SE-tarief gelijk is aan een effectieve 14,13% op Netto Winst</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Het wettelijke Amerikaanse zelfstandigenbelastingtarief is 15,3% (12,4% Sociale Zekerheid plus 2,9% Medicare), maar Schedule SE past dit tarief van 15,3% alleen toe op 92,35% van uw nettowinst uit het bedrijf. Omdat 0,153 * 0,9235 = 0,1412955, is het werkelijke effectieve zelfstandigenbelastingtarief op nettowinst uit Schedule C 14,13% tot aan de limiet voor de sociale zekerheidsbijdrage.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Stap 1 (Netto-inkomen): SE-basis = Nettowinst * 0,9235 (van toepassing wanneer Nettowinst &gt;= $400)</code><br>
+        <code>Stap 2 (Sociale zekerheid 12,4%): SS-belasting = min(SE-basis, max(0, $184.500 - W-2 lonen)) * 0,124</code><br>
+        <code>Stap 3 (Medicare 2,9% + 0,9%): Medicare = (SE-basis * 0,029) + Extra Medicare 0,9% boven $200k/$250k</code><br>
+        <code>Stap 4 (Half-SE aanpassing): Aftrekbare SE = (SS-belasting + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Waarom vermenigvuldigt de IRS met 92,35% in plaats van 100%? Traditionele W-2-werknemers betalen geen inkomstenbelasting of FICA over de 7,65% loonbelasting die hun werkgever namens hen betaalt. Het geven van zelfstandigen een korting van 7,65% voordat SE-belasting wordt berekend (100% - 7,65% = 92,35%) plus een boven de streep gemaakte aftrek voor de helft van de resulterende SE-belasting houdt sole proprietors op één lijn met W-2-vergoedingsstructuren.</p>
 
       <h2>2026 Federale Inkomstenbelasting Brackets, W-2 Coördinatie &amp; 20% QBI Afdracht</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Na aftrek van de helft van uw zelfstandigenbelasting, Solo 401(k)-bijdragen en zelfstandigen-ziektekosten van het totale inkomen, wordt federale inkomstenbelasting toegepast over zeven 2026 progressieve tariefbannen (10% tot 37%) boven de 2026 standaardaftrek ($16.100 alleenstaand, $32.200 Gemeenschappelijk verwerkt, $24.150 Hoofd van het huishouden). De meeste Schedule C-bedrijven kunnen ook maximaal 20% aftrekken van gekwalificeerde bedrijfsinkomsten onder Sectie 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 Belastingtarief</th>
+              <th>Alleenstaand (Standaardaftrek: $16.100)</th>
+              <th>Gehuwd, gezamenlijke aangifte ($32.200)</th>
+              <th>Hoofd van huishouden ($24.150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Boven $640.600</td><td>Boven $768.700</td><td>Boven $640.600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Hoe W-2 lonen de $184.500 Sociale zekerheid-limiet coördineren</h3>
+      <p>Veel consultants en gig workers combineren een W-2 dagbaan met 1099-NEC-projecten. In 2026 is de IRS Social Security-wagelimiet $184.500 voor de gecombineerde W-2- en zelfstandige inkomsten. Een verdienste van $150.000 aan W-2-lonen plus $100.000 nettowinst uit 1099 laat slechts $34.500 bloot aan 12,4% Social Security ($4.278), plus 2,9% Medicare ($2.678) en 0,9% Additional Medicare ($381), wat neerkomt op $7.337 totale SE-belasting in plaats van $14.130.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>Korting 20% QBI (Section 199A) Limieten</h3>
+      <p>De Section 199A Qualified Business Income-aftrek vermindert 20% van je nettowinst uit Schedule C (na halve SE, Solo 401(k) en SE-ziektekostenverzekering) of 20% van het belastbare inkomen vóór QBI, afhankelijk van wat het laagst is. De volledige 20% QBI geldt onder $201.775 voor alleenstaanden/hoofd van huishouden en $403.500 voor gezamenlijke aangifte.</p>
 
       <h2>Is de 25% regel genoeg voor freelancers en onafhankelijke contractors?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>De populaire 25%-regel werkt als praktische spaargids voor een eenmanszaak die tussen de $50.000 en $100.000 verdient in een staat zonder inkomstenbelasting of die sterke Schedule C-posten kan claimen. Bij $85.000 nettowinst in Californië bedraagt de totale belasting $21.158 (24,9%), terwijl hoogverdieners in staten met 9%+ inkomstenbelasting effectieve tarieven van 30% tot 35% tegenkomen.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Reserveren 18% tot 22%:</strong> Zijbusinessjes onder $45.000 nettowinst in staten zonder inkomstenbelasting (TX, FL, WA, NV, TN, SD, WY, AK, NH), of declaranten met zware kilometeraftrek.</li>
+        <li><strong>Reserveren 25% tot 28%:</strong> Volledige freelancers die $60.000 tot $120.000 verdienen in staten met matige belasting (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Reserveren 30% tot 35%:</strong> Contractoren die meer dan $130.000 nettowinst verdienen, wonen in CA, NY, NJ, OR, MN of DC, of 1099-omzet stapelen boven een hoog W-2 salaris.</li>
       </ul>
 
       <h2>S-Corp Verkiezing vs. Eenmanszaak LLC: Wanneer bespaart incorporatie belasting?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Het kiezen van S-Corporation-belasting via IRS Form 2553 levert na aftrek van kosten meestal belastingbesparing op, zodra de jaarlijkse nettowinst consistent boven de $75.000 tot $90.000 uitkomt. In plaats van 14,13% zelfstandigenbelasting over elk dollar tot $184.500, verdeelt een S-Corp winst in een redelijk W-2 ambtelijk salaris (met FICA) en FICA-vrije eigenaarsuitkeringen.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Netto Winst (Enkel, 0% Staatsbelasting)</th>
+              <th>Zelfstandigenbelasting SE</th>
+              <th>Federal Inkomenbelasting</th>
+              <th>Totaal Belasting (Effectief %)</th>
+              <th>Geschatte S-Corp Net Sparen (Na $2.5k Overhead)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Niet aanbevolen (overhead overtreedt besparing)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Niet aanbevolen ($0 netto winst)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3.215/jaar netto (aangenomen $55.000 W-2 salaris)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6.072/jaar netto (aangenomen $82.500 W-2 salaris)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6.314/jaar netto (aangenomen $137.500 W-2 salaris)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Vergelijk medewerker-gelijke pakketten tegen contractor dagtarieven met onze specifieke tool: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES Kwartaal Geschatte Belasting Deadlines &amp; Safe Harbor Regels</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Omdat klanten geen inkomen- of FICA-belastingen inhoudt van Form 1099-betalingen, verwacht de IRS kwartaalschattingbetalingen via Form 1040-ES zodra u tegen aflossing $1.000 of meer verschuldigd bent. Vermijd boetes onder de Safe Harbor-regel door 90% van het belastingbedrag van 2026 te betalen of 100% van het totale belastingbedrag van 2025 (110% boven $150.000 AGI).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>Kwartaal 2026</th>
+              <th>Inkomensperiode</th>
+              <th>Formulier 1040-ES Intermiddels</th>
+              <th>IRS Online Betaalopties</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 januari tot 31 maart 2026</td><td>15 april 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 april tot 31 mei 2026</td><td>15 juni 2026</td><td>IRS Direct Pay, EFTPS, betaalkaart/portemonnee</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 juni tot 31 augustus 2026</td><td>15 september 2026</td><td>IRS Direct Pay, EFTPS, formulier 1040-ES-coupons</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 september tot 31 december 2026</td><td>15 januari 2027</td><td>Of volledige 2026-aangifte indienen + betalen vóór 1 februari 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS kwartaalperioden zijn ongelijkmatig: Q2 omvat alleen april en mei, terwijl Q3 juni t/m augustus omvat. Bereken uw exacte termijn na aftrek W-2 inhouding: <a href="/quarterly-tax-calculator/">Kwartaal 1040-ES</a></p>
 
       <h2>Top-aftrekposten voor Schema C &amp; Dubbele standaard kilometervergoedingspercentages 2026</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Elk $1.000 aan Schedule C zakelijke aftrekposten verlaagt zowel uw effectieve SE-belasting van 14,13% als de marginale federale en staatsbelasting, wat typisch $240 tot $420 aan contant belastingbespaart. In 2026 zijn de IRS kilometervergoedingen $0,725/mijl (H1 jan-jun) en $0,76/mijl (H2 jul-dec).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Dubbele 2026 Zakelijke Rijkilometers:</strong> 4.000 kilometers rijden in H1 ($2.900) en 4.000 kilometers in H2 ($3.040) levert een $5.940 Schedule C-post voor rideshare, levering en onroerend goed.</li>
+        <li><strong>Vereenvoudigd Thuisbureau ($5/m²):</strong> Exclusief regelmatig werkplek tot 300 m² levert maximaal $1.500 op zonder het bijhouden van energiekosten of afschrijvingen.</li>
+        <li><strong>Zelfstandige Ziektekostenverzekering &amp; Solo 401(k):</strong> Kwalificatie medische premies plus Solo 401(k) of SEP IRA-bijdragen verlagen AGI boven de streep (hoewel ze de Schedule SE-belasting niet verminderen).</li>
+        <li><strong>Uitrusting, Software &amp; Kosten voor handelaars:</strong> Laptops, cloud hosting, Stripe/PayPal verwerkingskosten en aansprakelijkheidsverzekering kunnen direct worden afgetrokken op Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Test uw exacte aftrekposten en H1/H2 mijlverspreiding in onze specifieke tool: <a href="/self-employed-deductions-calculator/">Kortingen &amp; Kilometer</a></p>
 
       <h2>Internationaal freelance belasting: VS vs. VK (HMRC), Canada (CRA) &amp; Australië (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Zelfstandigenregels verschillen aanzienlijk buiten de Verenigde Staten, daarom bevat onze calculator aparte tabbladen voor HMRC (Verenigd Koninkrijk), CRA (Canada) en ATO (Australië) naast de Amerikaanse IRS-regels van 2026.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Jurisdictie (2026-27)</th>
+              <th>Belastingvrije drempel / BPA</th>
+              <th>Zelfstandigen Sociale / Gezondheidsbelasting</th>
+              <th>Voorbeeldberekening Belasting &amp; Effectief Tarief</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Verenigde Staten (IRS 2026)</strong></td><td>$16.100 Standaard aftrek (enkele) + 20% QBI</td><td>15,3% SE op 92,35% ($184.500 SS-cap)</td><td>$100.000 winst (0% staatsbelasting): $22.365 (22,4%)</td></tr>
+            <tr><td><strong>Verenigd Koninkrijk (HMRC 2026/27)</strong></td><td>£12.570 Persoonlijke vrijstelling (taper over £100k)</td><td>Class 4 NIC: 6% (£12.570 tot £50.270) + 2% boven</td><td>£60.000 winst: £13.889 (23,1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16.452 Federale BPA (14% laagste tarief)</td><td>CPP 11,90% ($3.500 tot $74.600 YMPE, max $8.461)</td><td>CA$80.000 winst (ON): CA$21.201 (26,5%)</td></tr>
+            <tr><td><strong>Australië (ATO 2026-27)</strong></td><td>A$18.200 belastingvrije drempel (Stage 3 tarieven)</td><td>2,0% Medicare-heffing (afbouw boven A$27.222)</td><td>A$100.000 winst: A$22.520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Belregels voor de gig-economie (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Of het inkomen nu op Formulier 1099-NEC, Formulier 1099-K (Stripe, PayPal, Etsy, eBay) of Formulier 1099-MISC verschijnt, belastbare zelfstandigenomzet komt op Schedule C zodra de jaarlijkse nettowinst $400 bereikt.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Ridehailing &amp; Bezorging (Uber, Lyft, DoorDash, Instacart):</strong> Geef bruto platformuitbetalingen plus fooien op op Schedule C, trek dan H1/H2 IRS-zakelijke kilometers, servicekosten en zakelijke mobiele abonnementskosten af.</li>
+        <li><strong>E-commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Trek kostprijs van verkochte goederen, portoverzendkosten, verpakking, inschrijvingskosten, softwareabonnementen en camera- of studioapparatuur af.</li>
+        <li><strong>Kortetermijnverhuur (Airbnb, VRBO):</strong> Passieve verhuur komt over het algemeen op Schedule E zonder Schedule SE-belasting, terwijl verblijven met aanzienlijke gastendiensten onder Schedule C vallen.</li>
       </ul>
     </article>
 

@@ -111,7 +111,7 @@
         <a href="/ja/" class="active" aria-current="page">税金計算機</a>
         <a href="/quarterly-tax-calculator/">四半期1040-ES</a>
         <a href="/self-employed-deductions-calculator/">控除・走行距離</a>
-        <a href="/1099-vs-w2-calculator/">1099対W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>
         <a href="#tax-guide">税金ガイド</a>
         <a href="/contact/">お問い合わせ</a>
       </nav>
@@ -138,7 +138,7 @@
       <a href="/ja/" class="micro-pill active" aria-current="page">1099 &amp; 自営業税</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">四半期1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">控除・走行距離</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099対W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 vs W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">米国（IRS 2026）</button>
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">30万円 副業</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">50万円 フリーランス</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">100万円 契約社員</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">100万円 + 150万円 W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">10万ドル＋15万ドル W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">純利益8万5000ドルの場合、S-Corp選択と約4万6750ドルの妥当なW-2給与により、FICAを年間約4857ドル（給与計算・1120-S申告費用約2500ドル差し引き後、純約2357ドル）削減できます。</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">概要をコピー</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>自営業総収入</td><td class="num">$100,000</td></tr>
+              <tr><td>事業費用</td><td class="num">-$15,000</td></tr>
+              <tr><td>事業純利益</td><td class="num">$85,000</td></tr>
+              <tr><td>課税SEベース（92.35％）</td><td class="num">$78,498</td></tr>
+              <tr><td>社会保障税（12.4％、18万4500ドルまで）</td><td class="num">$9,734</td></tr>
+              <tr><td>メディケア税（2.9％＋0.9％追加税）</td><td class="num">$2,276</td></tr>
+              <tr><td>SE税の半額控除</td><td class="num">-$6,005</td></tr>
+              <tr><td>20％QBI控除（第199A条）</td><td class="num">-$12,579</td></tr>
+              <tr><td>連邦所得税（1099分）</td><td class="num">$5,790</td></tr>
+              <tr><td>州所得税（カリフォルニア州）</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>推定税総額</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>手取り純利益</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimpleによって作成され、IRS Publication 334、Schedule SE、Form 1040-ES、Notice 2026-10、Announcement 2026-11、HMRC 2026/27、CRA 2026、およびATO 2026-27のスケジュールに基づいて検証されました。 See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>著者・検証：</strong> Akshay Pimpleによって作成され、IRS Publication 334、Schedule SE、Form 1040-ES、Notice 2026-10、Announcement 2026-11、HMRC 2026/27、CRA 2026、およびATO 2026-27のスケジュールに基づいて検証されました。 詳細は <a href="/about/">著者と式の方法論</a> ページまたは専用の計算機を開きます: <a href="/quarterly-tax-calculator/">四半期1040-ES</a>, <a href="/self-employed-deductions-calculator/">控除・走行距離</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>2026年セルフ雇用・1099税ガイド（公式、税率区分および実例）</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>2026年版 自営業者・1099税金計算ガイド（米国、英国、カナダ、オーストラリア）</h2>
+      <p>自営業者の税金を正確に見積もるには、給与相当の社会保障税とメディケア税を、連邦および州の累進所得税率区分から分離する必要があります。ほとんどのオンラインツールは、Schedule SEの92.35%調整を省略したり、第199A条QBI控除の20%を無視したり、W-2の仕事を既に持っている場合に社会保障税を二重に課したりすることで失敗します。以下は、この計算機を支える2026年の完全な数値フレームワークです。</p>
 
       <h2>$30k、$50k、$100kでのセルフ雇用税はいくら？</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>単身者で所得税のない州に住み、2026年の標準控除（16,100ドル）とQBI控除20%を適用する場合、連邦税と自営業税の合計は、純利益30,000ドルで5,181ドル（17.27%）、50,000ドルで9,732ドル（19.46%）、100,000ドルで22,365ドル（22.36%）となります。カリフォルニア州またはニューヨーク州の州所得税を加えると、総負担は3%から7%増加します。</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>30,000ドルの純利益（単身者、0%州税）</h3><p>自己雇用税が4,239ドル（14.13%）となり、半分の自己雇用税控除が2,119ドル、QBI控除が2,356ドルとなります。課税所得が9,424ドルに下がり、連邦所得税が942ドル、合計税額が5,181ドル（1四半期あたり1,295ドル）となりました。</p></div>
+        <div class="eave-box"><h3>50,000ドルの純利益（単身者、0%州税）</h3><p>自己雇用税が7,065ドルとなり、半分の自己雇用税控除が3,532ドル、QBI控除が6,074ドルです。標準控除16,100ドルを差し引いた後、24,294ドルが10%と12%の連邦税率区分に該当し、連邦税が2,667ドル、合計税額が9,732ドル（1四半期あたり2,433ドル）となりました。</p></div>
+        <div class="eave-box"><h3>100,000ドルの純利益（単身者、0%州税）</h3><p>自己雇用税が14,130ドル（半分の自己雇用税控除7,065ドル）となり、QBI控除が15,367ドルとなります。課税所得が61,468ドルとなり、連邦所得税が8,235ドル加算され、合計税額が22,365ドル（実効税率22.36%、1四半期あたり5,591ドル）となりました。</p></div>
+        <div class="eave-box"><h3>400ドル申告基準 vs. 1099基準</h3><p>年間純利益が400ドルに達すると、DoorDash、Uber、Etsy、Upwork、AirbnbからForm 1099-NEC、1099-MISC、または1099-Kを受け取っていなくても、Schedule SE税を支払う必要があります。正当なSchedule C経費で純利益が400ドルを下回る場合、売上高だけでは税が課されません。</p></div>
       </div>
 
       <h2>15.3%のSE税率が純利益に対する実効14.13%に等しい理由</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>米国の法定自己雇用税率は15.3%（社会保険12.4%＋メディケア2.9%）ですが、Schedule SEはその15.3%を納税者の純事業利益の92.35%にのみ適用します。0.153 × 0.9235 = 0.1412955なので、Schedule C利益に対する実効自己雇用税率は14.13%となり、社会保険賃金上限まではその税率が適用されます。</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>ステップ1（純収入）：SE基礎額 = 純利益 × 0.9235（純利益が400ドル以上の場合に適用）</code><br>
+        <code>ステップ2（社会保険12.4%）：社会保険税 = min(SE基礎額, max(0, 184,500ドル - W2給与)) × 0.124</code><br>
+        <code>ステップ3（メディケア2.9% + 0.9%）：メディケア税 = (SE基礎額 × 0.029) + 追加メディケア0.9%（20万ドル/25万ドルを超える場合）</code><br>
+        <code>ステップ4（半分の自己雇用税調整）：控除可能な自己雇用税 = (社会保険税 + メディケア2.9%) × 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>なぜIRSは100%ではなく92.35%を乗算するのか。従来のW-2従業員は、雇用主が代わりに支払う7.65%の給与税負担分について所得税やFICAを支払わない。独立請負業者にSE税（100% - 7.65% = 92.35%）を計算する前に7.65%の割引を与え、その結果のSE税の半分を所得控除とすることで、個人事業主をW-2の報酬構造と同等に保つ。</p>
 
       <h2>2026年連邦所得税税率区分、W-2調整および20% QBI控除</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>総所得から自営業税の半分、ソロ401(k)拠出額、自営業者健康保険料を差し引いた後、2026年の標準控除（単身16,100ドル、夫婦別途申告32,200ドル、世帯主24,150ドル）を超えた金額に対して、2026年の7段階の累進税率（10%から37%）で連邦所得税が適用される。Schedule Cの事業の多くは、Section 199Aに基づき適格事業所得の最大20%を控除できる。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026年税率</th>
+              <th>単身者（標準控除：16,100ドル）</th>
+              <th>夫婦共同申告（32,200ドル）</th>
+              <th>世帯主（24,150ドル）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>640,600ドルを超える</td><td>768,700ドルを超える</td><td>640,600ドルを超える</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2給与が社会保険上限184,500ドルとどのように連携するか</h3>
+      <p>多くのコンサルタントとギグワーカーは、1099-NECのプロジェクトと並行してW-2の日中仕事を持っています。2026年、IRSの社会保障給与上限は、W-2と自営業の合算で$184,500です。$150,000のW-2給与に加え$100,000のネット1099利益は、社会保障税の対象となるのは$34,500のみとなり、12.4%で$4,278、2.9%のメディケア税で$2,678、0.9%の追加メディケア税で$381となり、合計$7,337の自営業税となり、$14,130ではなくなりました。</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI控除（第199A条）の制限</h3>
+      <p>第199A条に基づく資格事業所得（QBI）控除は、半分の自営業税、ソロ401(k)、SE健康保険控除後のネットSchedule C事業所得の20%、またはQBI前の課税所得の20%のうち、小さい方を20%控除します。単身/HoHで$201,775未満、MFJで$403,500未満の場合、フル20%のQBI控除が適用されます。</p>
 
       <h2>フリーランスおよび独立請負業者にとって25%ルールは十分か？</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>人気の25%ルールは、個人事業主が所得税非課税州で年間5万ドル〜10万ドルを稼ぐ場合や、強力なSchedule C控除を申告する場合の実用的な貯蓄の目安となります。カリフォルニア州で年間8万5千ドルの純利益の場合、合計税額は2万1158ドル（24.9%）となり、9%以上の所得税州の高所得者は実効税率30%〜35%に直面します。</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18%から22%を積み立てる：</strong> 州所得税のない州（TX、FL、WA、NV、TN、SD、WY、AK、NH）での年間純利益45,000ドル未満の副業、または走行距離控除が多い申告者。</li>
+        <li><strong>25%から28%を積み立てる：</strong> 中程度の税率の州（CO、IL、NC、PA、AZ、GA）で年間60,000ドルから120,000ドルを稼ぐフリーランス。</li>
+        <li><strong>30%から35%を積み立てる：</strong> 純利益130,000ドル以上の請負業者、CA、NY、NJ、OR、MN、DC在住者、または高額なW-2給与に1099収入を上乗せしている方。</li>
       </ul>
 
       <h2>S社選択 versus 個人事業主LLC：法人化はいつ税金を節約するか？</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS Form 2553によるS社課税の選択は、年間一貫した純利益が7万5千ドル〜9万ドルを超える場合に通常、手数料を差し引いた税額の節約につながります。18万4500ドルまでのすべてのドルに対して14.13%の自営業税を支払う代わりに、S社は合理的なW-2役員給与（FICAあり）とFICA免除のオーナー分配に利益を分割します。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>純利益（単身、州税0%）</th>
+              <th>個人事業主SE税</th>
+              <th>連邦所得税</th>
+              <th>総税額（実効税率%）</th>
+              <th>推定S-Corp純節税額（2,500ドルの経費差し引き後）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>推奨しません（経費が節税額を上回るため）</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>推奨しません（純利益0ドル）</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>年間約3,215ドルの純節税（W-2給与55,000ドルを前提）</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>年間約6,072ドルの純節税（W-2給与82,500ドルを前提）</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>年間約6,314ドルの純節税（W-2給与137,500ドルを前提）</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>従業員相当のパッケージと請負業者の日当を、専用ツールで比較してください： <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026年Form 1040-ES四半期予定納税の期限とセーフハーバー規則</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>クライアントはForm 1099支払いから所得税またはFICA税を源泉徴収しないため、納税時に1,000ドル以上の税額を支払う見込みの場合、IRSはForm 1040-ESによる四半期納付を期待しています。Safe Harborルールのペナルティを回避するには、2026年の税額の90%または2025年の総税額の100%（15万ドルを超えるAGIの場合は110%）を支払ってください。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026年第四半期</th>
+              <th>対象収入期間</th>
+              <th>Form 1040-ES 納付期限</th>
+              <th>IRS オンライン納付オプション</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026年1月1日から3月31日まで</td><td>2026年4月15日</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026年4月1日から5月31日まで</td><td>2026年6月15日</td><td>IRS Direct Pay, EFTPS, カード/ウォレット</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026年6月1日から8月31日まで</td><td>2026年9月15日</td><td>IRS Direct Pay, EFTPS, Form 1040-ES 申告書</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026年9月1日から12月31日まで</td><td>2027年1月15日</td><td>2026年度の確定申告を提出して2027年2月1日までに納付</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRSの四半期期間は不均等です: Q2は4月と5月のみ、Q3は6月から8月までです。W-2源泉徴収額を差し引いた正確な分割払額を計算してください: <a href="/quarterly-tax-calculator/">四半期1040-ES</a></p>
 
       <h2>Schedule Cの主要控除と2026年IRS標準走行距離率（二重）</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Schedule Cの事業費控除1,000ドルごとに、14.13%の実効SE税と連邦・州の所得税の両方が下がり、現金税として通常240ドルから420ドルの節税になります。2026年のIRSマイルージュ率は、第1四半期（1月〜6月）が1マイルあたり0.725ドル、第2四半期（7月〜12月）が1マイルあたり0.76ドルです。</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>2026年事業走行距離2台目:</strong> H1で4,000マイル、H2で4,000マイルを運転すると、 rideshare、配達、不動産に対するSchedule C控除額は$5,940になります。</li>
+        <li><strong>簡易ホームオフィス($5/平方フィート):</strong> 専用の定期的な作業スペースが300平方フィートまでであれば、utilityパーセントや減価償却を追跡することなく最大$1,500になります。</li>
+        <li><strong>個人事業主の健康保険とSolo 401(k):</strong> 適格な医療保険料とSolo 401(k)またはSEP IRAの拠出額は、ライン上のAGIを下げます（ただしSchedule SE税を下げるわけではありません）。</li>
+        <li><strong>機器、ソフトウェア、加盟店手数料：</strong> ノートパソコン、クラウドホスティング、Stripe/PayPal処理手数料、賠償責任保険はSchedule Cで直接控除できます。</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>専用ツールで正確な控除額とH1/H2走行距離の配分をテストしてください： <a href="/self-employed-deductions-calculator/">控除・走行距離</a></p>
 
       <h2>国際フリーランス税：米国対英国（HMRC）、カナダ（CRA）、オーストラリア（ATO）</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>自営業の規則は米国外で大きく異なるため、当社の計算機には米国IRS 2026規則に加えて、HMRC（英国）、CRA（カナダ）、ATO（オーストラリア）の専用タブが含まれています。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>管轄区域（2026-27）</th>
+              <th>非課税基準額／BPA</th>
+              <th>自営業者社会保険・健康保険税</th>
+              <th>税額と実効税率の計算例</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>米国（IRS 2026）</strong></td><td>標準控除16,100ドル（単身）＋20％QBI</td><td>15.3％SE（92.35％に適用、SS上限184,500ドル）</td><td>利益10万ドル（州税0％）：22,365ドル（22.4％）</td></tr>
+            <tr><td><strong>英国（HMRC 2026/27）</strong></td><td>個人控除12,570ポンド（10万ポンド超で段階的に縮小）</td><td>第4階級NIC：6％（12,570ポンドから50,270ポンド）＋2％（それ以上）</td><td>利益6万ポンド：13,889ポンド（23.1％）</td></tr>
+            <tr><td><strong>カナダ（CRA 2026、オンタリオ州）</strong></td><td>連邦BPA1万6,452カナダドル（最低税率14％）</td><td>CPP 11.90％（3,500カナダドルから74,600カナダドルYMPEまで、上限8,461カナダドル）</td><td>利益8万カナダドル（オンタリオ州）：2万1,201カナダドル（26.5％）</td></tr>
+            <tr><td><strong>オーストラリア (ATO 2026-27)</strong></td><td>A$18,200 非課税閾値 (Stage 3税率)</td><td>2.0% メディケア Levy (A$27,222 以上で段階的増加)</td><td>A$100,000 利益: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC、1099-Kおよびギグエコノミー税規則（Uber、DoorDash、Etsy、Airbnb）</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>収入が Form 1099-NEC、Form 1099-K (Stripe, PayPal, Etsy, eBay)、または Form 1099-MISC で届いた場合、年間純利益が $400 を超えると課税自営業収入が Schedule C に流れ込みます。</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>配車・配達 (Uber, Lyft, DoorDash, Instacart):</strong> プラットフォームの支払い総額とチップを Schedule C に報告し、H1/H2 IRS事業マイル、サービス料、事業用携帯プラン費用を差し引きます。</li>
+        <li><strong>EC・クリエイター (Etsy, Shopify, YouTube, Upwork):</strong> 売上原価、郵便料、包装費、掲載料、ソフトウェアサブスクリプション、カメラまたはスタジオ機材を控除します。</li>
+        <li><strong>短期レンタル (Airbnb, VRBO):</strong> 受動的な賃貸は一般的に Schedule E で報告し、Schedule SE 税はかかりませんが、顧客サービスが substantial な場合は Schedule C に該当します。</li>
       </ul>
     </article>
 

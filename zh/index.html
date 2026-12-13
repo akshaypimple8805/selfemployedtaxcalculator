@@ -111,7 +111,7 @@
         <a href="/zh/" class="active" aria-current="page">税计算器</a>
         <a href="/quarterly-tax-calculator/">季度1040-ES</a>
         <a href="/self-employed-deductions-calculator/">扣除与里程</a>
-        <a href="/1099-vs-w2-calculator/">1099 对比 W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>
         <a href="#tax-guide">税务指南</a>
         <a href="/contact/">联系我们</a>
       </nav>
@@ -138,13 +138,13 @@
       <a href="/zh/" class="micro-pill active" aria-current="page">1099 &amp; SE税</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">季度1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">扣除与里程</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 对比 W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 vs W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">美国（IRS 2026）</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">英国（HMRC 2026/27）</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">加拿大（CRA 2026）</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">澳大利亚（ATO 2026-27）</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">澳大利亚 (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">3万美元副业</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">5万美元自由职业者</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">10万美元承包商</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">10万美元 + 15万美元 W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">在净利润 85,000 美元时，S 公司选举并合理的约 46,750 美元 W-2 工资可将 FICA 降低约 4,857 美元/年（~净节省 2,357 美元，扣除约 2,500 美元的 payroll/1120-S 运营费用后）</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">复制摘要</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>自雇总收入</td><td class="num">$100,000</td></tr>
+              <tr><td>业务费用</td><td class="num">-$15,000</td></tr>
+              <tr><td>净业务利润</td><td class="num">$85,000</td></tr>
+              <tr><td>应税自雇基数 (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>社会保障税 (12.4% 至 $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>医疗保险税 (2.9% + 0.9% 附加)</td><td class="num">$2,276</td></tr>
+              <tr><td>半自雇税扣除</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI 扣除 (第 199A 条)</td><td class="num">-$12,579</td></tr>
+              <tr><td>联邦所得税 (1099 部分)</td><td class="num">$5,790</td></tr>
+              <tr><td>州所得税 (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>总估算税款</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>税后净利润</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> 由 Akshay Pimple 构建并验证，依据 IRS 出版物 334、附表 SE、表格 1040-ES、通知 2026-10、公告 2026-11、HMRC 2026/27、CRA 2026 和 ATO 2026-27 附表。 See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>作者与验证:</strong> 由 Akshay Pimple 构建并验证，依据 IRS 出版物 334、附表 SE、表格 1040-ES、通知 2026-10、公告 2026-11、HMRC 2026/27、CRA 2026 和 ATO 2026-27 附表。 查看我们的 <a href="/about/">关于与计算公式方法论</a> 页面或打开专用计算器： <a href="/quarterly-tax-calculator/">季度1040-ES</a>, <a href="/self-employed-deductions-calculator/">扣除与里程</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>2026 年自雇及 1099 税务完整指南（公式、税率档次及示例）</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>如何在 2026 年计算美国、英国、加拿大和澳大利亚的自雇与 1099 税款</h2>
+      <p>精准估算自雇税，需要将等同工资的社会保险和医疗保险税与累进的联邦和州所税税率区分开来。大多数在线工具之所以失效，是因为它们跳过了92.35%的Schedule SE调整，忽略了20%的Section 199A QBI扣除，或者在你已经持有W-2工作的情况下，对社会保险税进行双重收费。以下是2026完整的数值框架，支撑着本计算器的运行。</p>
 
       <h2>3 万美元、5 万美元和 10 万美元的自雇税是多少？</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>对于单身申报人，居住在零所得税州，并申报2026年标准扣除额（$16,100）以及20% QBI扣除，联邦税加上自雇税总额在净收益$30,000时为$5,181（17.27%），$50,000时为$9,732（19.46%），$100,000时为$22,365（22.36%）。在加利福尼亚州或纽约州申报州所得税会使总税负增加3%至7%。</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>30,000 美元净利润（单身，0% 州税）</h3><p>自雇税为 4,239 美元（14.13%），可抵扣一半自雇税 2,119 美元，QBI 扣除 2,356 美元。应税收入降至 9,424 美元，联邦所得税仅 942 美元，总税额 5,181 美元（每季度 1,295 美元）。</p></div>
+        <div class="eave-box"><h3>50,000 美元净利润（单身，0% 州税）</h3><p>自雇税为 7,065 美元，一半自雇税为 3,532 美元，QBI 扣除 6,074 美元。扣除 16,100 美元标准扣除后，24,294 美元按 10% 和 12% 联邦税率档计税，联邦所得税 2,667 美元，总税额 9,732 美元（每季度 2,433 美元）。</p></div>
+        <div class="eave-box"><h3>100,000 美元净利润（单身，0% 州税）</h3><p>自雇税达 14,130 美元（一半自雇税扣除 7,065 美元），QBI 扣除 15,367 美元，应税收入为 61,468 美元。联邦所得税增加 8,235 美元，总税额 22,365 美元（实际税率 22.36%，每季度 5,591 美元）。</p></div>
+        <div class="eave-box"><h3>400 美元申报门槛与 1099 阈值</h3><p>年净利润达到400美元即需缴纳Schedule SE税，即使未收到来自DoorDash、Uber、Etsy、Upwork或Airbnb的Form 1099-NEC、1099-MISC或1099-K。若合法的Schedule C支出使净利润低于400美元，仅凭毛收入不会触发税务义务。</p></div>
       </div>
 
       <h2>为何 15.3% 的自雇税率相当于净利润的 14.13% 实际税率</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>美国法定自雇税率为15.3%（12.4%社保税加2.9%医疗保险税），但Schedule SE仅将该15.3%税率应用于净业务利润的92.35%。由于0.153 * 0.9235 = 0.1412955，因此在社保工资上限之前，针对Schedule C净利润的真实有效自雇税率为14.13%。</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>步骤 1（净收入）：SE 基数 = 净利润 * 0.9235（适用于净利润 &gt;= 400 美元）</code><br>
+        <code>步骤 2（社会保障 12.4%）：SS 税 = min(SE 基数, max(0, 184,500 美元 - W-2 工资)) * 0.124</code><br>
+        <code>步骤 3（医疗保险 2.9% + 0.9%）：医疗保险 = (SE 基数 * 0.029) + 超过 200,000 美元/250,000 美元部分的额外医疗保险 0.9%</code><br>
+        <code>步骤 4（一半自雇税调整）：可抵扣自雇税 = (SS 税 + 医疗保险 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>为什么IRS要乘以92.35%而不是100%？传统的W-2员工不需要就其雇主代扣的7.65%工资税缴纳收入税或FICA税。在计算SE税（自雇税）前，给独立承包商打7.65%的折扣（100% - 7.65% = 92.35%），再加上半数SE税的上限扣除，能让个体户的税负结构与W-2薪酬保持一致。</p>
 
       <h2>2026 年联邦所得税税率档次、W-2 协调及 20% QBI 扣除</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>在扣除一半的自雇税、Solo 401(k)供款和自雇健康保险后，联邦所得税按2026年七档 progressive brackets（10%至37%）在2026年标准扣除额以上适用（单身$16,100，联合申报$32,200，户主$24,150）。大多数Schedule C企业还可根据Section 199A扣除合格营业收入的最高20%。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 年税率</th>
+              <th>单身（标准扣除：16,100 美元）</th>
+              <th>联合申报已婚夫妇（32,200 美元）</th>
+              <th>户主（24,150 美元）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>超过 640,600 美元</td><td>超过 768,700 美元</td><td>超过 640,600 美元</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 工资如何协调 184,500 美元社会保障上限</h3>
+      <p>许多顾问和零工工作者在保留 W-2 日常工作的同时兼职 1099-NEC 项目。2026 年，IRS 社会保障工资基数上限为 184,500 美元，适用于 W-2 和自营职业收入的合计。赚取 150,000 美元 W-2 工资加上 100,000 美元 1099 净利润，仅剩 34,500 美元需按 12.4% 缴纳社会保障税（4,278 美元），外加 2.9% 医疗保险税（2,678 美元）和 0.9% 额外医疗保险税（381 美元），合计自雇税为 7,337 美元，而非 14,130 美元。</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI 扣除额（第199A条）限制</h3>
+      <p>第 199A 条合格业务收入扣除可在扣除一半自雇税、个人 401(k) 和自雇健康保险后的净 Schedule C 业务收入基础上扣除 20%，或扣除 QBI 前应税收入的 20%，取两者较小者。应税收入低于单身/户主 201,775 美元或联合申报 403,500 美元时，可享受全额 20% QBI 扣除。</p>
 
       <h2>25% 法则对自由职业者和独立承包商是否足够？</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>流行的25%规则在独资企业主年收入5万美元至10万美元且居住于无所得税州或拥有强劲Schedule C扣除额时，是一个实用的储蓄捷径。在加州净利润8.5万美元时，总税额为21158美元（24.9%），而在9%以上所得税州的高收入者面临30%至35%的有效税率。</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>预留 18% 至 22%：</strong> 副业净利低于 45,000 美元且居住于零所得税州（TX、FL、WA、NV、TN、SD、WY、AK、NH）的纳税人，或有大量里程扣除的纳税人。</li>
+        <li><strong>预留 25% 至 28%：</strong> 全职自由职业者在中等税率州（CO、IL、NC、PA、AZ、GA）收入 60,000 至 120,000 美元。</li>
+        <li><strong>预留 30% 至 35%：</strong> 净利高于 130,000 美元的承包商，居住于 CA、NY、NJ、OR、MN 或 DC，或在高 W-2 工资之上叠加 1099 收入。</li>
       </ul>
 
       <h2>S 公司选择与独资 LLC：何时注册能节税？</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>通过IRS表格2553选举S公司税务处理，通常在年一致净利润超过7.5万美元至9万美元后产生净税后节省。与其对每一美元最高184500美元支付14.13%的自雇税，S公司将利润划分为合理的W-2官方薪资（需缴纳FICA）和FICA免税的所有者分红。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>净利润（单身，0% 所得税州）</th>
+              <th>个人独资 SE 税</th>
+              <th>联邦所得税</th>
+              <th>总税额（实效%）</th>
+              <th>估算 S-Corp 净节税额（扣除 2.5k 运营费用后）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>不推荐（运营费用超出节税额）</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>不推荐（净收益为 0）</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~每年 3,215 美元净节税（假设 55,000 美元 W-2 工资）</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~每年 6,072 美元净节税（假设 82,500 美元 W-2 工资）</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~每年 6,314 美元净节税（假设 137,500 美元 W-2 工资）</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>使用我们专门的工具，将员工等价福利包与承包商日费率进行对比： <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 年表格 1040-ES 季度预估税截止日期及安全港规则</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>由于客户不会从表格1099付款中预扣所得税或FICA税，IRS要求在申报时欠税1000美元或以上时，通过表格1040-ES进行季度预估税付款。根据安全港规则，支付2026年税款的90%或2025年总税额的100%（AGI超过15万美元的为110%），可避免罚款。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 季度</th>
+              <th>所涵盖的收入期间</th>
+              <th>Form 1040-ES 缴纳日期</th>
+              <th>IRS 线上付款选项</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026年1月1日至3月31日</td><td>2026年4月15日</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026年4月1日至5月31日</td><td>2026年6月15日</td><td>IRS Direct Pay, EFTPS, 卡/钱包</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026年6月1日至8月31日</td><td>2026年9月15日</td><td>IRS Direct Pay, EFTPS, Form 1040-ES 票据</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026年9月1日至12月31日</td><td>2027年1月15日</td><td>或提交完整的2026年申报表并于2027年2月1日前付款</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS季度期限不均：Q2仅涵盖4月和5月，而Q3涵盖6月至8月。扣除W-2预扣税后，计算您的 exact 期限金额: <a href="/quarterly-tax-calculator/">季度1040-ES</a></p>
 
       <h2>2026年 Schedule C 扣除项与双重标准里程费率</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>每1000美元的附表C业务支出可同时减少14.13%的有效自雇税和边际联邦及州所得税，通常可节省240至420美元的现金税。2026年，IRS里程费率为每英里0.725美元（上半年1月至6月）和每英里0.76美元（下半年7月至12月）。</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>2026年双业务里程:</strong> H1期间行驶4,000英里（2,900美元）和H2期间行驶4,000英里（3,040美元），可产生5,940美元的Schedule C扣除额，适用于网约车、配送和房地产。</li>
+        <li><strong>简化家庭办公（每平英尺5美元）:</strong> 专用的常规工作空间最多300平方英尺，最高可获1,500美元扣除，无需跟踪水电百分比或折旧。</li>
+        <li><strong>自雇健康保险与Solo 401(k):</strong> 符合条件的医疗保险费用加上Solo 401(k)或SEP IRA的缴纳额，可在调整后总收入（AGI）层面以上降低税负（尽管它们不降低Schedule SE税）。</li>
+        <li><strong>设备、软件与商户费用:</strong> 笔记本电脑、云托管、Stripe/PayPal 手续费以及责任保险可直接在 Schedule C 上扣除。</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>在我们专用工具中测试您的精确扣除额和 H1/H2 里程比例: <a href="/self-employed-deductions-calculator/">扣除与里程</a></p>
 
       <h2>国际自由职业税务：美国 vs. 英国 (HMRC), 加拿大 (CRA) &amp; 澳大利亚 (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>美国以外的自雇规则与国内差异巨大，因此我们的计算器除了包含 HMRC（英国）、CRA（加拿大）和 ATO（澳大利亚）专用选项卡外，还提供 2026 IRS 规则。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>管辖区 (2026-27)</th>
+              <th>免税门槛 / BPA</th>
+              <th>自雇社保/健康税</th>
+              <th>税额与有效税率示例</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>美国 (IRS 2026)</strong></td><td>标准扣除 $16,100 (单身) + 20% QBI</td><td>15.3% SE 于 92.35% ($184,500 SS 上限)</td><td>利润 $100,000 (0% 州税): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>英国 (HMRC 2026/27)</strong></td><td>£12,570 个人免税额 (£100k 以上阶梯)</td><td>Class 4 NIC: 6% (£12,570 至 £50,270) + 2% 高于此</td><td>£60,000 利润: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>加拿大 (CRA 2026, ON)</strong></td><td>CA$16,452 联邦 BPA (最低税率 14%)</td><td>CPP 11.90% ($3,500 至 $74,600 YMPE, 最高 $8,461)</td><td>CA$80,000 利润 (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>澳大利亚（ATO 2026-27）</strong></td><td>A$18,200免税起征点（第三阶段税率）</td><td>2.0%医疗保险税（A$27,222以上逐步征收）</td><td>A$100,000利润：A$22,520（22.5%）</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K 与零工经济税务规则 (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>无论收入来自Form 1099-NEC、Form 1099-K（Stripe、PayPal、Etsy、eBay）还是Form 1099-MISC，一旦年度净利润达到400美元，应税自雇收入即计入Schedule C。</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>拼车与配送（Uber、Lyft、DoorDash、Instacart）：</strong> 在Schedule C上申报平台总收入及小费，然后扣除H1/H2 IRS业务里程、服务费和业务手机套餐费用。</li>
+        <li><strong>电子商务与创作者（Etsy、Shopify、YouTube、Upwork）：</strong> 扣除销售成本、邮资、包装费、上架费、软件订阅费以及相机或摄影棚设备费用。</li>
+        <li><strong>短期租赁（Airbnb、VRBO）：</strong> 被动租赁通常在Schedule E申报且不缴纳Schedule SE税，而提供大量客人服务的住宿则适用Schedule C。</li>
       </ul>
     </article>
 

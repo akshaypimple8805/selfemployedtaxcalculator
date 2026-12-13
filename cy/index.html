@@ -111,7 +111,7 @@
         <a href="/cy/" class="active" aria-current="page">Cyfrifiadol Treth</a>
         <a href="/quarterly-tax-calculator/">Trefnol 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">Dedyniadau a Mylienti</a>
-        <a href="/1099-vs-w2-calculator/">1099 yn erbyn W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>
         <a href="#tax-guide">Canllaw Treth</a>
         <a href="/contact/">Cysylltu</a>
       </nav>
@@ -138,7 +138,7 @@
       <a href="/cy/" class="micro-pill active" aria-current="page">Treth 1099 a SE</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">Trefnol 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">Dedyniadau a Mylienti</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 yn erbyn W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 vs W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">Side Hustle £30k</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">Freelancer £50k</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">Contractor £100k</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">£100k + £150k W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Ar buddiant net $85,000, etholiad S-Corp gyda cyflog W-2 cyfriol o ~$46,750 allai leihau FICA gan ~$4,857/bl (~$2,357 net ar ôl ~$2,500 cost tâl a 1120-S).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Copi Crynodeb</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Incwm Hunangyflogedig Brwyt</td><td class="num">$100,000</td></tr>
+              <tr><td>Mân Busnes</td><td class="num">-$15,000</td></tr>
+              <tr><td>Buddiant Net Busnes</td><td class="num">$85,000</td></tr>
+              <tr><td>Sefydfa Trethiwy SE (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Treth Diogelwch Cymdeithasol (12.4% hyd at $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Treth Medicare (2.9% + 0.9 Ychwanegol)</td><td class="num">$2,276</td></tr>
+              <tr><td>Dedrwch Hanner Treth SE</td><td class="num">-$6,005</td></tr>
+              <tr><td>Dedrwch 20% QBI (Adran 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Treth Incwm Federal (Rhan 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>Treth Incwm Gwladol (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Treth Estimiwl Cyfanswm</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Buddiant Net Nôl-gyrraedd</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Gorffen a verffor gan Akshay Pimple am agafof IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, a ATO 2026-27 schedules. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Awdur a Porthiant:</strong> Gorffen a verffor gan Akshay Pimple am agafof IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, a ATO 2026-27 schedules. Gweler ein <a href="/about/">Amgen a Formula Moddriannol</a> pŵer calculatorau arbennig neu agor eu bodoliadau: <a href="/quarterly-tax-calculator/">Trefnol 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Dedyniadau a Mylienti</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Arddull Treth 2026 i Drosglair a 1099 (Formulas, Brackets a Chynhyrchion Gweithio)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Sut i Gyfrifo Trethi Hunangyflogedig a 1099 yn 2026 (US, DU, CA a AU)</h2>
+      <p>Ystyried trethi hunangyflogaeth yn uniongyrch yn ystyried gwahaniaethu trethi Cyfradd Cymdeithasol a Medicare sydd yn gyfatebol i gyflogaeth o trethi incwm federal a wladol progresiadol. Mae&#x27;r ffeithiau ar-lein yn flaenllaeth yn methu trwy ddiddymu&#x27;r addasiad 92.35% Schedule SE, amheu&#x27;r dedodiad 20% Section 199A QBI, neu ddosbarthu treth Cyfradd Cymdeithasol dwywaith pan ydych eisoes â swydd W-2. Canlyn yw fframwaith rhif 2026 cwbl sy&#x27;n pweru&#x27;r cyfrifiadur hwn.</p>
 
       <h2>Beriau o Treth Penodol i $30k, $50k, a $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Ar gyfer llenydd unigol yn wlad heb dreth incwm sy&#x27;n hawlio&#x27;r dedodiad safonol 2026 ($16,100) a&#x27;r dedodiad 20% QBI, cyfanswm treth federal a threth hunangyflogaeth yw $5,181 ar $30,000 llygad net (17.27%), $9,732 ar $50,000 llygad net (19.46%), a $22,365 ar $100,000 llygad net (22.36%). Ymchwilio i dreth incwm wladol yng Nghaliffornia neu Newydd Eyddyr yn cynyddu cyfrifoldeb trethi gyffredinol gan 3% i 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>£30,000 Profit Net (Unig, 0% Dinas)</h3><p>Taxe SE i $4,239 (14.13%), rhoi dedwydd SE awdl awr fwyaf $2,119 a dedwydd QBI $2,356. Mae income taxable i $9,424, yn sefydlu $942 i taxe federal a $5,181 olaf tax ($1,295 ar gyfer triwythnos).</p></div>
+        <div class="eave-box"><h3>£50,000 Profit Net (Unig, 0% Dinas)</h3><p>Taxe SE yn unedig i $7,065, dedwydd SE awdl awr fwyaf $3,532, a QBI i $6,074. Ar ôl y $16,100 dedwydd standard, $24,294 yn cael ei gwisgo y bwr 10% a 12% i federal tax i $2,667 a $9,732 olaf tax ($2,433 ar gyfer triwythnos).</p></div>
+        <div class="eave-box"><h3>£100,000 Profit Net (Unig, 0% Dinas)</h3><p>Taxe SE yn cael ei leihau i $14,130 ($7,065 dedwydd SE awdl awr), QBI i $15,367, a taxable income yn leol i $61,468. Mae taxe federal income tax yn cael ei leihau i $8,235 i $22,365 olaf tax (22.36% rhan barhau effeithlon, $5,591 ar gyfer triwythnos).</p></div>
+        <div class="eave-box"><h3>£400 Fflor Rhestr Rhestr vs. Threshold 1099</h3><p>Dylai gynnig treth SE am profit nett ar gyfnod y flwyddyn yn cael ei gwneud ar y $400, yn unol â phrofi 1099-NEC, 1099-MISC, neu 1099-K o DoorDash, Uber, Etsy, Upwork, neu Airbnb. Mae gynhyrchion gwerthfawr yn unig yn gallu trethio os bydd profit nett o Schedule C yn isod o $400.</p></div>
       </div>
 
       <h2>Pam ryd y 15.3% RATE SE yn cydweithio&#x27;n effeithiol 14.13% ar Profit Net</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Rydw i&#x27;n galluogi treth Sefydl US yn 15.3% (12.4% Sigorol plus 2.9% Medi), achos mae Schedule SE yn galluogi ryd hyn yn unig i 92.35% o profit nett busnesol eich hun. Er mwyn 0.153 * 0.9235 = 0.1412955, mae&#x27;r rhan benodol o treth SE ar profit nett Schedule C yn 14.13% i lawr y cap hufen swyddi Sigorol.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Llwyfan 1 (Earnings Net): SE Base = Net Profit * 0.9235 (yn cael ei ddefnyddi wrth Net Profit &gt;= $400)</code><br>
+        <code>Llwyfan 2 (Social Security 12.4%): SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
+        <code>Llwyfan 3 (Medicare 2.9% + 0.9%): Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
+        <code>Llwyfan 4 (Half-SE Adjustment): Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Pam mae&#x27;r IRS yn lluosio gan 92.35% yn hytrach na 100%? Nid yw gweithwyr traddodiadol W-2 yn talu treth incwm neu FICA ar y 7.65% o dreth cyflogau y mae eu cyflogwr yn ei talu ar eu rhan. Rhoi&#x27;r 7.65% discount hwn i gontractwyr annibynnol cyn cyfrifo treth SE (100% - 7.65% = 92.35%) yn ogystal â deduksiwn uwch-yr-lein ar hanner y treth SE canlyniadol, yn cadw&#x27;r perchenog unigol yn cyd-fafio â chyd-destunion cyflog W-2.</p>
 
       <h2>Brackete Treth Treth Federaidd 2026, Coordination W-2 a Deducti QBI 20%</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Wedi tynnu hanner eich treth cyflogaeth hunan, cyfraniadau Solo 401(k), a yswiriant iechyd cyflogwr-hunan o&#x27;ch incwm cyfanswm, mae treth incwm federal yn berthyn ar seith briwsio progresiadol 2026 (10% i 37%) uwchben y deduksiwn safonol 2026 ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Mae&#x27;r fath o busnesau Schedule C hefyd yn deductio hyd at 20% o incwm busnes cymhwysedig o dan Adran 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
               <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
+              <th>Unig (Std Ded: $16,100)</th>
               <th>Married Filing Jointly ($32,200)</th>
               <th>Head of Household ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
             <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Sut W-2 Wages yn Co-ordinio y Cap $184,500 Social Security</h3>
+      <p>Mewnyddion cynghorydd a gweithwyr gig sy&#x27;n cadw gwaith W-2 dyddiau yn unol â chynllun 1099-NEC. I 2026, llinell awdl Tai Social Security IRS yw $184,500 ar gyfer cyfansoddiad W-2 a chyfansoddiad annwyl. Nodweddion $150,000 o gwmynion W-2 plus $100,000 nett profit 1099 yn leavus $34,500 yn cael ei leihau i 12.4% Social Security ($4,278), yn unol â 2.9% Medicare ($2,678) a 0.9% Additional Medicare ($381), yn rhoi $7,337 awdl SE yn unol â $14,130.</p>
 
       <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <p>Dedwyddaeth y Section 199A QBI yn tynnu 20% o eich cyfansoddiad nett Schedule C busnes i (ar ôl half-SE, Solo 401(k), a ches assurans iechyd SE) neu 20% o eich income taxable cyn QBI, y cynnig mawr. Full 20% QBI yn berthnasol is below $201,775 Single/HoH a $403,500 MFJ taxable income.</p>
 
       <h2>A yd y Rhan 25% yn enough i Gelfyddydwyr a Chynhyrchwyr?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Mae&#x27;r rheol 25% yn ôl yn gweithio fel llwybr llacio arweiniol ar gyfer unig llywodraethwr sy&#x27;n ennill rhwng $50,000 a $100,000 yn wlad heb dreth incwm neu&#x27;n hawlio dedfodiadau cryf ar Schediwl C. Ar $85,000 elusen net yn California, cyfanswm y dreth yw $21,158 (24.9%), er mwyn y mae uchel-ennwyr yn gwledydd â thraddau incwm 9%+ yn wynebu rhannau effeithiol 30% i 35%.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Tânio 18% i 22%:</strong> Hustleau ochr o dan £45,000 elusen net yn gwledydd dim treth incwm (TX, FL, WA, NV, TN, SD, WY, AK, NH), neu wneudwyr gyda diddanau milltir mawr.</li>
+        <li><strong>Tânio 25% i 28%:</strong> Rhyddfreinc amser llawn sy’n arbed rhwng $60,000 a $120,000 yn gwledydd treth canolig (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Tânio 30% i 35%:</strong> Contractwyr sy’n arbed uwch na $130,000 elusen net, yn byw yng NG, NY, NJ, OR, MN, neu DC, neu’n tynnu arian 1099 ar ôl cyflog W-2 uchel.</li>
       </ul>
 
       <h2>Election S-Corp vs. Sole Proprietor LLC: Pryd mae Incorporation yn digwyddo Treth?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Methu trethiad S-Corporation trwy Ffurflen IRS 2553 yn arwain at arbedion treth net tan ôl ffi am bryd y mae elusen net blynyddol yn cynnyddo dros $75,000 i $90,000. Ond yn talu 14.13% treth SE ar y bob doler hyd at $184,500, mae S-Corp yn rhannu elusen i swydd W-2 swyddog priodol (gyda FICA) a dosbarthiadau perchenog heb FICA.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Elusen Net (Sengl, 0% Treth Gwlad)</th>
+              <th>Treth SE Unigryw</th>
+              <th>Treth Incwm Ffederal</th>
+              <th>Treth Cyfanswm (% Eff.)</th>
+              <th>Est. Cynlluniad Net S-Corp (Ar ôl $2.5k Costau)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Nid yw’n argymhellir (costau yn mwy nag y cynlluniadau)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Nid yw’n argymhelli ($0 ganoliaeth net)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/fl net (yn golygu cyflog W-2 o $55,000)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/fl net (yn golygu cyflog W-2 o $82,500)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/fl net (yn golygu cyflog W-2 o $137,500)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Gweler pachetau cyfatebol i gyflogwyr yn erbyn cyfraddau diwrnod contractwr gan ddefnyddio’n ein offer arbennig: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>Deadlineau Quarterly Estimated Tax 2026 Form 1040-ES a Rules Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Er bod cliennu nid ysbrydiod o dweithio neu dweud FICA taxes o dan Form 1099, mae IRS yn anghofio papur estymau cyfnodol 1040-ES o gwmpas pan fyddwch chi eisiau £1,000 neu fwy o flaenor am ymarfer amser. Gwnewch yn ddiweddar i annullu penalti yn y rule Safe Harbor drwy ei lunio 90% o ddatgan 2026 neu 100% o ddatgan total 2025 (110% uchaf £150k AGI).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>Trimestri 2026</th>
+              <th>Cyfnod o Ddigwyddiadau a Chyflenir</th>
+              <th>Hyddiad Ddiwedd Angof 1040-ES</th>
+              <th>Opsi Online IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 Ionawr i 31 Mawrth 2026</td><td>15 Ebrill 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 Ebrill i 31 Mai 2026</td><td>15 Mehefin 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 Mehefin i 31 Awst 2026</td><td>15 Medi 2026</td><td>IRS Direct Pay, EFTPS, ffurflen 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 Medi i 31 Rhagfyr 2026</td><td>15 Ionawr 2027</td><td>Neu ddatblygu adrodd 2026 yn awr + bay by Feb 1, 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>Mudiadau IRS yn unolyn: Q2 cynhyrchog yn ennyn Chwefawr a Mai, felai Q3 yn ennyn Medi i Awst. Tystiwch eich cydweithredu arferus ar ddangosu W-2 withholding: <a href="/quarterly-tax-calculator/">Trefnol 1040-ES</a></p>
 
       <h2>Dedweisionau Lên gyfnodol Schedule C a Rhedir Mileg 2026 IRS</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Mae bob £1,000 o ddiweddaru Schedule C yn cael ei roi i lawr yn cael ei roi i lawr yn unol â eich 14.13% tyst SE effeithiol a chyfrannu federal a gynhyrchion drws, yn aml ei roi i lawr £240 i £420 o dan tystau cewn cyfoeth. Am 2026, mae rate mileage IRS yn $0.725/mil (H1 Ionawr-Mehefin) a $0.76/mil (H2 Gorffennaf-Dec).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Milegau Busnes 2026 Duali</strong> Mynediad 4,000 mile yn H1 (£2,900) a 4,000 mile yn H2 (£3,040) yn ennyn deduct £5,940 ar Schedule C ar gyfer rideshare, delivery, a real estate.</li>
+        <li><strong>Gofod Cartref yn Simplifed (£5/sq ft):</strong> Gofod weithiau arbennig yn fwyaf 300 sq ft yn ennyn £1,500 heb archwilio perfformiad ystyrion neu depreciation.</li>
+        <li><strong>Annes Iechyd Arbennig a Solo 401(k):</strong> Premiaethau iechyd eligble plus cynnig Solo 401(k) neu SEP IRA yn llwmpu AGI yn bennaf (achos naillai eu reduos tax Schedule SE).</li>
+        <li><strong>Synnwyr, Perffurthio a Ffioedd Margaduriaeth:</strong> Laptopau, gwastyngu ar y maes, ffioedd prosesu Stripe/PayPal, a deductiadau yswiriant cyfrwngiadau yn union ar Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Prowch eich tyniadau union ac ymgorffwm milltir H1/H2 yn ein nodyn arbennig: <a href="/self-employed-deductions-calculator/">Dedyniadau a Mylienti</a></p>
 
       <h2>Taxe Ffreelancer Rhyngwladol: AMERICA (IRS), UK (HMRC), Canada (CRA) &amp; Australia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Mae rheolaethau hunangflaenoredig yn wahanol yn syth tu allan i&#x27;r Daleithiau Unol, am hyn mae ein cyfrifiadur yn cynnwys tabiau arbennig ar gyfer HMRC (DU), CRA (Canada), a ATO (Awstralia) yn ogystal â rheolau IRS 2026 yr Unol Daleithiau.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Taledraeth (2026-27)</th>
+              <th>Amrywiaeth Dreth-ffry / BPA</th>
+              <th>Treth Cymdeithasol / Iechyd Hunangflaenoredig</th>
+              <th>Enghraifft Gwaith Dreth a Rhyngweithiant Effeithlon</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Daleithiau Unol (IRS 2026)</strong></td><td>$16,100 Deddf Safonol (Single) + 20% QBI</td><td>15.3% SE ar 92.35% ($184,500 cap SS)</td><td>$100,000 buddiant (0% wladwriaeth): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>DU (HMRC 2026/27)</strong></td><td>£12,570 Loliant Personol (taperu dros £100k)</td><td>NIC Dosbarth 4: 6% (£12,570 i £50,270) + 2% uwch</td><td>£60,000 buddiant: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 BPA Ffederal (14% y graddedig isaf)</td><td>CPP 11.90% ($3,500 i $74,600 YMPE, uchder $8,461)</td><td>CA$80,000 buddiant (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Austria (ATO 2026-27)</strong></td><td>A$18,200 Threshold Tax-Free (Stadi 3)</td><td>2.0% Levy Medicare (tâl olaf yn fwy nag A$27,222)</td><td>A$100,000 profit: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K a Chreuon Tax Rules (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Mewn hytrach na chyflwyno ar Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), neu Form 1099-MISC, rhan swynswythol swyddogol teimloable flows ar Schedule C ar yr amser nett profit ynniadol ymuno i $400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Rhwydweithiau Llafar a Gyrchennu (Uber, Lyft, DoorDash, Instacart):</strong> Cyflwyno payoutau platform gynhyrchion yn gyffrous plus tipau ar Schedule C, trwy hytrach i lawrlwytho H1/H2 miliau busnes IRS, feeau gwasanaeth, a chostau plan telebôn busnes.</li>
+        <li><strong>E-Commerce a Chreadigrwydd (Etsy, Shopify, YouTube, Upwork):</strong> Tolwedd product cyrff a gynnwys, post, bagiau, fee ar listio, subskrybia software, a gear astraws camera neu studio.</li>
+        <li><strong>Rentiau Amser Gynhyrchion (Airbnb, VRBO):</strong> Rentiau passif yn general yn eu cyflwyno ar Schedule E heb thwyth SE tax, felly rentiau â gwasanaeth mwyaf i&#x27;w gwelwyr yn fylltu ar Schedule C.</li>
       </ul>
     </article>
 

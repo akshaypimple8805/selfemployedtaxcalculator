@@ -111,7 +111,7 @@
         <a href="/si/" class="active" aria-current="page">බදු ගණනය</a>
         <a href="/quarterly-tax-calculator/">කාර්තුවර 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">අඩු කිරීම් සහ මාර්ගගණන</a>
-        <a href="/1099-vs-w2-calculator/">1099 සහ W-2 තුල්නය</a>
+        <a href="/1099-vs-w2-calculator/">1099 සහ W-2 අදිරියක්</a>
         <a href="#tax-guide">බදු මාර්ගෝපදේශ</a>
         <a href="/contact/">සම්බන්ධ වන්න</a>
       </nav>
@@ -138,13 +138,13 @@
       <a href="/si/" class="micro-pill active" aria-current="page">1099 සහ SE බදු</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">වාර්ෂික 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">අරමුණු &amp; මායිලේජ්</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 සහ W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 සහ W-2 අදිරියක්</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">අමෙරිකාව (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">යුනිටෙඩ් කිංග්ඩම් (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">කැනඩාව (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">ඕස්ට්‍රේලියාව (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">ඕස්ත්‍රේලියාව (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">$30k පර්යාපත්ර කර්මය</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">$50k ස්වාදේශීය කර්මාන්තය</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">$100k සම්විධායකයා</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">ඩොලර් 100,000 + ඩොලර් 150,000 W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85,000 නතර ලාභයක් සඳහා S-Corp තෝරාගත් කිරීම සමග ~$46,750 ප්‍රතිපත්ති W-2 වෙලාවක් ඇතුළු කරන්නේ FICA වර්ධනය ~$4,857/වසර (~$2,357 නතර ලාභය පහර ~$2,500 පේරොල්/1120-S අත්පත්දිරියක් අතර) අඩංගු) අඩංගුවක් ලබා ගැනීමට අවස්ථාවක් ලැබේ</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">සාරාංශය පිටපත් කරන්න</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>ස්වයංරැකියා මූලාධාර ආදායම</td><td class="num">$100,000</td></tr>
+              <tr><td>ව්‍යාපාර වෙළඳපොල</td><td class="num">-$15,000</td></tr>
+              <tr><td>නතර ව්‍යාපාර ලාභය</td><td class="num">$85,000</td></tr>
+              <tr><td>කරගැනීමට අදාළ SE මූලය (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>සමාජ සුරක්ෂිතාත්ව කරගැනීම (12.4% දකුණු $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Medicare කරගැනීම (2.9% + 0.9% අදිරියක්)</td><td class="num">$2,276</td></tr>
+              <tr><td>අර්ධ-SE බදු අඩු කිරීම</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI අඩු කිරීම (කොටස 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>ප්‍රාදේශීය ආදායම් බදු (1099 කොටස)</td><td class="num">$5,790</td></tr>
+              <tr><td>රාජ්‍ය ආදායම් බදු (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>මුල් අනුමාන බදු</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>ගෙවීම් පසු ශුද්ධ ලාභය</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 සහ ATO 2026-27 කාලසටහන් වලට එරෙහිව Akshay Pimple විසින් ගොඩනැගී තහවුරු කරන ලදී. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>ලියාපත්කරු හා සහතිකරණය:</strong> IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 සහ ATO 2026-27 කාලසටහන් වලට එරෙහිව Akshay Pimple විසින් ගොඩනැගී තහවුරු කරන ලදී. අපගේ බලන්න <a href="/about/">පිළිබඳ හා සූත්‍ර ක්‍රමවේදය</a> පිටුව හෝ විශේෂ ගණනයන් වෙත විවෘත කරන්න: <a href="/quarterly-tax-calculator/">කාර්තුවර 1040-ES</a>, <a href="/self-employed-deductions-calculator/">අඩු කිරීම් සහ මාර්ගගණන</a>, <a href="/1099-vs-w2-calculator/">1099 සහ W-2 අදිරියක්</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>ස්වාදේශී කර්මාන්ත සහ 1099 කරගෙන ගිය 2026 කර්මයේ සම්පූර්ණ මාර්ගුපේක්ෂාව (සබැඳි සහ ප්‍රමාණයින් සහ ක්‍රියාත්මක උදාහරණයන්)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>2026 අතර ස්වයංරැකියා සහ 1099 කරගත් කරගැනීමේ ගණනාවලිය (US, UK, CA සහ AU)</h2>
+      <p>ස්වයංරැකියා කරන අපේක්ෂිත කරපුම් තිබේ අක්රුරතාවය අනුව ප්‍රාදේශීය සහ ප්‍රජාතන්ත්‍රවාදී ආයතනීය ආදායම් කොටස් වලට වෙනස්කර ගැනීමට ප්‍රතිපත්ති සම්බන්ධිත සෝෂල් සේකිරිටි සහ මෙඩිකේර් කරපුම් වෙනස්කර ගැනීම අත්දැකීමක් යි. මෙහෙයුම් ඉඩ වල ඉහළ ප්‍රමාණයක් 92.35% Schedule SE සංශෝධනය අවසන් කිරීම, 20% Section 199A QBI අඩංගු කිරීම හෝ ඔබට W-2 රැකියාවක් ඇති විට සාමාජික සුරක්ෂාව දෙකපුරක් ගෙවීම හේතුවෙන් අසාර්ථක වේ. 2026 වසරට සම්බන්ධයෙන් මෙම ගණකයට බලක් ලබා දෙන සංඛ්‍යාත්මක කොටස් පිළිබඳ සම්පූර්ණ කළමනාකරණය මෙතනින් ඇත.</p>
 
       <h2>$30k, $50k, සහ $100k අතරින් ස්වාදේශී කර්මය කුමක්ද?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>එකතු ප්‍රජා කොටස් ගැටුම් පිළිබඳ අගයක් නොමැති රාජ්‍යයක් තුළ එකම ගිවිසුවයෙක් සඳහා, 2026 ස්ටැන්ඩර්ඩ් කැටුම් ($16,100) සහ 20% QBI කැටුම් අගය ලබා ගැනීමට, එකතු පේදාමාර්ග සහ ස්වයංරැකියා කර්මාංග අගය $30,000 නතර මුදලට $5,181 (17.27%), $50,000 නතර මුදලට $9,732 (19.46%), සහ $100,000 නතර මුදලට $22,365 (22.36%) යි. කැලිෆෝනියාවේ හෝ නව යෝර්ක්වේ රාජ්‍ය ආදායම් බදු එකතු කිරීම සාමාන්‍යයෙන් මුළු වගකීම 3% සිට 7% දක්වා වැඩි කරයි.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 ශුද්ධ ලාභය (එක්සත්, 0% රාජ්‍ය)</h3><p>SE බදු $4,239 (14.13%) දක්වා යළගී, $2,119 අර්ධ-SE අඩු කිරීම හා $2,356 QBI අඩු කිරීම හිමිවේ. බදු යෝග්‍ය ආදායම $9,424 දක්වා පහළ වෙනවා, එහෙත් ප්‍රාදේශීය ආදායම් බදු $942 හා මුල් බදු $5,181 ($1,295 පැරණි කාර්තුවක් සඳහා) ලෙස පෙනේ.</p></div>
+        <div class="eave-box"><h3>$50,000 නැගෙනහැඟීම් අගය (එකතු, 0% රාජ්‍ය)</h3><p>SE කරක් වලින් අගය $7,065, අරමුදල් SE $3,532, සහ QBI අගය $6,074 අරමුදල් කරයි. $16,100 සාමාන්‍ය අඩු කිරීමෙන් පසු, $24,294 ක් 10% හා 12% ශාස්ත්‍රීය පරාසයන්ට අයත් වේ. එය $2,667 ශාස්ත්‍රීය බදු හා $9,732 සමස්ත බදු ($2,433 පාදේශිකව) උපයාගෙන දෙයි.</p></div>
+        <div class="eave-box"><h3>$100,000 නැගෙනහැරීම් මුල්‍ය (එකක්, 0% රාජ්‍ය)</h3><p>SE කරුණු අගය $14,130 ($7,065 අරමුදල් අදාළ අදියරම්), QBI අගය $15,367 ඉල්ලීම් කරනවා, අදාළ ආදායම අගය $61,468 යි. ශාස්ත්‍රීය ආයාමක බදු ඩොලර් 8,235කින් වැඩි වී ඩොලර් 22,365ක මුළු බදුවක් (22.36% සාර්ථක අනුපාතය, කාර්තුවකට ඩොලර් 5,591) සාදා ගනියි.</p></div>
+        <div class="eave-box"><h3>$400 දැක්ම සිරුරු පිළිබඳ තොරතුරු වසරක් වේ. 1099 මත් සීමාව</h3><p>අපේ වර්ෂික නැගෙනහිර අගය $400 කින් අතර පිරිසිදු වෙන්නේ නම්, DoorDash, Uber, Etsy, Upwork, හෝ Airbnb වෙතින් Form 1099-NEC, 1099-MISC, හෝ 1099-K ලෙස දැක්කු නැහැ මෙම Schedule SE කරගන්න ඕනේ. මුළු ආදායම් පමණක් බදු කැඳවීමට හේතු නොවේ, වැලැද්දීම යෝග්‍ය Schedule C වියදම් ශුද්ධ ලාභය $400 ට අඩු කිරීමට සමත් වුවහොත්.</p></div>
       </div>
 
       <h2>15.3% SE අනුපාතය නොවේ නම් නැගෙනහිර අගය අතර 14.13% ප්‍රභේද අනුපාතයක් කරන අතරතුරු</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>අමුද්‍රිත ආරක්ෂා දෙක් සමග 15.3% (12.4% සමාජ ආරක්ෂා සමහරුවට සහ 2.9% මැඩිකේර් ප්‍රතිපත්තියට) ප්‍රමාණයක් ලෙස නියෝජනය කරන අතර, Schedule SE එක මෙම 15.3% ප්‍රමාණයට ඔබගේ නැතුව ව්‍යාපාර අගයේ 92.35% දක්වා දැක්වේ. 0.153 * 0.9235 = 0.1412955 නිසා, ශුද්ධ Schedule C ලාභය මත ස්වාධීන සේවා බදු සම්බන්ධයෙන් සැලකිල්ලේ සාමාජික ආරක්ෂා වැටුප් සීමාව දක්වා හැකි සාර්ථක දර්ශන අනුපාතය 14.13% වේ.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>පිරිසිදු ගණන (නැතුව අතර අගය): SE පාදක = ශුද්ධ ලාභය * 0.9235 (මෙය යොදාගනු ලැබේ ශුද්ධ ලාභය &gt;= $400 නම්)</code><br>
+        <code>පියුම් ප්‍රතිපත්ති 12.4%: SS බදු = min(SE පාදම, max(0, $184,500 - W2 වැටුප්)) * 0.124</code><br>
+        <code>පියවර 3 (Medicare 2.9% + 0.9%): මෙඩිකෙයාර් = (SE පාදක * 0.029) + අධික මෙඩිකෙයාර් 0.9% $200k/$250k ඉහළ</code><br>
+        <code>පියවර 4 (අර්ධ-SE සංවිධාන): කළ හැකි ස්වාධීන රැස්ම = (SS බදු + Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>ඉරිස් අගය 92.35% අතර 100% අතර අගයක් යොදවී තිබේ නම් එම අගය ප්‍රතිපත්ති අනුව ගණනය කර ගැනීමට යොදවී තිබේ. එම අගය ප්‍රතිපත්ති අනුව ගණනය කර ගැනීමට යොදවී තිබේ. සාමාන්‍ය W-2 සේවකයින් විසින් අදාළ ආයෝජන ආර්ථික බාධා හෝ FICA ගෙවීමට අවශ්‍ය නොවේ, එය ඔවුන්ගේ නියෝජිතාවරු විසින් ඔවුන්ගේ ප්‍රතිපාලනය කරමින් ගෙවන 7.65% ප්‍රතිපාලන බාධා හිස්භාගයයි. ස්වාභික කර්මණිතයන්ට 7.65% වරට දිස්කොන්ට් එකක් ලබා දෙනු පහර දෙයි (100% - 7.65% = 92.35%) සහ SE ටැක්ස් අගයේ අරමුදල් අදහස් කිරීමක් එකම ප්‍රතිපත්තියක් වේ. මෙය අක්ෂය පිම්ප්ල් යන ප්‍රධාන ප්‍රතිපත්තියක් වේ.</p>
 
       <h2>2026 ප්‍රජාතන්ත්‍රවාදී ආයතන අයිතිමයේ ප්‍රමාණයින්, W-2 සංගමය සහ 20% QBI කැටුම්</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>තුමන් ආදායයෙන් ආත්මාප්‍රවර්ධන කරන වරට අඩංගු හැකි බිම් ප්‍රමාණයක්, Solo 401(k) අගයන් සහ ආත්මාප්‍රවර්ධන ආරෝග්‍ය බීමේ ප්‍රතිපත්ති ගැලපෙන අංශයක් අලෙවියේ අතර අලෙවි කරනු ලබන අතර, 2026 වසරේ සුවදුම් කැටියක් ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household) අතර ඇති අතරින් අමාරුව 10% වෙනි 37% දක්වා අතර ඇති අදහස් අතරින් ෆේඩරල් ආදායකරු අමාරුව යොදවනු ලබන අතර ඇත. අගය කළ ව්‍යාපාර ආදායමේ 20% දක්වා අඩු කිරීමට හැකියි.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 කරමුදු දරය</th>
+              <th>එකතුන් (ස්ට්ඩ් ඩෙඩ්: ($16,100)</th>
+              <th>විවාහිත සම්මතිත ගිවිසුම් ($32,200)</th>
+              <th>ගෙවන්ගේ ප්‍රධාන සහායක ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>දෙක්ස් හතර දහය දහර රු. පමණ වැඩි</td><td>දෙසැම්බර් 768,700 දෙක්ස් වෙනි දෙයි</td><td>දෙක්ස් හතර දහය දහර රු. පමණ වැඩි</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 වෙනිදුරටත් ප්‍රමාදවත් කිරීම් සහ $184,500 සෞගියල් සේකුරිටි අත්පත් එක්වීම</h3>
+      <p>අනෙකුත් නිර්දේශකයන් සහ ගිග් කර්මාන්තයන් අතර එකම W-2 දිවයින් කර්මයක් එකතු කර ගැනීමට පිළිබඳ 1099-NEC ප්‍රජා කාර්යයක් තිබේ. 2026 දී, IRS සාමාජික ආරක්ෂාවේ වැටුප් වේතනය සංයුක්ත W-2 සහ ස්වයං රැකියා ආදායම් සඳහා $184,500 දී ඇත. $150,000 W-2 වෙනුවෙන් සහ $100,000 නැතුව 1099 මුල්මත් අගයක් ඇතිවීමේදී, $34,500 තුළ 12.4% සෞම්සොසල් සේකුරිටි ($4,278), 2.9% මෙඩිකේර් ($2,678) සහ 0.9% අදිරියක් මෙඩිකේර් ($381) අතර අගය ඇතිවේ. එමෙන්ද, එක්වීම් සේවා කරන කරමුදුව $7,337 ක් වේ, $14,130 ක් නොවේ.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI කැමැතිය (Section 199A) සීමාවන්</h3>
+      <p>Section 199A Qualified Business Income කොටස් 20% කින් අඩු කරන්නේ Schedule C ව්‍යාපාර ආදායම (අරමුදල් සහිත SE අරමුදල්, Solo 401(k), සහ SE සෞඛ්‍ය බීමාව අතරේ) හෝ අඩු ගැලහොත් QBI පෙර අපේක්ෂිත ආදායයක් කොටස් 20% දෙකක් අඩු දෙන්නේ එකක් යි. සම්පූර්ණ 20% QBI යොමුවේ අඩුවේ $201,775 සිංගල්/HoH හා $403,500 MFJ බදු යොමු ආදායම් පහළට.</p>
 
       <h2>ස්වාදේශී කර්මාන්තයින් සහ ස්වාධීන කොන්ට්‍රැක්ටර් සඳහා 25% නියෝජනය ප්‍රමාදවත් කිරීමද?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>ජනප්‍රිය 25% නියම එක්සත් රාජ්‍යවල ආදායම් බදු නොමැති රාජ්‍යයකින් හෝ තරම් බලාපොරොත්තු සාධාරණ කිරීම් (Schedule C deductions) යොමු කළ විට, $50,000 සිට $100,000 දක්වා ආදායම් උපයාගන්නා එක්වෙන්පොරොත්තුකරුවන් (sole proprietor) සඳහා සාර්ථක සේවාවත් සංචිතයක් (savings shortcut) ලෙස ක්‍රියාත්මක වේ. කැලිෆොර්ණියාවේ $85,000 නතර මුදල් අතරේ වේ, සමාන තරගය $21,158 (24.9%) දක්වේ, 9% හෝ තිබේ අවස්ථාවක් අතර අධික ආදායම් ගනුදුකරුවන් 30% වන 35% දක්වේ ප්‍රතිපත්ති අතරේ වේ.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18% වෙනි 22% වරට සැඟවීමට:</strong> නැති ආදායම කරන රට්ටල් (TX, FL, WA, NV, TN, SD, WY, AK, NH) වලට අයිතියක් නොවේ ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත්ති කරන ප්‍රතිපත</li>
+        <li><strong>25% වෙනි 28% සහිකම් කරන්න:</strong> පිරිස් කාලයේ ස්වායංරැක්මන් දෙනාගේ $60,000 වගන්වීම් සහ $120,000 වගන්වීම් අතරින් අගයේ අමතරවන රට්ටරු (CO, IL, NC, PA, AZ, GA)</li>
+        <li><strong>30% වෙනි 35% සඳහා සැඟවෙනුයේ:</strong> $130,000 වෙනින් අවස්ථාවක් ලබා ගැනීම් කරන කොන්ට්‍රැක්ටර්, CA, NY, NJ, OR, MN, හෝ DC වෙත නිවාසයක් ඇතිවූවන්, හෝ උසස් වෙනසුමක් එකතු කර ගැනීම් කරන 1099 ආදායම් ඇතිවූවන්.</li>
       </ul>
 
       <h2>S-Corp නියෝජනය සහ එකක් ප්‍රාප්තිය LLC: අන්තර්ගතිය කිරීම කරගෙන ගිය කර්මය කොටස් කරන අතරතුරු</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS ෆොර්ම් 2553 භාවිතා කර S-Corporation කරන්නේ අන්තිම මුල්‍ය අත්පත් ලබා ගැනීම් වර්ෂානුක්‍රමයෙන් $75,000 සහ $90,000 අතර ඇති වේ. 14.13% ස්වාධීන රැකියා බදු මුදල් කොටස් වෙනුවෙන් S-Corp ලාභය හානිකාර නොවන පමණක් W-2 නිලධාරී වැටුප් (FICA සහිත) සහ FICA මුදල් නොමැති හිස්බව අත්පත් කරයි.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>නත්තර මුල්‍ය ලාභය (එකතු නැති, 0% රාජ්‍ය)</th>
+              <th>එකතු ව්‍යවසායිකයා SE කරලා ගැනීම</th>
+              <th>ප්‍රජාතන්ත්‍රවාදී ආදරථිය</th>
+              <th>එකතු කරගැනීම (ප්‍රතිපත්ති කොටස්) %)</th>
+              <th>අනුමානිත S-Corp විශුද්ධ සාර්ථකතාව ($2.5k උපරිම වැඩිය පසු)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>නිර්දේශනීය නොවේ (අධික වියදම සාධනය ඉක්මවා ඇත)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>ප්‍රතිපත්ති නොවේ ($0 නතර ලාභය)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/වසර නැතුව (අනෙකුත් $55,000 W-2 වෙනිදියන්ගේ වෙනත්)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/වසර නැතුව (අනෙකුත් $82,500 W-2 වෙනිදියෙන් අගය)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/වසර නැතුව (අන්තිම අකුරිය $137,500 W-2 වෙනිදුරට අදාළ)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>SelfEmployedTaxCalculator භාරකාරයාගේ කොටස් පැය දරන් සහ කාර්මික සමාන පත්‍ර ප්‍රතිපත්ති සාධකයක් භාවිතා කර එකතු කරන්න: <a href="/1099-vs-w2-calculator/">1099 සහ W-2 අදිරියක්</a></p>
 
       <h2>2026 රූප 1040-ES මාසික අත්අඩංගු කර්මය අවස්ථාවන් සහ සුරක්ෂිත නියෝජනය</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>ග්‍රහකයින් Form 1099 පරිපාලනේ ආදායම සහ FICA කරගත් කරන ප්‍රතිපත්ති නොකරනවා, එමෙන්ද IRS අරමුදල් ගොනු 1040-ES මගින් තවත් තිරස් අරමුදල් ගොනු පිටපත් කරන්නේ ආරම්භක කාලයක් තුළ ඔබට $1,000 හෝ එම අගයක් වෙනුවෙන් අවසන් ගොනු කාලයේ දැනුම් ඇතිනම් වේ. සුරක්ෂිත බැඳුම් නියමය යටතේ දඩ වළක්වා ගන්න 2026 බදු 90% හෝ 2025 මුළු බදු 100% (AGI $150k ඉහළ 110%) ගෙවීමෙන්.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 කාලගුණය</th>
+              <th>ආදාය ප්‍රාදේශීය කාලය</th>
+              <th>Form 1040-ES අදින්දාත්මක දිනය</th>
+              <th>IRS අනුලිත පරිමිත වෙබ් අඩවි වෙනස් වීම</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026 ජනවාරි 1 සිට මාර්තු 31 වනදා</td><td>2026 අප්‍රේල් 15</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026 අප්‍රේල් 1 සිට මැයි 31 වනදා</td><td>2026 ජූනි 15</td><td>IRS Direct Pay, EFTPS, කැඩ්/වලට් ප්‍රවාහනය</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026 ජූනි 1 සිට අගෝස්තු 31 වනදා</td><td>2026 සැප්තැම්බර් 15</td><td>IRS Direct Pay, EFTPS, Form 1040-ES වොචර්</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026 සැප්තැම්බර් 1 සිට දෙසැම්බර් 31 වනදා</td><td>2027 ජනවාරි 15</td><td>2026 වසරේ පුරා ගිවිසුමක් දක්වා පෙර පැමිණි ගොස් කරන්න: Feb 1, 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS තුන් මාසික කාලය සමාන නොවේ: Q2 එක April සහ May දක්වා තිබේ, Q3 එක June වෙනිදා August දක්වා තිබේ. W-2 අඩංගුව අලෙවිකරන්නෙන් අරමුදල් ගණනය කරන්න: <a href="/quarterly-tax-calculator/">කාර්තුවර 1040-ES</a></p>
 
       <h2>ප්‍රධාන Schedule C කැටුම් සහ දෙපැත්තක 2026 IRS ස්ටැන්ඩර්ඩ් මයිලේජ් අනුපාතය</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Schedule C ප්‍රවේශයක් වෙනුවෙන් ව්‍යාපාර ලේඛන දෙකක් මෙන්ම ඔබේ 14.13% ක්‍රියාත්මක SE බදු සහ අන්තිම ප්‍රාදේශීය සහ රාජ්‍ය ආදායම් බදු දෙකම කපා ගත හැකිය, සාමාන්‍යයෙන් $240 සිට $420 දක්වා මුදල් බදු සුරකින්න. 2026 දී, IRS මාර්ග අනුපාත ලෙස පළමු අර්ධවාරයේ (ජනවාරි-ජූනි) මීටරයක්සට $0.725 හා දෙවැනි අර්ධවාරයේ (ජූලි-දෙසැම්බර්) මීටරයක්සට $0.76 යි.</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>දෙපැත්තේ 2026 ව්‍යාපාර මාර්ග:</strong> H1 වෙනිදා 4,000 miles ($2,900) සහ H2 වෙනිදා 4,000 miles ($3,040) ක් ගමනාන්තයක් කරන ලද්දේ rideshare, delivery, සහ real estate සඳහා Schedule C අඩංගුව $5,940.</li>
+        <li><strong>සරලිකෘත නිවස කාර්යාලය ($5/වර්ග පාදම):</strong> 300 sq ft දක්වා අඩංගු විශේෂ කාර්යාලයක් තිබේදීමට අදාළ $1,500 දක්වා ලබා ගැනීමට අවස්ථාවක් තිබේ, utility percentages හෝ depreciation ගනනය කරන අවස්ථාවක් නොතිබේ.</li>
+        <li><strong>ස්වයං රැකියා සෞඛ්‍ය විමුවීම සහ Solo 401(k):</strong> Eligible medical premiums සහ Solo 401(k) හෝ SEP IRA අඩංගුව අලෙවිකරන්නෙන් AGI අඩංගුව අලෙවිකරන්නෙන් අදාළ වේ (තවමතක් Schedule SE අඩංගුව අලෙවිකරන ලෙසට නොහොත්).</li>
+        <li><strong>උපකරණ, සොෆ්ට්වෙයාර් සහ වෙළඳ ගෙවීම්:</strong> ලැප්ටොප්, ක්ලව් හෝස්ටිං, Stripe/PayPal සංස්කරණ ගෙවීම්, සහ වගකීම විමුවීම Schedule C අන්තර්ගත කර අය කරනු ලැබේ.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>H1/H2 mileage split සහ exact write-offs අඩංගුව අලෙවිකරන්නෙන් අදාළ අරමුදල් ගණනය කරන්න: <a href="/self-employed-deductions-calculator/">අඩු කිරීම් සහ මාර්ගගණන</a></p>
 
       <h2>ජාත්‍යන්තර ස්වාදේශී කර්මය: US සහ UK (HMRC), Canada (CRA) සහ Australia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Self-employment rules අමෙරිකාවෙන් වෙතත් අදින්ම වෙනස් වේ, එමෙන්ම calculator එකේ HMRC (UK), CRA (Canada), සහ ATO (Australia) සඳහා dedicated tabs තිබේ, US IRS 2026 rules සමග.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>අධිකාරය (2026-27)</th>
+              <th>කර මුදල් නොගත් මිතුර / BPA</th>
+              <th>ස්වයංරැකියා සමාජ / සෞඛ්‍ය කර</th>
+              <th>උදාහරණ කර සිටියේ කර සහ ප්‍රභේද අඩංගුව</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>ජනරාලික රාජ්‍යය (IRS 2026)</strong></td><td>$16,100 ස්ටැන්ඩර්ඩ් දෙඩියු (Single) + 20% QBI</td><td>15.3% SE අතර 92.35% ($184,500 SS අප්‍රවේල)</td><td>$100,000 අභිරිඳය (0% රාජ්‍ය): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>යුනිටෙඩ් කිංග්ඩම් (HMRC 2026/27)</strong></td><td>£12,570 පර්සනල් අලවයි (tapers over £100k)</td><td>Class 4 NIC: 6% (£12,570 සහිත £50,270) + 2% අතර</td><td>£60,000 අභිරිඳය: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 ෆේඩරල් BPA (14% පළමු අඩු ප්‍රමාණය)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>ඕස්ත්‍රේලියාව (ATO 2026-27)</strong></td><td>A$18,200 ක්‍රියත්වයෙන් අපේක්ෂා නොකරන මිලදීගැසීම (ස්ටේජ් 3 දර්ශන දර්ශන)</td><td>2.0% මේඩිකේර් ලීවි (A$27,222 වෙනින් අවස්ථාවක්)</td><td>A$100,000 ලාභය: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K සහ ගිග් අරමුදල් කර්මය නියෝජනය (Uber, DoorDash, Etsy සහ Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), හෝ Form 1099-MISC යන ආකාරවලින් ආදායම ලබා ගැනීමට අවස්ථාවක් තිබේ නම්, වාර්ෂික නැගෙනහිර ලාභය $400 කට අත්හදා ගැනීමට අවස්ථාවක් තිබේ නම්, තමන්ගේ ස්වාධීන රැකියාවේ කරගනු ලබන ආදායම Schedule C එකට එක්වීමට පහතින් පවතිනු ඇත.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>රයිඩ්ෂේයාර් සහ දෙලිවරි (Uber, Lyft, DoorDash, Instacart):</strong> Schedule C එකේ gross platform payouts සහ tips එකකට අදාළ ගත් මුදල් සම්පූර්ණ ගොඩනැගිලියක් ලබා ගැනීමට අවශ්‍ය අතර, H1/H2 IRS business miles, service fees සහ business mobile plan costs යන අතරමැකිල් අදාළ අගයක් අලෙවිකරන්න.</li>
+        <li><strong>ඊ-කොමර්ස් සහ ස්රියටර් (Etsy, Shopify, YouTube, Upwork):</strong> භාණ්ඩ විකුණුම් වියදම, තැපැල් වියදම, පැකේජිං වියදම, ලිස්ටිං ප්‍රමාණය, සොෆ්ට්වෙයා සංග්‍රහය, හා කැමරා හෝ ස්ටුඩියෝ උපකරණ අඩු කරන්න.</li>
+        <li><strong>සෞඛ්‍ය කාලීන බාධා (Airbnb, VRBO):</strong> නිෂ්ප්‍රභාව බාධා සාමාන්‍යයෙන් Schedule E යටතේ වාර්තා කරන අතර Schedule SE බදු නොවේ, නමුත් විශාල අතිති සේවා සමඟ පැතිර වූ අවස්ථාවල Schedule C යටතේ පැවතී.</li>
       </ul>
     </article>
 

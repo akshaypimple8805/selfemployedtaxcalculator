@@ -111,7 +111,7 @@
         <a href="/fa/" class="active" aria-current="page">کalkولور مالیات</a>
         <a href="/quarterly-tax-calculator/">پرداخت‌های فصلانه ۱۰۴۰-ایس</a>
         <a href="/self-employed-deductions-calculator/">کسرها و مسافت</a>
-        <a href="/1099-vs-w2-calculator/">۱۰۹۹ در برابر W-۲</a>
+        <a href="/1099-vs-w2-calculator/">1099 و W-2</a>
         <a href="#tax-guide">راهنمای مالیات</a>
         <a href="/contact/">تماس</a>
       </nav>
@@ -138,13 +138,13 @@
       <a href="/fa/" class="micro-pill active" aria-current="page">مالیات ۱۰۹۹ و مستقل</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">پرداخت‌های فصلانه ۱۰۴۰-ایس</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">کسرها و مسافت</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">۱۰۹۹ در برابر W-۲</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 و W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">آمریکا (IRS ۲۰۲۶)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">بریتانیا (HMRC ۲۰۲۶/۲۷)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">کانادا (CRA ۲۰۲۶)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">استرالیا (ATO ۲۰۲۶-۲۷)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">استرالیا (اتو 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">۱۰۰۵۰ کارآموزی</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">۵۰۰۰۰ فریلنسر</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">۱۰۰۰۰۰ قرارداری</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">۱۰۰۰۰۰ + ۱۵۰۰۰۰ حقوق کار</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">در سود خالص 85,000 دلار، انتخاب S-Corp با حقوق معقول W-2 به حدود 46,750 دلار می‌تواند FICA را حدود 4,857 دلار در سال (حدود 2,357 دلار خالص پس از 2,500 دلار هزینه پاورول و 1120-S) کاهش دهد.</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">کپی خلاصه</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>درآمد خالص خودکار</td><td class="num">$100,000</td></tr>
+              <tr><td>هزینه‌های تجاری</td><td class="num">-$15,000</td></tr>
+              <tr><td>سود خالص تجاری</td><td class="num">$85,000</td></tr>
+              <tr><td>پایه خاضع به مالیات SE (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>مالیت امنیت اجتماعی (12.4% تا 184,500 دلار)</td><td class="num">$9,734</td></tr>
+              <tr><td>مالیت Medicare (2.9% + 0.9% اضافی)</td><td class="num">$2,276</td></tr>
+              <tr><td>کسر نیمی از مالیات SE</td><td class="num">-$6,005</td></tr>
+              <tr><td>کسر 20 درصدی QBI (بخش 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>مالیت درآمد فدرالی (بخش 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>مالیت درآمد ایالت (کالیفرنیا)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>جمع تخمینی مالیات</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>سود خالص دستانه</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> طراحی و تأیید شده توسط اکشای پمپیل در برابر انتشارنامه IRS ۳۳۴، فرم SE، فرم ۱۰۴۰-ES، اطلاعیه ۲۰۲۶-۱۰، اطلاعیه ۲۰۲۶-۱۱، HMRC ۲۰۲۶/۲۷، CRA ۲۰۲۶ و جدول‌های ATO ۲۰۲۶-۲۷. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>نویسنده و تایید:</strong> طراحی و تأیید شده توسط اکشای پمپیل در برابر انتشارنامه IRS ۳۳۴، فرم SE، فرم ۱۰۴۰-ES، اطلاعیه ۲۰۲۶-۱۰، اطلاعیه ۲۰۲۶-۱۱، HMRC ۲۰۲۶/۲۷، CRA ۲۰۲۶ و جدول‌های ATO ۲۰۲۶-۲۷. بینما ما <a href="/about/">درباره &amp; روش محاسبه</a> صفحه یا محاسبات اختصاصی را باز کنید: <a href="/quarterly-tax-calculator/">پرداخت‌های فصلانه ۱۰۴۰-ایس</a>, <a href="/self-employed-deductions-calculator/">کسرها و مسافت</a>, <a href="/1099-vs-w2-calculator/">1099 و W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>راهنمای کامل مالیات کارآمده و ۱۰۹۹ سال ۲۰۲۶ (فرمول‌ها، نرخ‌ها و مثال‌های عملیاتی)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>چگونه مالیات خودکار و 1099 را در سال 2026 محاسبه کنیم (آمریکا، بریتانیا، کانادا و استرالیا)</h2>
+      <p>تخمین دقیق مالیات خود-شغلی به معنای تفکیک مالیات‌های معادل حقوق و دستمزد سوشال سکیورتی و Medicare از نرخ‌های پیشرفته مالیات فدرال و ایالتی است. اکثر ابزارهای آنلاین با حذف تنظیم ۹۲٫۳۵٪ Schedule SE، نادیده گرفتن کسر ۲۰٪ Section 199A QBI، یا Double-charging سوشال سکیورتی وقتی W-2 دارید، شکست می‌خورند. در ادامه چارچوب عددی کامل ۲۰۲۶ این SelfEmployedTaxCalculator آمده است.</p>
 
       <h2>مقدار مالیات کارآمده در درآمد ۳۰ هزار، ۵۰ هزار و ۱۰۰ هزار دلاری</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>برای یک فرد تکی در ایالتی بدون مالیات درآمدی با کسر استاندارد ۲۰۲۶ ($16,100) و کسر ۲۰٪ QBI، مجموع مالیات فدرال و خود-شغلی برابر $5,181 بر روی $30,000 سود خالص (۱۷٫۲۷٪)، $9,732 بر روی $50,000 سود خالص (۱۹٫۴۶٪)، و $22,365 بر روی $100,000 سود خالص (۲۲٫۳۶٪) است. افزودن مالیات درآمدی در کالیفرنیا یا نیویورک مسئولیت کل را ۳٪ تا ۷٪ افزایش می‌دهد.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>درآمد سود ناخالص ۳۰,۰۰۰ دلار (فردی، ولايت 0%)</h3><p>مالیات خود-مستقیم ۴,۲۳۹ دلار (۱۴.۱۳%)،redux نیم-self-employed ۲,۱۱۹ دلار وredux QBI ۲,۳۵۶ دلار. درآمد قابل تحویل به ۹,۴۲۴ دلار می‌رسد، مالیات فدرال ۹۴۲ دلار و کل مالیات ۵,۱۸۱ دلار (۱,۲۹۵ دلار در هر سه ماه) می‌شود.</p></div>
+        <div class="eave-box"><h3>درآمد سود ناخالص ۵۰,۰۰۰ دلار (فردی، ولايت 0%)</h3><p>مالیات خود-مستقیم ۷,۰۶۵ دلار، نیم-self-employed ۳,۵۳۲ دلار و QBI ۶,۰۷۴ دلار حذف می‌شود. پس ازreduxstandard deduction ۱۶,۱۰۰ دلار، ۲۴,۲۹۴ دلار درباندهای ۱۰٪ و ۱۲٪ فدرال برای مالیات فدرال ۲,۶۶۷ دلار و کل مالیات ۹,۷۳۲ دلار (۲,۴۳۳ دلار در هر سه ماه) می‌رسد.</p></div>
+        <div class="eave-box"><h3>درآمد سود ناخالص ۱۰۰,۰۰۰ دلار (فردی، ولايت 0%)</h3><p>مالیات خود-مستقیم ۱۴,۱۳۰ دلار (redux نیم-self-employed ۷,۰۶۵ دلار)، QBI ۱۵,۳۶۷ دلار حذف می‌شود و درآمد قابل تحویل به ۶۱,۴۶۸ دلار می‌رسد. مالیات فدرال اضافه ۸,۲۳۵ دلار برای کل مالیات ۲۲,۳۶۵ دلار (نرخ موثر ۲۲.۳۶٪، ۵,۵۹۱ دلار در هر سه ماه) می‌شود.</p></div>
+        <div class="eave-box"><h3>آستانه ۴۰۰ ثبت‌نام در برابر آستانه ۱۰۹۹</h3><p>وقتی سود خالص سالانه به ۴۰۰ دلار برسد، حتی بدون دریافت فرم ۱۰۹۹-ان‌ای‌سی، ۱۰۹۹-ام‌آی‌اس‌سی یا ۱۰۹۹-ک از درب‌داش، اوبر، اتسی، آپ‌ورک یا ایرب‌ان‌بی، باید مالیات Schedule SE پرداخت کنید. فقط وصولی‌های خالص مالیات را فعال نمی‌کنند اگر هزینه‌های معتبر Schedule C سود خالص را زیر ۴۰۰ دلار بیاورند.</p></div>
       </div>
 
       <h2>چرا نرخ ۱۵.۳٪ مالیات کارآمده برابر با نرخ موثر ۱۴.۱۳٪ سود خالص است</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>نرخ مالیه خودمزدیاری قانونی ایالات متحده ۱۵.۳٪ است (۱۲.۴٪ بیمه اجتماعی plus ۲.۹٪ بیمه پزشکی)، اما برنامه Schedule SE تنها ۱۵.۳٪ را از ۹۲.۳۵٪ سود ناخالص کسب‌وکار شما اعمال می‌کند. زیرا ۰.۱۵۳ * ۰.۹۲۳۵ = ۰.۱۴۱۲۹۵۵، نرخ مالیه خودمزدیاری واقعی روی سود ناخالص Schedule C ۱۴.۱۳٪ است تا سقف plafond حقوق کارمزد اجتماعی.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>مرحله ۱ (آینده‌های ناخالص): پایه SE = سود ناخالص * ۰.۹۲۳۵ (وقتی سود ناخالص &gt;= $400)</code><br>
+        <code>مرحله ۲ (مالیات امنیت اجتماعی ۱۲.۴٪): مالیات SS = حداقل(SE Base، بیشترین ۰، $184,500 - حقوق W2) * ۰.۱۲۴</code><br>
+        <code>مرحله ۳ (مالیات Medizin ۲.۹٪ + ۰.۹٪): Medicare = (SE Base * ۰.۰۲۹) + Medicare اضافه ۰.۹٪ بالای $200k/$250k</code><br>
+        <code>مرحله ۴ (اصلاح نیم-self-employed): SE قابل کسر = (SS Tax + Medizin ۲.۹%) * ۰.۵۰</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>چرا IRS به جای ۱۰۰٪ در ۹۲.۳۵٪ ضرب می‌کند؟ کارکنان سنتی W-2 بر ۷.۶۵٪ مالیات پولی که کارفرما به نام آن‌ها پرداخت می‌کند، مالیات درآمد یا FICA نمی‌پردازند. ارائه تخفیف ۷.۶۵٪ به کارکنان مستقل قبل از محاسبه مالیات کار خودکار (SE) (۱۰۰٪ منهای ۷.۶۵٪ برابر ۹۲.۳۵٪) و کسر بالای خط برای نیمی از مالیات SE حاصل شده، مالکان واحد تجاری را در برابر ساختارهای پرداخت W-2 برابر قرار می‌دهد.</p>
 
       <h2>باندهای مالیات فدرال ۲۰۲۶، هماهنگی W-2 و کسر ۲۰٪ QBI</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>بعد از کسر نیمی از مالیات کار خودکار، مشارکت‌های Solo 401(k) و بیمه سلامت کار خودکار از کل درآمد، مالیات درآمد فدرال در هفت سهم پیشرفت ۲۰۲۶ (۱۰٪ تا ۳۷٪) بالای کسر استاندارد ۲۰۲۶ ($16,100 متاهل، $32,200 متاهل مشترک، $24,150 سرپرست خانوار) اعمال می‌شود. اکثر کارگاه‌های Schedule C همچنین تا ۲۰٪ از درآمد تجاری Qualified تحت Section 199A را کسر می‌کنند.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>نرخ مالیات ۲۰۲۶</th>
+              <th>فردی (reduxstandard: $16,100)</th>
+              <th>متاهل jointly ($32,200)</th>
+              <th>سرپرست خانوار ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>بالای $640,600</td><td>بالای $768,700</td><td>بالای $640,600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>نحوه هماهنگی حقوق W-2 با سقف $184,500 امنیت اجتماعی</h3>
+      <p>بیشترین مشاوران و کارکنان Gig، شغل W-2 خود را در کنار پروژه‌های 1099-NEC ادامه می‌دهند. در سال 2026، محدودیت پایه حقوقی بیمه اجتماعی IRS در درآمدهای ترکیبی W-2 و خودکار $184,500 است. کسب $150,000 حقوق W-2 به علاوه $100,000 سود خالص 1099-NEC، تنها $34,500 را در معرض 12.4 درصد بیمه اجتماعی ($4,278)، به علاوه 2.9 درصد Medicare ($2,678) و 0.9 درصد Medicare اضافی ($381) قرار می‌دهد، که در مجموع $7,337 مالیات خودکار به جای $14,130 است.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>محدودیت‌های ۲۰٪ کوتا QBI (بخش ۱۹۹A)</h3>
+      <p>اقدام کسر ۱۹۹A درآمد کسب‌وکار حقوقی ۲۰ درصد از درآمد خالص Schedule C کسب‌وکار (بعد از نیم مالیات خودمختار، Solo ۴۰۱(k)، و بیمه سلامت خودمختار) یا ۲۰ درصد از درآمد خالص مالیاتی قبل از QBI، whichever is smaller (کوچکتر از دو مورد) می‌کند. کسر کامل ۲۰٪ QBI زیر ۲۰۱٬۷۷۵ دلار solitary/سرپرست خانوار و ۴۰۳٬۵۰۰ دلار MFJ درآمد مالیاتی اعمال می‌شود.</p>
 
       <h2>آیا قانون ۲۵٪ برای کارآمده‌ها و کارفرمایان مستقل کافی است؟</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>قانون ۲۵٪ محبوب به عنوان یک راهکار صرفه‌جویی عملی برای صاحبان کسب‌وکار تک‌کاربری که درآمد سالانه ۵۰۰۰۰ تا ۱۰۰۰۰۰ دلار دارند یا کسرهای قوی Schedule C دارند، کار می‌کند. در سود خالص ۸۵۰۰۰ دلار در کالیفرنیا، کل مالیات ۲۱۱۵۸ دلار (۲۴.۹%) می‌شود، در حالی که کسب‌وکارها درآمد بالا در ایالت‌های مالیاتی ۹٪ و بالاتر نرخ موثر ۳۰ تا ۳۵ درصد را تجربه می‌کنند.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>بگذارید ۱۸ تا ۲۲ درصد را تنظیم کنیم:</strong> کارهای phụ‌فقط زیر ۴۵ هزار دلار سود ناخالص در ولاای‌های بدون مالیات ingreso (TX, FL, WA, NV, TN, SD, WY, AK, NH)، یا کسانی که کسرهای زیاد مسیر رانندگی دارند.</li>
+        <li><strong>بگذارید ۲۵ تا ۲۸ درصد را تنظیم کنیم:</strong> کارفرما‌های کامل‌وقت فریلنسری که درآمدی بین ۶۰ هزار تا ۱۲۰ هزار دلار در ایالت‌های مالیات‌میانگین (CO, IL, NC, PA, AZ, GA) دارند.</li>
+        <li><strong>بگذارید ۳۰ تا ۳۵ درصد را تنظیم کنیم:</strong> فروشندگان قرارداد درآمد ناخالص بالای ۱۳۰ هزار دلار، ساکن در CA, NY, NJ, OR, MN, یا DC، یا افزودن درآمد ۱۰۹۹ به یک حقوق W-2 بالا.</li>
       </ul>
 
       <h2>انتخاب S-Corp در برابر شرکت تک‌کارگر LLC: در چه زمانی ادغام مالیاتی مزیت دارد؟</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>انتخاب مالیات S-شرکت از طریق فرم 2553 IRS معمولاً پس از عبور سود خالص سالانه پایدار از ۷۵ هزار تا ۹۰ هزار دلار، پس از کسر هزینه‌ها، ذخیره مالیات خالص ایجاد می‌کند. به جای پرداخت ۱۴٫۱۳٪ مالیات خودکار بر هر دلار تا ۱۸۴ هزار و ۵۰۰ دلار، S-شرکت سود را به حقوق معقول Morefun و توزیع‌های معاف از FICA تقسیم می‌کند.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>سود ناخالص (فردی، ۰٪ مالیات ولاي)</th>
+              <th>مالیات خود-بازاری SE</th>
+              <th>مالیات درآمد فدرالی</th>
+              <th>مالیات کل (بازده %)</th>
+              <th>کاهش ناخالص S-Corp (بعد از هزینه‌های ۲۵۰۰ دلار)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>پیشنهاد نمی‌شود (هزینه‌های übertو از صرفه‌جایی بیشتر است)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>پیشنهاد نمی‌شود (درآمد ناخالص صفر)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>حدود ۳۲۱۵ دلار در سال (با فرض حقوق W-2 ۵۵۰۰۰ دلار)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>حدود ۶۰۷۲ دلار در سال (با فرض حقوق W-2 ۸۲۵۰۰ دلار)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>حدود ۶۳۱۴ دلار در سال (با فرض حقوق W-2 ۱۳۷۵۰۰ دلار)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>مقای-packagespackages حقوق employé-matched مقابل نرخ‌های روزانه فریلنسری با ابزار اختصاصی ما: <a href="/1099-vs-w2-calculator/">1099 و W-2</a></p>
 
       <h2>مهلت‌های Quarterly Estimated Tax ۱۰۴۰-ES سال ۲۰۲۶ و قواعد Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>بسیار از کاربران ۱۰۹۹، مالیات درآمد یا مالیات FICA را از دست نمی‌دهند، بنابراین IRS انتظار پرداخت تخمینی دوره‌ای از طریق فرم ۱۰۴۰-ES را دارد که هر بار مبلغ بدهی شما در زمان ثبت نهایی مالیات ۱۰۰۰ دلار یا بیشتر باشد. از تحریم‌های قانون ایمنی (Safe Harbor) برای جلوگیری کنید تا مبلغ پرداخت شده ۹۰٪ مالیات ۲۰۲۶ یا ۱۰۰٪ مالیات کل ۲۰۲۵ باشد (۱۱۰٪ اگر درآمد AGI شما بالای ۱۵۰ هزار دلار باشد).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>ربع ۲۰۲۶</th>
+              <th>دوره درآمد پوشش داده شده</th>
+              <th>مهلت پرداخت فرم 1040-ES</th>
+              <th>گزینه‌های پرداخت آنلاین IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>۱ ژانویه تا ۳۱ مارس ۲۰۲۶</td><td>۱۵ آوریل ۲۰۲۶</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>۱ آوریل تا ۳۱ مايو ۲۰۲۶</td><td>۱۵ ژوئن ۲۰۲۶</td><td>پرداخت مستقیم IRS، EFTPS، کارت/کیف</td></tr>
+            <tr><td><strong>Q3</strong></td><td>۱ ژوئن تا ۳۱ august ۲۰۲۶</td><td>۱۵ سپتامبر ۲۰۲۶</td><td>پرداخت مستقیم IRS، EFTPS، گواهینامه فرم 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>۱ سپتامبر تا ۳۱ دسامبر ۲۰۲۶</td><td>۱۵ ژانویه ۲۰۲۷</td><td>یا برگرداندن کامل برگردان ۲۰۲۶ + پرداخت تا ۱ فوریه ۲۰۲۷</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>دوره‌های فصلی IRS برابر نیستند: فصلی Q2 فقط آوریل و می encompass می‌کند، در حالی که Q3 ژوئن تا encompass می‌کند august. مبلغ قسط دقیق خود را پس از کسر retenzion مالی W-2 محاسبه کنید: <a href="/quarterly-tax-calculator/">پرداخت‌های فصلانه ۱۰۴۰-ایس</a></p>
 
       <h2>بیشترین کسرهای Schedule C و نرخ‌های استاندارد مسافتی دوگانه IRS سال ۲۰۲۶</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>هر ۱۰۰۰ دلار هزینه‌های قابل کتبازی در فرم Schedule C، هم مالیات کار خودکار موثر ۱۴.۱۳% و هم مالیات فدرال و حالتی Périodic را کاهش می‌دهد، معمولاً باعث صرفه‌جویی مالی نقدی بین ۲۴۰ تا ۴۲۰ دلار می‌شود. در سال ۲۰۲۶، نرخ مسیر IRS برای نیمه اول سال (ژانویه تا ژوئن) ۰.۷۲۵ دلار بر میلی و برای نیمه دوم سال (ژوئیه تا دسامبر) ۰.۷۶ دلار بر میلی است.</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>مسافت دوگانه تجاری ۲۰۲۶:</strong> رانندگی ۴۰۰۰ مایل در نیمه اول ($۲۹۰۰) و ۴۰۰۰ مایل در نیمه دوم ($۳۰۴۰) کسر ۵۹۴۰ دلاری Schedule C را برای سواری، تحویل و املاک تولید می‌کند.</li>
+        <li><strong>دفتر خانه ساده (۵ دلار بر square ft):</strong> فضای کاری اختصاصی و منظم تا ۳۰۰ square ft تا ۱۵۰۰ دلار حداکثر می‌دهد بدون نیاز به.tracking درصدهای بهره‌وری یا Abschreibung.</li>
+        <li><strong>بیمه سلامت کارفرما و Solo 401(k):</strong> prémiumهای پزشکی مجاز plus مشارکت Solo 401(k) یا SEP IRA AGI را از بالای خط کاهش می‌دهد (هرچند آن‌ها مالی Schedule SE را کاهش نمی‌دهند).</li>
+        <li><strong>تجهیزات، نرم‌افزار و هزینه‌های تاجر:</strong> لپ‌تاپ‌ها، میزبانی ابری، هزینه‌های پردازش استریپ/پی‌پال و بیمه مسئولیت مستقیماً در Schedule C قابل کسر هستند.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>کسرهای دقیق خود و تقسیم مسافت H1/H2 را در ابزار مخصوص ما امتحان کنید: <a href="/self-employed-deductions-calculator/">کسرها و مسافت</a></p>
 
       <h2>مالیات فریلانس بین‌المللی: آمریکا و بریتانیا (HMRC)، کانادا (CRA) و استرالیا (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>قوانین کار خودکار خارج از ایالات متحده به شدت متفاوت است، به همین دلیل Calculator ما شامل برگه‌های مخصوص HMRC (بریتانیای کبیر)، CRA (کانادا)، و ATO (استرالیا) در کنار قوانین IRS ایالات متحده سال ۲۰۲۶ است.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>ناحیه (۲۰۲۶-۲۷)</th>
+              <th>حد معاف از مالیات / BPA</th>
+              <th>مالیات اجتماعی / سلامتی کار خودکار</th>
+              <th>مثال محاسبه مالیات و نرخ مؤثر</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>ایالات متحده (IRS ۲۰۲۶)</strong></td><td>$۱۶,۱۰۰ کسر استاندارد (مجرد) + ۲۰٪ QBI</td><td>۱۵.۳٪ SE بر ۹۲.۳۵٪ (سقف $۱۸۴,۵۰۰ SS)</td><td>سود $۱۰۰,۰۰۰ (۰٪ ایالت): $۲۲,۳۶۵ (۲۲.۴٪)</td></tr>
+            <tr><td><strong>بریتانیای کبیر (HMRC ۲۰۲۶/۲۷)</strong></td><td>£۱۲,۵۷0 Personal Allowance (کاهش یابد بیش از £۱۰۰,۰۰۰)</td><td>Class 4 NIC: ۶٪ (£۱۲,۵۷۰ تا £۵۰,۲۷۰) + ۲٪ بالاتر</td><td>سود £۶۰,۰۰۰: £۱۳,۸۸۹ (۲۳.۱٪)</td></tr>
+            <tr><td><strong>کانادا (CRA ۲۰۲۶، آنتاریو)</strong></td><td>CA$۱۶,۴۵۲ BPA فدرال (باکس نرخ ۱۴٪)</td><td>CPP ۱۱.۹۰٪ ($۳,۵۰۰ تا $۷۴,۶۰۰ YMPE، حداکثر $۸,۴۶۱)</td><td>سود CA$۸۰,۰۰۰ (آن): CA$۲۱,۲۰۱ (۲۶.۵٪)</td></tr>
+            <tr><td><strong>استرالیا (ATO 2026-27)</strong></td><td>آستانه بدون مالیات A$18,200 (نرخ مرحله ۳)</td><td>مالیات ۲.۰٪ Medicare (افزایش بالای A$27,222)</td><td>آینده A$100,000: A$22,520 (۲۲.۵%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>قوانین مالیاتی ۱۰۹۹-NEC، ۱۰۹۹-K و اقتصاد Gig (اوبر، دورداش، ایتسی و ایرب‌ان‌بی)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>درآمدی که روی فرم 1099-NEC، 1099-K (Stripe، PayPal، Etsy، eBay) یا 1099-MISC آمده است، جریان درآمد خودمزدیاری پس از رسیدن سود ناخالص سالانه به $400، روی Schedule C گزارش می‌شود.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>رایدر و تحویل (Uber، Lyft، DoorDash، Instacart):</strong> پشتیبانی‌های کلان پلتفرم و دستمزد را روی Schedule C گزارش دهید، سپس H1/H2 IRS مسیرهای تجاری را کسر کنید، همچنین کارمزد سرویس و هزینه‌های موبایل تجاری.</li>
+        <li><strong>بازاریابی اینترنتی و خلاقان (Etsy، Shopify، YouTube، Upwork):</strong> هزینه کالای فروش رفته، پستی، بسته‌بندی، کارمزد ثبت، اشتراک‌های نرم‌افزار و تجهیزات دوربین یا استودیو را کسر کنید.</li>
+        <li><strong>اجاره کوتاه‌مدت (Airbnb، VRBO):</strong> اجاره‌های latent معمولاً روی Schedule E گزارش می‌شوند بدون مالیات خودمزدیاری Schedule SE، در حالی که اقامت‌هایی که خدمات مهمuant به مهمان دارند، زیر Schedule C autumn می‌آیند.</li>
       </ul>
     </article>
 

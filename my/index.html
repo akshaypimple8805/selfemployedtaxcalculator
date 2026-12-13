@@ -111,7 +111,7 @@
         <a href="/my/" class="active" aria-current="page">သက်ရောက်ကုလသမဂ္ဂ ကယ်နက်လေးတာ</a>
         <a href="/quarterly-tax-calculator/">တစ်နှစ်တွင် ၄ ကြိမ် 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">လျှော့ချမှုများ နှင့် မိုင်လိပ်စာ</a>
-        <a href="/1099-vs-w2-calculator/">1099 နှင့် W-2 တူညီမှု</a>
+        <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>
         <a href="#tax-guide">သက်ရောက်နည်းလမ်းကြောင်း</a>
         <a href="/contact/">ဆက်သွယ်ရန်</a>
       </nav>
@@ -138,13 +138,13 @@
       <a href="/my/" class="micro-pill active" aria-current="page">1099 နှင့် SE သက်ရောက်</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">စတုတ္ထပိုင်း 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">လျှော့ချမှု နှင့် မိုင်လိပ်</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 နှင့် W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 vs W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">အမေရိကန်ပြည်ထောင်စု (IRS ၂၀၂၆)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">ယူနိုက်တက်ကင်းဒမ်း (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">ကနေဒာ (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">အော်စတရေးယား (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">အော်စတရေးလီးယား (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">$30k ပါမောက္ခဠာနီးကပ်ရေး</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">$50k အလုပ်သမားအလုပ်လုပ်သူ</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">၁၀၀k ကွန်ထရောက်တာ</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">၁၀၀k + ၁၅၀k W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85,000 ရေကွင်း လက်ကုန်တွင် S-Corp ရွေးချယ်ရာနှင့် အနည်းဆုံးအချက်အလက်များအရာ W-2 လက်ရာ့လှူပေးချက် ငွေစုအနေအထုံး $46,750 ကို ရေးချိန်ရင် FICA နှုန်းကို နှစ် တွင် $4,857 ($2,500 ပေးရွက်စာရင်း/1120-S အကုန်အစားအနား $2,500 ပyi နှင့်အတူ $2,357 ရေကွင်း) ကိုကုန်ရန် ရပါသည်။</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">စာသားကို ကော်ပီလုပ်ရန်</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>စုစုပေါင်း Self-Employed ရာစု</td><td class="num">$100,000</td></tr>
+              <tr><td>စီးပွားရေး အခွန်များ</td><td class="num">-$15,000</td></tr>
+              <tr><td>နက်စီးပွားရေး ပရောဖစ်</td><td class="num">$85,000</td></tr>
+              <tr><td>အခွန်ခံ SE အခြေခံ (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>လူမှုဖန်တီးခွန် (12.4% အထိ $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>ဆေးပညာခွန် (2.9% + 0.9% ထပ်မံ)</td><td class="num">$2,276</td></tr>
+              <tr><td>စက်စစ်စီမံခန့်ခွဲမှု အစားထိုးမှု</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI အခြေခံမှတ်ချက် (Sec. 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>ဗဟိုစလှမ်းစျေးခရေ (1099 အပိုင်း)</td><td class="num">$5,790</td></tr>
+              <tr><td>ပြည်နယ် စလှမ်းစျေးခရေ (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>စုစုပေါင်း အရမ်းအမြန်ဆုံး သွေးထိုးမှု</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>လက်ခံရသောအရမ်း (Net Profit)</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple မှ တည်ဆောက်ပြီး IRS Publication 334၊ Schedule SE၊ Form 1040-ES၊ Notice 2026-10၊ Announcement 2026-11၊ HMRC 2026/27၊ CRA 2026၊ နှင့် ATO 2026-27 စီမံခန့်ခွဲများအရ အတည်ပြုထားသည်။ See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>စာရေးသူ နှင့် အတည်ပြုမှု:</strong> Akshay Pimple မှ တည်ဆောက်ပြီး IRS Publication 334၊ Schedule SE၊ Form 1040-ES၊ Notice 2026-10၊ Announcement 2026-11၊ HMRC 2026/27၊ CRA 2026၊ နှင့် ATO 2026-27 စီမံခန့်ခွဲများအရ အတည်ပြုထားသည်။ ကျွန်ုပ်တို့၏ <a href="/about/">အကြောင်းအရာ နှင့် ပုံစံ နည်းလမ်း</a> စာမျက်နှာ သို့မဟုတ် ကိုယ်စားလှယ်ကယ်နက်လေးများ ဖွင့်ပါ: <a href="/quarterly-tax-calculator/">တစ်နှစ်တွင် ၄ ကြိမ် 1040-ES</a>, <a href="/self-employed-deductions-calculator/">လျှော့ချမှုများ နှင့် မိုင်လိပ်စာ</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>၂၀၂၆ ပြည့်စုံတဲ့ ကိုယ်စားလှယ်နှင့် ၁၀၉၉ အခွန်လမ်းညွှန် (စုစုပေါင်းချက်များ၊ ခွက်များနှင့် လုပ်ဆောင်ထားသော ဥပမာများ)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>2026 ခုနှစ်တွင် Self-Employed နှင့် 1099 အခွန်များကို ဘယ်လိုဗျူး၍မည် (US, UK, CA နှင့် AU)</h2>
+      <p>စက်ဘီ SE မှာ 92.35% အတိုးချုပ်ကို ပယ်ဖျက်ခြင်း၊ 20% Section 199A QBI အထွေထွေကို အလိုအလျောက်မလုပ်ခြင်း၊ သင့်ရဲ့ W-2 အလုပ်ရှိနေလျှင် Social Security ကို နှစ်ခုလုံးချခြင်းတို့ကို အများစု အွန်လိုင်းအချက်အလက်များ မှားယွင်းနေသည်။ 2026 ခုနှစ်အတွက် ဤကျူလက်လက်တစ်ခုကို ပေးထားသည့် ပြည့်စုံစံနှုန်း စာတမ်းကို အောက်ပါအတိုင်း ဖော်ပြပါသည်။</p>
 
       <h2>$30k, $50k, and $100k မှာ Self-Employment Tax ဘယ်လိုပေးရမလဲ?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>တစ်ဦးတည်းထုတ်လုပ်သူ (single filer) အဖြစ် ၂၀၂၆ ခုနှစ်မှာတော့ စံချမှတ်တမ်းအရ ငွေကြေးမှတ်တမ်းထုတ်လုပ်ရာတွင် အစိုးရအထောက်အကူပေးချေမှု (standard deduction) $၁၆,၁၀၀ နဲ့ ၂၀% QBI ချေမှုတို့ကို အသုံးပြုပြီး၊ နိုင်ငံတကာစျေးအရင်းအမြစ်များနှင့် ကိုယ်တိုင်လုပ်ငန်းစျေးများအလုပ် $၃၀,၀၀၀ ရရှိခဲ့ရင် စုစုပေါင်း $၅,၁၈၁ (၁၇.၂၇%)၊ $၅၀,၀၀၀ ရရှိခဲ့ရင် $၉,၇၃၂ (၁၉.၄၆%)၊ $၁၀၀,၀၀၀ ရရှိခဲ့ရင် $၂၂,၃၆၅ (၂၂.၃၆%) ဖြစ်ပါတယ်။ ကလီဖော်နီးယား သို့မဟုတ် နယူးယောက်တွင် ပြည်နယ် ဝင်ငွာစျေးကို ထည့်သွင်းခြင်းသည် စုစုပေါင်း ဥပဒေခံမှုကို ၃% မှ ၇% အထိ တိုးစေသည်။</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 နက်လာဘ်အမြန်း (တစ်ယောက်တည်း၊ 0% ပြည်နယ်)</h3><p>SE tax $4,239 (14.13%) မှ ရောက်လာပြီး, အကွက်စကားစကားစပ် SE deduction $2,119 နှင့် QBI deduction $2,356 ရရှိပါသည်။ စုစုပေါင်း ဝင်ငွေမှ ရရှိသော ဝင်ငွေအခွန် ကို ၉,၄၂၄ ဒေါ်လာ အထိ လျှော့ချပါသည်၊ အဆင်ပြေဖြစ်သည့် အချက်များမှာ ဖက်ဒရယ်ဝင်ငွေအခွန် ၉၄၂ ဒေါ်လာ၊ စုစုပေါင်း အခွန် ၅,၁၈၁ ဒေါ်လာ (တစ်လုံးချင်းစီ ၁,၂၉၅ ဒေါ်လာ) ဖြစ်ပါသည်။</p></div>
+        <div class="eave-box"><h3>$50,000 နက်လာဘ (တစ်ယောက်ထွေ၊ 0% ပြည်နယ်)</h3><p>SE tax သည် $7,065, half-SE သည် $3,532, QBI သည် $6,074 ကိုဖျက်ပေးရပါသည်။ $16,100 standard deduction ရဲ့နောက်က $24,294 သည် 10% နှင့် 12% federal brackets ဖြင့် $2,667 federal tax နှင့် $9,732 total tax ($လေးနှစ်ခုအတွက် $2,433) ဖြစ်ပါသည်။</p></div>
+        <div class="eave-box"><h3>$100,000 နက်လာဘ (တစ်ယောက်ထွေ၊ 0% ပြည်နယ်)</h3><p>SE tax သည် $14,130 ($7,065 half-SE deduction), QBI သည် $15,367 ကိုဖျက်ပေးရပါသည်, taxable income သည် $61,468 မှ ရောက်သွားပါသည်။ Federal income tax သည် $8,235 ဖြင့် $22,365 total tax (22.36% effective rate, $လေးနှစ်ခုအတွက် $5,591) ဖြစ်ပါသည်။</p></div>
+        <div class="eave-box"><h3>$400 ဖိုင်လုပ်ရန်အနည်းဆုံး vs. 1099 အနည်းဆုံး</h3><p>စကားလုံးများ Schedule SE ကာလအတွက် ငွေလှုပ်ငွေစွဲချက် နှစ် နှုန်းအနေဖြင့် $400 အရွယ်အစားကို လက်ကူစဉ် ချိန်ပြီး DoorDash, Uber, Etsy, Upwork, နှင့် Airbnb မှ Form 1099-NEC, 1099-MISC, သို့မဟုတ် 1099-K ရရှိနိုင်မဟုတ်ပဲ Schedule SE ကာလအတွက် ငွေလှုပ်ငွေစွဲချက် လိုအပ်ပါသည်။ စုစုပေါင်း ရရှိငွး (Gross receipts) တစ်ခုသာ အကောင့်အထည် (Schedule C) မှ မှန်ကန်သော ကုန်ကျစရိတ်များ (expenses) ဖြင့် နက်လာဘ (net profit) က ၄၀၀ ဒေါ်လာ (USD) ၏ အောက်သို့ ရောက်နေရင် အခွန် (tax) မဖြစ်ပေါ်ပါ။</p></div>
       </div>
 
       <h2>၁၅.၃% SE ရေတ် ၁၄.၁၃% အထိ အထွေထွေရလဒ်အဖြစ် မူတည်နေရတဲ့ အကြောင်းရင်းမြစ်</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>မြန်မာ: အစားအသောက်ဘက်ကုန်း ၁၅.၃% (၁၂.၄% စစ်စုလက်နက်နှင့် ၂.၉% Medicare) ဖြစ်နေနေလည်း Schedule SE က ၁၅.၃% ကို net business profit ကို ၉၂.၃၅% မှာပဲ အသုံးပြုလဲ။ ၀.၁၅၃ * ၀.၉၂၃၅ = ၀.၁၄၁၂၉၅၅ ကို သိလိုရင် net Schedule C profit မှာတစ်ခုအတွက် အမှန်တကယ် self-employment tax rate ၁၄.၁၃% ဖြစ်နေလဲ။</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>စတပ် ၁ (စုစုပေါင်းဌာနဥပမာ): SE Base = Net Profit * 0.9235 (Net Profit &gt;= $400 နှင့်အထိ အလုပ်လုပ်ခွင့်မဟုတ် အကုန်အစားအတွက် အသုံးပြုသည်)</code><br>
+        <code>လုပ်ဆောင်ရာ ၂ (ဆိုရှယ်စီကျူရစ်တီ 12.4%): SS Tax = min(SE Base, max(0, $184,500 - W2 လုပ်ခ)) * 0.124</code><br>
+        <code>လုပ်ဆောင်ရာ ၃ (မဒီကေယာ 2.9% + 0.9%): Medicare = (SE Base * 0.029) + ထပ်မံမဒီကေယာ 0.9% $200k/$250k ထက်ပိုရင်</code><br>
+        <code>လုပ်ဆောင်ရာ ၄ (Half-SE လျှော့ချမှု): ကုန်ကျစရိတ်အတွက် SE = (SS Tax + Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>IRS က ငွေစုအနားကို 100% အနေနဲ့မဟုတ်ဘဲ 92.35% ဖြင့် ကိုယ်ပိုင်အလုပ်အကိုင်အတွက် ကိုယ်ပိုင်အလုပ်အကိုင်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စကားစနစ်စက စနစ်တစ်ခုအတွက် W-2 ဂျပန်နာစားသူများ ဥပဒေအတွက် ငွေစုစပါမဟုတ်ဘဲ FICA နှင့်အတူ 7.65% ပေးချေချက်ကို ဥပဒေအတွက် ငွေစုစပါမဟုတ်ဘဲ။ စွ Malaysian ဂျင်ဂျားပစ္စည်းများအတွက် 7.65% လျှောက်စွာ (100% - 7.65% = 92.35%) ရေးချက်နှင့် resulting SE tax နှင့် half deduction နှင့် sole proprietors W-2 compensation structures နှင့် par နှင့် remains.</p>
 
       <h2>၂၀၂၆ ဖက်ဒရယ်စာခွန်ခွက်များ၊ W-2 အတူတကွပြုလုပ်မှု နှင့် ၂၀% QBI အထုတ်မှတ်ချက်</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>စကားဝေးစကား (SE tax) 50%, Solo 401(k) ပေးပေးနိုင်ရန် အကြောင်း ရေးသားထားပါသည်။ self-employed health insurance ကိုအလုပ်လုပ်ရန် အကြောင်း ရေးသားထားပါသည်။ total income ကိုအလုပ်လုပ်ရန် အကြောင်း ရေးသားထားပါသည်။ federal income tax ကိုအလုပ်လုပ်ရန် အကြောင်း ရေးသားထားပါသည်။ seven 2026 progressive brackets (10% to 37%) ကိုအလုပ်လုပ်ရန် အကြောင်း ရေးသားထားပါသည်။ 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household) ကိုအလုပ်လုပ်ရန် အကြောင်း ရေးသားထားပါသည်။ Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>၂၀၂၆ ရာစုအရာအခ</th>
+              <th>တစ်ယောက်ထွေ (Std Ded: $16,100)</th>
+              <th>မိသားစုအဖြစ် ချက်ချင်းဖိုင်လုပ်ရန် ($32,200)</th>
+              <th>အိမ်ချုပ်ထိပ်သီး ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>$640,600 ထက်ပိုမိုပြီး</td><td>$768,700 ထက်ပိုး</td><td>$640,600 ထက်ပိုမိုပြီး</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>W-2 အခွင့်အလုပ်ခ နှင့် $184,500 လူမှုလုံခြုံမှုအကူအညီ အထက်တန်း ကိုယ်တိုင်ချုပ်ဆောင်မှု</h3>
+      <p>အများဆုံးကွန်ဇယ်လတ်များနှင့် ဂစ်လုပ်သားများသည် W-2 ရက်စွဲလုပ်ငန်းနှင့် 1099-NEC ကစားလုပ်ငန်းများကို ပိုစပ်ထားသည်။ ၂၀၂၆ ခုနှစ်တွင် IRS က လူမှုဆိုင်ရာ လုံခြုံရေးစုစုပေါင်း (Social Security) အတွက် W-2 နဲ့ ကိုယ်စားလှယ်လုပ်ငန်းမှ ရရှိသော ဝန်ထမ်း (self-employed earnings) ကို ပေါင်းစုထားပြီး အမြင့်ဆုံး $184,500 အထိ သာသင်္ချာထုတ်လုပ်မည်ဟု သတ်မှတ်ထားသည်။ W-2 လုပ်ခလစာဖြင့် $150,000 ပါ 1099 နက်လာဘာဖြင့် $100,000 ရရှိခြင်းသည် Social Security 12.4% ($4,278)၊ Medicare 2.9% ($2,678) ပါ 0.9% Additional Medicare ($381) သာကို $34,500 ကို သက်ရောက်စေပြီး SE စုစုပေါင်းစာထိုး $7,337 ဖြစ်ပေါ်စေသည် $14,130 ရဲ့ နေရာတွင်။</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI အမှားပယ်ခြင်း (Section 199A) အကန့်အသတ်များ</h3>
+      <p>Section 199A Qualified Business Income deduction က သင့်ရဲ့ Schedule C နက်လက်သက်ရောက်ထွက်သွင်းမှတ်တမ်း (half-SE, Solo 401(k), SE health insurance ကို ဖြုတ်ပြီးနောက်) က 20% သို့မဟုတ် QBI မရှိလို့စဉ်ထားသော taxable income ရဲ့ 20% တို့ကို နှိုင်းယှဉ်ပြီး အနည်းဆုံးမိတ်ဆက်ထားတာကို လျှော့ချပါတယ်။ 20% QBI ကိုပြည့်စုံစွာသုံးစွဲနိုင်သည် Single/HoH အတွက် $201,775 အောက်ကစားပေးရတာဝန်ထမ်း၊ MFJ အတွက် $403,500 အောက်ကစားပေးရတာဝန်ထမ်း ဖြစ်ပါသည်။</p>
 
       <h2>စွ Thai ဂျပန်စာပိုစ်များနှင့် အလွန်တက္ကားသူများအတွက် ၂၅% ရုံးနည်းက ပိုကောင်းလား?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>လက်နက်ပျက်နေသော ၂၅% ချက်သည် အရွယ်အစားသားက ၅၀,၀၀၀ ဒေါ်လာ ၁၀၀,၀၀၀ ဒေါက်တာ အတွင်း ၀န်ကြီးဘက်ကုမ္ပဏီကိုယ်တိုင်နေရာကိုတာ လုပ်ငန်းစဉ်ကုမ္ပဏီကိုယ်တိုင်နေရာကိုတာ စုစုပေါင်းစုလုပ်နိုင်ရန် useful savings shortcut ဖြစ်ပါသည်။ $85,000 net profit ( nett profit ) ကလifornia ( California ) တွင် total tax ( အထောက်အထက်စုလုပ်ရန် ) $21,158 ( ၂၄.၉% ) ဖြစ်ပါသည်။ ၉% + income tax state ( 9% + အနောက်အနက်အစားပြည်နယ် ) တွင် high earners ( အကြီးဆုံးအနားလုပ်သူ ) 30% to 35% effective rates ( ၃၀% မှ ၃၅% အကြံပြုမှု ) တွက်ပါသည်။</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>18% မှ 22% အထိ ထုတ်ထားပါ:</strong> စက်ကွက်လုပ်ငန်းများ (side hustles) မှ $45,000 မှ အောက်က nett profit နှင့် TX, FL, WA, NV, TN, SD, WY, AK, NH မှာကိုယ်စားလှယ် အကုန်စကားလုံးမရှိသော တိုင်းပြည်တွင်းက လက်ရွေးစားသူများ၊ သို့မဟုတ် mileage deduction များကိုအများစုအသုံးပြုသူများ</li>
+        <li><strong>25% မှ 28% အထိ ထုတ်ထားပါ:</strong> $60,000 မှ $120,000 အထိ ရရှိသော အပြည့်အစုံအချိန် အခွင့်အလုပ်ခလုပ်သူများ (CO, IL, NC, PA, AZ, GA) အစိုးရအခွင့်အလုပ်ခအလွန်အနည်းငယ်ရှိပြီး။</li>
+        <li><strong>30% မှ 35% အထိ ထုတ်ထားပါ:</strong> $130,000 နက်လာဘာသာကုန်ကျစရိတ်ထက်ပိုမိုရရှိသော ကွန်ထရက်တာများ CA, NY, NJ, OR, MN, သို့မဟုတ် DC တွင် နေထိုင်ရသည့် သို့မဟုတ် ဂဏန်းမြင့်သော W-2 အခွင့်အလုပ်ခနှင့် 1099 ရာခိုင်း ရေတိုးထားသူများ။</li>
       </ul>
 
       <h2>S-Corp ရွေးချယ်မှု နှင့် Sole Proprietor LLC: ဘယ်အချိန်မှာ ကုမ္ပဏီထုတ်လုပ်ခြင်းက အခွန်ကို ကာကွယ်လို့ရ?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>IRS Form 2553 ဖြင့် S-Corporation အခွန်အရာကို ရွေးချယ်ခြင်းသည် နှစ်စဉ် ရရှိသော နက်အမြန်ဆောင် $75,000 မှ $90,000 အထိ ပိုမိုဖြစ်လာလျှင် အခွန်စီမံခန့်ခွဲမှုနှင့် အခြားခက်ခဲများကိုပင် ရရှိသော နက်အခွန်ထုတ်လုပ်မှုကို တိုးတက်စေသည်။ $184,500 အထိ ရရှိသော အလိုအလျောက် 14.13% SE အခွန်ကို တစ်ရာကျပေးသလိုအစား S-Corp သည် အမြန်ဆောငကို ဂုဏ်ထူးဆောင် W-2 အခန်းကဏ္ဍများအဖြစ် (FICA ပါ) နှင့် FICA ရပ်တန့်ရန် မလိုအပ်သော ဂျာဏ်စားလှယ်များအဖြစ် ခွဲခြားပေးသည်။</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>နက်လာဘာသာကုန်ကျစရိတ် (တစ်ယောက်တစ်ယောက်, 0% ပြည်နယ်)</th>
+              <th>စိုလိုပရိုပရိုက်စီ SE တက္ကသိုလ်</th>
+              <th>ဖက်ဒရယ်စလေးခ်ဳပ်</th>
+              <th>စုစုပေါင်းတက္ကသိုလ် (Eff. %)</th>
+              <th>စီကာပ် အစားလွင့်စုစုပေါင်း ($2.5k ချေးချေးရွက်ချက်အရ)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>ပေးမယ့်အချက်အလက်များ မလိုအပ် (ချေးချေးရွက်ချက်က လွင့်စုစုချက်ရာထက်ကိုပိုမိုအနီးနေသည်)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>ပေးမယ့်အချက်အလက်များ မလိုအပ် ($0 ချေးချေးရွက်ချက်)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>နှစ်ရာအတွက် ~$3,215 ချေးချေးရွက်ချက် ($55,000 W-2 လက်ဖက်စာရင်းအရ)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>နှစ်ရာအတွက် ~$6,072 ချေးချေးရွက်ချက် ($82,500 W-2 လက်ဖက်စာရင်းအရ)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>နှစ်ရာအတွက် ~$6,314 ချေးချေးရွက်ချက် ($137,500 W-2 လက်ဖက်စာရင်းအရ)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>ကျွန်ုပ်တို့၏ အထူးသဖြင့် ဆောက်လုပ်ထားသော ကိရိယာဖြင့် လုပ်ကိုင်သူတန်ဖိုးများနှင့် ကွန်ထရက်တာများ၏ ရက်စွဲတန်ဖိုးများကို နှိုင်းယှဉ်ပါ: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES တွေ့ချိန်အချိန်များ နှင့် စေလှမ်းစနစ်များ (Safe Harbor Rules)</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>အချက်အလက်များ (Form 1099) မှ ရလာသောငွေပေးချေမှုများတွင် အစိုးရ (IRS) သည် ဝန်ထမ်း (income tax) နှင့် FICA သက်ရောက်မှုများကို ခုန်ထုတ်ထားခြင်းမရှိပါ။ ထို့ကြောင့် သင်သည် ရက်စွဲတင်ရက်တွင် $1,000 အထက်သက်ရောက်မှု ရှိလာမည်ဆိုလျှင် Form 1040-ES ကိုသုံးပြီး သုံးလစဉ်စီမံခန့်ခွဲတင်ရန် IRS က လိုအပ်ပါသည်။ Safe Harbor ဓာတ်ပုံဖြင့် ၂၀၂၆ ခုနှစ် အခွန်ခမ်း၏ ၉၀% သို့မဟုတ် ၂၀၂၅ ခုနှစ် အခွန်ခမ်း၏ ၁၀၀% (AGI $၁၅၀,၀၀၀ rachen များသည်ဆိုလျှင် ၁၁၀%) ကို ငွေပေးခြင်းဖြင့် ပစ်ခတ်မှုများကိုသာယူပါ။</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 တriangle</th>
+              <th>အစိုးရအချက်အလက်များ</th>
+              <th>Form 1040-ES ချေချေစေစေ ရက်စွဲ</th>
+              <th>IRS အွန်လိုင်း ငွေပေးချေမှု အချက်အလက်များ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026 ခုနှစ် ဇန်နဝါရီ ၁ ရက်မှ မတ် ၃၁ ရက်အထိ</td><td>2026 ခုနှစ် ဧပြီ ၁၅ ရက်</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026 ခုနှစ် ဧပြီ ၁ ရက်မှ မေ ၃၁ ရက်အထိ</td><td>2026 ခုနှစ် ဇွန် ၁၅ ရက်</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026 ခုနှစ် ဇွန် ၁ ရက်မှ ဩဂုတ် ၃၁ ရက်အထိ</td><td>2026 ခုနှစ် စက်တင်ဘာ ၁၅ ရက်</td><td>IRS Direct Pay, EFTPS, Form 1040-ES ကွက်စာပုံ</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026 ခုနှစ် စက်တင်ဘာ ၁ ရက်မှ ဒီဇင်ဘာ ၃၁ ရက်အထိ</td><td>2027 ခုနှစ် ဇန်နဝါရီ ၁၅ ရက်</td><td>Feb 1, 2027 မှာပိုရွက်နိုင်ရန် 2026 ခုနှစ် ရုံးစိုက်ပေးနိုင်ရန်</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS တွေ့လုံးစဉ် အချိန်များ တူညီပါmese: Q2 သည် ဧပြီနှင့် မေ လျှင် ကာလများသာ ကာဏ်ပြုသည်။ Q3 သည် ဇွန် မှ ဩဂုတ် ရောက်ဆုံးလျှင် ကာလများကို ကာဏ်ပြုသည်။ W-2 ချိန်စက်ပေးချေချက်ကို ပျက်ပြီး မှတ်ပုံတင်နေသောစကားဝိုင်း မှတ်စေပါ။ <a href="/quarterly-tax-calculator/">တစ်နှစ်တွင် ၄ ကြိမ် 1040-ES</a></p>
 
       <h2>Schedule C အထုတ်မှတ်ချက်များ အနည်းငယ်ဆုံး နှင့် ၂၀၂၆ IRS စံမြတ်မိုင်လိပ်စာ ရေတ် ၂ ခု</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Schedule C-မှာ စီးပွားရေး ကုန်ကျစရိတ်များအဖြစ် ရေးထုတ်ထားသော $1,000 တစ်ခုစီ 14.13% SE အခွန်နှင့် marginal federal နှင့် state income tax နှစ်မျိုးလုံးကို ကုန်ကျစေပြီး ချက်ချင်း $240 မှ $420 အထိ ရရှိနိုင်ပါသည်။ ၂၀၂၆ ခုနှစ်တွင် IRS မိုင်လိပ်စာရိတ်များ H1 (ဇန်နဝါရီ-ဇွန်) အတွက် မိုင်လိပ်စာလုံး $0.725 ဖြစ်ပြီး H2 (ဇူလိုင်-ဒီဇင်ဘာ) အတွက် မိုင်လိပ်စာလုံး $0.76 ဖြစ်သည်။</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>၂၀၂၆ နှစ်စီစီးရေး ဒွယ်လ် လမ်းစဉ်:</strong> H1 မှာ 4,000 မိုင်း ($2,900) နှင့် H2 မှာ 4,000 မိုင်း ($3,040) လမ်းစဉ် ရိုက်ကူးရင် rideshare, delivery, real estate များ အတွက် Schedule C ကွေးစားချက် $5,940 ဖြစ်ပါသည်။</li>
+        <li><strong>လျှောက်ထားသော အိမ်ကုန်တိုက် ($5/စတုရာ့ဖွတ်အင်္ဂျာ):</strong> 300 sq ft အထိ exclusive regular workspace ရဲ့လက်နက်ကစားနေရင် utility percentages နှင့် depreciation tracking မလိုပဲ $1,500 အထိ ရရှိနိုင်ပါသည်:</li>
+        <li><strong>စွမ်းစားခွင့်စကားဝိုင်း &amp; စိုလိုး 401(k):</strong> Eligible medical premiums နှင့် Solo 401(k) or SEP IRA contributions မှာ AGI above the line ကိုပျက်လို့ရပါသည် (Schedule SE tax ကိုပျက်လို့မရဘူး).</li>
+        <li><strong>အစက်အရုံး၊ ဆော့ဖ်ဝဲရ် နှင့် မက်ချန်းဖီ များ:</strong> လက်ထက်ကွန်ပျူတာများ၊ ကလောက်ဟောစ်ထိုင်း၊ Stripe/PayPal လုပ်ငန်းခရက်များ၊ နှင့် တာဝန်ယူပေးချေးရာငွေ သည် Schedule C မှာ တိုက်ရိုက်ကုန်ကျစရိတ်အဖြစ် ကုန်ကျစရိတ်ထုတ်လုပ်နိုင်သည်။</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>H1/H2 mileage split နှင့် exact write-offs ကိုဆိုင်ရာ tool မှာစစ်ဆေးပါ: <a href="/self-employed-deductions-calculator/">လျှော့ချမှုများ နှင့် မိုင်လိပ်စာ</a></p>
 
       <h2>အပြည်ပြည်ဆိုင်ရာ အလုပ်သမားစျေးနှုန်း: အမေရိကန်ပြည်ထောင်စု vs. UK (HMRC), ကနေဒာ (CRA) &amp; အော်စတရေးလီးယား (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Self-employment rules များ United States နယ်ပြည်နယ်မှာလွယ်လွယ်စားနိုင်ရန် calculator မှာ HMRC (UK), CRA (Canada), ATO (Australia) tabs နှင့် US IRS 2026 rules တွေ့အနေအရာ ပါဝင်ပါသည်.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>တရားစီမံခန့်ခွဲရေး (၂၀၂၆-၂၇)</th>
+              <th>အခွင့်အရေး မရှိသော ငွေပမာဏ / BPA</th>
+              <th>ကိုယ်စားလှယ်များအတွက် လူမှုမှုစုစည်းမှု / ကျန်းမာရေး အခွန်များ</th>
+              <th>အလုပ်လုပ်ထားသော ဥပမာ အခွန်နှင့် အရင်းအမြစ်အခွန်အရွယ်</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>အမေရိကန်ပြည်ထောင်စု (IRS ၂၀၂၆)</strong></td><td>$၁၆,၁၀၀ Std Ded (Single) + ၂၀% QBI</td><td>၁၅.၃% SE on ၉၂.၃၅% ($၁၈၄,၅၀၀ SS cap)</td><td>$၁၀၀,၀၀၀ profit (၀% state): $၂၂,၃၆၅ (၂၂.၄%)</td></tr>
+            <tr><td><strong>ဗြိတိသျှ (HMRC ၂၀၂၆/၂၇)</strong></td><td>£၁၂,၅၇၀ Personal Allowance (tapers over £၁၀၀k)</td><td>Class 4 NIC: ၆% (£၁၂,၅၇၀ to £၅၀,၂၇၀) + ၂% above</td><td>£၆၀,၀၀၀ profit: £၁၃,၈၈၉ (၂၃.၁%)</td></tr>
+            <tr><td><strong>ကနာဒါ (CRA 2026, ON)</strong></td><td>CA$16,452 ဖက်ဒရယ်ပုံမှန်အခြေခံမှတ်ပုံတင် (၁၄% အနည်းဆုံးဘရက်စ်)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>အော်စတရေးလီးယား (ATO ၂၀၂၆-၂၇)</strong></td><td>A$18,200 အခွေအလပ်မရှိစေသောအရေအတွက် (စိတ် ၃ ရေတ်)</td><td>၂.၀% မဒီကာယာလီဗျီ (A$27,222 ထက်ပိုရင် ရှေ့တင်ထားသည်)</td><td>A$100,000 ပရော်ဖစ်: A$22,520 (၂၂.၅%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K ဂစ်အခွန်ကျဏ်များ (Uber, DoorDash, Etsy နှင့် Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), သို့မဟုတ် Form 1099-MISC မှ အစားအစာ ရရှိလိုက်ရင်, နှစ် နှုန်းအတွက် ငွေလှူ ($400) ချိန်သွားရင် Schedule C မှာလဲ ကွယ်လွယ်ကွန်းစိတ် အစားအစာ ရောက်သွားရပါမယ်။</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>ရိုက်ရှေးနှင့်ဆီပေးချက် (Uber, Lyft, DoorDash, Instacart):</strong> Schedule C မှာ ပလက်ဖော်ပေးချေချက်နှင့် တစ်ခုခုအတွက် ရရှိလိုက်တဲ့ ငွေကို ရေးသားပြီး, H1/H2 IRS business miles, service fees, business mobile plan costs နှင့်ပတ်သက်၍ လှပစေလိုက်ရပါမယ်။</li>
+        <li><strong>ီ-ကော်မည်စ်နှင့် ဆရာေတာ္များ (Etsy, Shopify, YouTube, Upwork):</strong> ကုန်ကျစရိတ်များ၊ ပို့ဆောင်ခ၊ ပိတ်ဆိုင်ခ၊ ရက်စွဲခ၊ ဆော့ဖ်ဝဲရ်ဆက်သွယ်မှုများ၊ ကေမေရာနှင့် စတူဒီယိုအဆောက်အအုံများကို ခွက်ထုတ်ပါ။</li>
+        <li><strong>အမိန့်အကျိုး ရေန်များ (Airbnb, VRBO):</strong> ပတ်ဝန်းကျင်စာရင်းများ (Passive rentals) များသည် အရင်းအမြစ်စာရင်း E (Schedule E) မှာ အစီရင်ခံစာပေးရန် ဖြစ်ပြီး၊ အရင်းအမြစ်စာရင်း SE (Schedule SE) ရဲ့ အခွန်မရှိပါ။ သို့သော်လည်း၊ အလိုအလျောက်အထူးသဖြင့် လက်ခံသူများအတွက် ဝန်ဆောင်မှုများကို ပေးထားသော နေရာများ (stays with substantial guest services) များသည် အရင်းအမြစ်စာရင်း C (Schedule C) အောက်မှာ ပါဝင်ပါသည်။</li>
       </ul>
     </article>
 

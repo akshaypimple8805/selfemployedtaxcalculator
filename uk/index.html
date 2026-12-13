@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">Бічний заробіток $30k</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">Фрілансер $50k</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">Контрактор $100k</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100к + $150к W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">При чистому прибутку $85 000, вибір форми S-Corp з розумним W-2 зарплатою ~$46 750 може зменшити податки FICA на ~$4 857/року (~$2 357 чистого після ~$2 500 витрат на підготовку/1120-S).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Копіювати зведення</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Брудовий дохід самозанятого</td><td class="num">$100,000</td></tr>
+              <tr><td>Бізнес-витрати</td><td class="num">-$15,000</td></tr>
+              <tr><td>Чистий бізнес-прибуток</td><td class="num">$85,000</td></tr>
+              <tr><td>Податковий базовий дохід SE (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Податок на соціальне страхування (12,4% до $184 500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Податок Медикейр (2,9% + 0,9% додатковий)</td><td class="num">$2,276</td></tr>
+              <tr><td>Податкове вичеття половини SE</td><td class="num">-$6,005</td></tr>
+              <tr><td>Вичеття 20% QBI (Секція 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Федеральний податок податку (Частина 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>Податок на податок стану (КА)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Загальний оцінований податок</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Чистий прибуток на руки</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Створено та підтверджено Akshay Pimple проти IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 та ATO 2026-27 розклади. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Автор та перевірка:</strong> Створено та підтверджено Akshay Pimple проти IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 та ATO 2026-27 розклади. Дивись наше <a href="/about/">Про автора та методологію формул</a> сторінку або відкрити спеціалізовані калькулятори: <a href="/quarterly-tax-calculator/">Квартальні 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Витрати та пробіг</a>, <a href="/1099-vs-w2-calculator/">1099 проти W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Повний гайд 2026 для Самостійно зайнятих та 1099 (Формули, Страви та Розраховані Приклади)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Як розрахувати податки для самозанятих та 1099 у 2026 році (США, Велика Британія, Канада &amp; Австралія)</h2>
+      <p>Оцінювати податки самозанятого точно означає розділяти податки подібні до фінансування заробітної плати (Social Security та Medicare) від прогресивних податкових стопінців федерального та державного рівня. більшість онлайн інструментів завдають помилок, пропускаючи корегування графіку SE на 92,35%, ігноруючи вичетня 20% вичетку згідно з розділом 199A QBI або подвійно зобов&#x27;язують Social Security, якщо у вас вже є робота з W-2. Нижче наведено повний числовий фреймворк 2026 року, який працює в цьому калькуляторі.</p>
 
       <h2>Скільки податок при доході $30k, $50k та $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Для одноквартиранта у державці з нульовим податком, що reclam the 2026 стандартний вичетня ($16,100) та виведення QBI 20%, сума федеральних плюс податків самозанятих становить $5,181 при чистій прибутку $30,000 (17.27%), $9,732 при чистому прибутку $50,000 (19.46%) та $22,365 при чистому прибутку $100,000 (22.36%). Додавання державного податку в Калифорнії або Нью-Йорці збільшує загальну суму зобов&#x27;язанostí на 3% до 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30 000 чистого прибутку (освобождена, 0% податку штату)</h3><p>Податок на самозанятості становить $4 239 (14,13%), що надає половинну вирахування SE у розмірі $2 119 та вирахування QBI у розмірі $2 356. Податковий дохід скорочується до $9 424, що призводить до федерального податку доходу у розмірі $942 та загального податку $5 181 ($1 295 за квартал).</p></div>
+        <div class="eave-box"><h3>$50 000 чистого прибутку (освобождена, 0% податку штату)</h3><p>Податок на самозанятості дорівнює $7 065, половина SE , $3 532, а QBI скорочує дохід на $6 074. Після стандартного вирахування $16 100, $24 294 підлягають ставкам 10% та 12% федеральних податків, що становить $2 667 федерального податку та $9 732 загального податку ($2 433 за квартал).</p></div>
+        <div class="eave-box"><h3>$100 000 чистого прибутку (освобождена, 0% податку штату)</h3><p>Податок на самозанятості досягає $14 130 ($7 065 вирахування половини SE), QBI скорочує дохід на $15 367, а податковий дохід становить $61 468. Федеральний податок доходу додає $8 235, що в сумі дає $22 365 загального податку (ефективна ставка 22,36%, $5 591 за квартал).</p></div>
+        <div class="eave-box"><h3>$400 поріг подання звіту vs. поріг 1099</h3><p>Ви повинні сплачувати податок Schedule SE, якщо річний чистий прибуток досягає 400 доларів, навіть якщо не отримуєте форму 1099-NEC, 1099-MISC або 1099-K від DoorDash, Uber, Etsy, Upwork або Airbnb. Всього валових надходжень недостатньо для нарахування податку, якщо легітимні витрати Schedule C зменшують чистий прибуток нижче 400 доларів.</p></div>
       </div>
 
       <h2>Чому ставка SE 15.3% дорівнює ефективній 14.13% на чистий прибуток</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Законний ставка податку на самознятість в США становить 15,3% (12,4% соціального страхування плюс 2,9% Medicare), однак Schedule SE застосовує цей 15,3% лише до 92,35% вашого чистого прибутку бізнесу. Оскільки 0,153 * 0,9235 = 0,1412955, фактична ефективна ставка податку на самознятість на чистий прибуток Schedule C становить 14,13% до ліміту заробітної плати соціального страхування.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Крок 1 (Чистий заробіток): Основа SE = Чистий прибуток * 0,9235 (застосовується, якщо Чистий прибуток &gt;= $400)</code><br>
+        <code>Крок 2 (Соціальне забезпечення 12,4%): Податок SS = min(Основа SE, max(0, $184 500 - Заробітна плата W-2)) * 0,124</code><br>
+        <code>Крок 3 (Медікейр 2,9% + 0,9%): Медікейр = (Основа SE * 0,029) + Додатковий Медікейр 0,9% понад $200 000/$250 000</code><br>
+        <code>Крок 4 (Корекція половини SE): Вираховується SE = (Податок SS + Медікейр 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Чому IRS множить на 92,35% замість 100%? Класові співробітники W-2 не платять податок на дохід чи FICA на 7,65% matching payroll tax, який платить їхній роботодавець від імені них. Незалежні підрядникам надається знижка 7,65% перед розрахунком SE податку (100% - 7,65% = 92,35%), плюс вищелінійна вичетність за половину отриманого SE податку, що утримує окремі підприємці на рівні структури компенсації W-2.</p>
 
       <h2>Страви IRS 2026, координація W-2 та 20% вичеття QBI</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Після вичетності половини свого податку на самозанятость, внесків до Solo 401(k), страхової охорони для самостояльних та загального доходу, федеральний податок на дохід діє у сім прореgresованих крокових штрафів 2026 року (від 10% до 37%) вище стандартного вичетання 2026 року ($16 100 Одинарний, $32 200 Подвійне подання податкової декларації, $24 150 Голова домогоча). Більшість бізнесу Schedule C також вичетують до 20% кваліфікованого бізнес-доходу за підрозділом 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>Ставка податку 2026</th>
+              <th>Освобождена (Стандартне вирахування: $16 100)</th>
+              <th>Спільне подання заміжніх ($32 200)</th>
+              <th>Голова сім&#x27;ї ($24 150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Понад $640 600</td><td>Понад $768 700</td><td>Понад $640 600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Як заробітна плата W-2 координує ліміт соціального забезпечення $184 500</h3>
+      <p>Багато консультантів і працівників gig-економії поєднують роботу за W-2 з проєктами 1099-NEC. У 2026 році ліміт бази заробітної плати для соціального страхування IRS становить 184 500 доларів США для сумарних доходів за W-2 і від самозанятості. Заробіток 150 000 доларів США за W-2 плюс 100 000 доларів США чистого прибутку 1099 залишає лише 34 500 доларів США під 12,4 % соціального страхування (4 278 доларів США), плюс 2,9 % Medicare (2 678 доларів США) і 0,9 % додаткового Medicare (381 долар США), що в сумі дає 7 337 доларів США податку на самозанятість замість 14 130 доларів США.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>Обмеження 20% QBI (розділ 199A)</h3>
+      <p>Витрата на кваліфікований дохід від бізнесу за розділом 199A зменшує на 20 % чистий дохід бізнесу за Schedule C (після половини податку на самозанятість, Solo 401(k) та страхування здоров&#x27;я для самозанятих) або 20 % податкового доходу до QBI, залежно від того, що менше. Повні 20 % QBI поширюються нижче 201 775 доларів США для Single/HoH і 403 500 доларів США для MFJ податкового доходу.</p>
 
       <h2>Чи достатньо 25% правила для фрілансерів та незалежних підрядників?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Популярне правило 25% працює як практичний скорочення для накоплень, коли єдиноручник заробляє від $50 000 до $100 000 в стані без податку на доходи або має значні вичеті Schedule C. При $85 000 чистого прибутку в Калифорнії загальний податок становить $21 158 (24,9%), а високодохідні особи в станах з податком 9%+ стикаються з ефективними ставками 30% до 35%.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Закладіть бік 18% до 22%:</strong> Бокові справочники з чистим прибутком менше $45 000 у станах з нульовою податковою нарахуванням (ТХ, ФЛ, ВА, НВ, ТН, СД, ВУ, АК, НХ) або платники, які мають значні вичетки за пробіг.</li>
+        <li><strong>Закладіть бік 25% до 28%:</strong> Повноповноповні фрілансери з чистим прибутком $60 000 до $120 000 у станах з середнім податком (КО, ІЛ, НЦ, ПА, АЗ, ГА).</li>
+        <li><strong>Закладіть бік 30% до 35%:</strong> Контракти з чистим прибутком вище $130 000, живучі в КА, НЬ, НД, ОР, МН або DC, або накопичуючі дохід 1099 нагорі високої зарплати W-2.</li>
       </ul>
 
       <h2>Вибір S-Corp проти ООО-однодружника: Коли інкорпорація економить податки?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Елекція податкового режиму S-корпорації через форму IRS 2553 зазвичай генерує чисте податкове економію після сплати комісії, коли стабільний чистий прибуток щорічно перевищує $75 000 до $90 000. Замість сплати податку SE у розмірі 14,13% на кожен долар до $184 500, S-корпорація розділяє прибуток на розумну зарплату офіцера W-2 (з FICA) та дивіденди власника, звільнених від FICA.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Чистий прибуток (Одинарний, 0% податок на стан)</th>
+              <th>Податок SE (Sole Prop)</th>
+              <th>Федеральний податок на дохід</th>
+              <th>Всього податку (Ефф. %)</th>
+              <th>Оц. економія S-Corp (Після $2.5k Накладні витрати)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Не рекомендовано (накладні витрати перевищують економію)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Не рекомендовано (0 чистий прибуток)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3 215/рік net (припустимо $55 000 зарплата W-2)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6 072/рік net (припустимо $82 500 зарплата W-2)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6 314/рік net (припустимо $137 500 зарплата W-2)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Порівняйте пакети податків співробітника проти ставок фрілансера за допомогою нашого спеціалізованого інструменту: <a href="/1099-vs-w2-calculator/">1099 проти W-2</a></p>
 
       <h2>Терміни квартальних оціночних податків 2026 Form 1040-ES та правила Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Оскільки клієнти не утримують податки на дохід та FICA з платежів за формою 1099, IRS очікує квартальних оціночних платежів через Form 1040-ES, якщо ви будете зобов&#x27;язані сплатити 1 000 доларів або більше на момент подання декларації. Уникайте штрафів за правилом Safe Harbor, сплачуючи 90% податку 2026 року або 100% загального податку 2025 року (110% при AGI понад 150 000 доларів).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Квартал</th>
+              <th>Період доходу</th>
+              <th>Термін сплати форми 1040-ES</th>
+              <th>Онлайн-опція оплати IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 січня – 31 березня 2026</td><td>15 квітня 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 квітня – 31 травня 2026</td><td>15 червня 2026</td><td>IRS Direct Pay, EFTPS, карта/гаманець</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 червня – 31 серпня 2026</td><td>15 вересня 2026</td><td>IRS Direct Pay, EFTPS, квиток форми 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 вересня – 31 грудня 2026</td><td>15 січня 2027</td><td>Або подай повну декларацію за 2026 рік та сплатіть до 1 лютого 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>Квартальні періоди IRS не однакові: Q2 охоплює лише квітень та травень, а Q3 – червень через серпень. Обчисліть точний платіж після відрахування утримань W-2: <a href="/quarterly-tax-calculator/">Квартальні 1040-ES</a></p>
 
       <h2>Основні вичеті Schedule C та двома тарифами IRS Standard Mileage Rates на 2026 рік</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Кожні 1 000 доларів витрат за Schedule C зменшують як ваш ефективний податок на самозанятості 14,13%, так і маргінальний федеральний та державний податок на дохід, заощаджуючи зазвичай від 240 до 420 доларів готівкових податків. У 2026 році ставки IRS за пробіг складають 0,725 доларів за милю (H1 січень-червень) та 0,76 доларів за милю (H2 липень-грудень).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Подвійний пробіг за 2026 рік:</strong> 4 000 миль у першій половині ($2 900) і 4 000 миль у другій половині ($3 040) надають витрату $5 940 за Schedule C для попутних перевезень, доставки та нерухомості.</li>
+        <li><strong>Спрощений домашній офіс ($5 за кв. фут):</strong> Ексклюзивне регулярне робоче місце до 300 кв. футів надає до $1 500 без відстеження відсотків комунальних послуг або амортизації.</li>
+        <li><strong>Страхування здоров&#x27;я самозанятих та Solo 401(k):</strong> Права на медичні премії та внески до Solo 401(k) або SEP IRA зменшують AGI вище лінії (хоча вони не зменшують податок Schedule SE).</li>
+        <li><strong>Оборудне, ПЗ та комісії merchant</strong> Ноутбуки, хмарне хостинг, комісії Stripe/PayPal та страхова відповідальність вичитаються прямо на Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Перевірте точні витрати та розподіл міль-путежеї H1/H2 у нашому спеціальному інструменті: <a href="/self-employed-deductions-calculator/">Витрати та пробіг</a></p>
 
       <h2>Міжнародний податок для фрілансерів: США проти UK (HMRC), Canada (CRA) &amp; Australia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Правила для самозанятих різко відрізняються за межами Сполучених Штатів, тому наш калькулятор містить виділені вкладки для HMRC (Велика Британія), CRA (Канада) та ATO (Австралія) разом з правилами IRS 2026 для СШ.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Юрисдикція (2026-27)</th>
+              <th>Недекларований податковий поріг / BPA</th>
+              <th>Податок соціального/здорового страхування для самозанятих</th>
+              <th>Приклад податку та ефективна ставка</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>США (IRS 2026)</strong></td><td>Стандартний вичеток $16,100 (Одинарний) + 20% QBI</td><td>15.3% SE на 92.35% ($184,500 SS cap)</td><td>$100,000 прибуток (0% податок стану): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>Велика Британія (HMRC 2026/27)</strong></td><td>£12,570 Персональний Allowance ( taper over £100k)</td><td>Клас 4 ПДВ: 6% (від £12,570 до £50,270) + 2% вище</td><td>£60,000 прибуток: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Канада (CRA 2026, Онтарио)</strong></td><td>CA$16,452 Федеральний BPA (14% найнижчий тариф)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 прибуток (Онтарио): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Австралія (ATO 2026-27)</strong></td><td>Поріг податкової вільності A$18 200 (ставки етапу 3)</td><td>Медицинський збір 2,0% (починається після A$27 222)</td><td>Прибуток A$100 000: A$22 520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K та правила податку гід-економії (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Чи дохід надходить на Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) або Form 1099-MISC, податковий дохід від самозанятості потрапляє на Schedule C, якщо річний чистий прибуток досягає $400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Послуги перевезень та доставки (Uber, Lyft, DoorDash, Instacart):</strong> Зареєструйте валові виплати платформи та чайові на Schedule C, потім відніміть пробіг H1/H2 за IRS, сервісні збори та витрати на мобільний тариф для бізнесу.</li>
+        <li><strong>Електронна комерція та творці (Etsy, Shopify, YouTube, Upwork):</strong> Виратіть вартість проданих товарів, поштову оплату, упаковку, плату за розміщення, підписки на програмне забезпечення та камерне або студійне обладнання.</li>
+        <li><strong>Короткострокова оренда (Airbnb, VRBO):</strong> Пасивна оренда зазвичай подається на Schedule E без податку Schedule SE, тоді як перебування з наданням значних послуг гостям підлягають Schedule C.</li>
       </ul>
     </article>
 

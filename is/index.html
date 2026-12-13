@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Kanada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Ástralía (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Á $85.000 inntekt í greiðslu, getur S-Corp-valkostur með raðgjaldslaun $46.750 gerst verið með að minnka FICA um $4.857 á árinu (~$2.357 eftir atgreindu $2.500 bókhalds/1120-S kostnað).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Afrita samantekt</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Heildarfjárhags í sjálfstæðu starfi</td><td class="num">$100,000</td></tr>
+              <tr><td>Fjárhagskostnaður</td><td class="num">-$15,000</td></tr>
+              <tr><td>Netófjárhag</td><td class="num">$85,000</td></tr>
+              <tr><td>Skattgrunnið SE (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Tryggingargjald (12,4% upp í $184.500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Læknisgjald (2,9% + 0,9% auka)</td><td class="num">$2,276</td></tr>
+              <tr><td>Hálft SE-gjald afdrag</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI afdrag (Sekt. 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Fjölskyldu- og tekjuskattur (1099 hluti)</td><td class="num">$5,790</td></tr>
+              <tr><td>Ríkistekjuþröng (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Heildar estimated skattur</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Nettófjárhag í heimilinu</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Búið til og verið af Akshay Pimple gegn IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, og ATO 2026-27 skjöl. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Höfundur &amp; yfirferð:</strong> Búið til og verið af Akshay Pimple gegn IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, og ATO 2026-27 skjöl. Sjá okkar <a href="/about/">Um höfund og reiknireglur</a> síðu eða opna sérstaka reiknivéla: <a href="/quarterly-tax-calculator/">Fjórðarárleg 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Afslættir &amp; Bílastrika</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Fullnægjandi 2026 Sjálfstætt skattatölugreiningar- og 1099-skráningarguide (Formúlur, skjótbækur og reiknað dæmi)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Hvernig á að reikna sjálfstæðarstarfs- og 1099-skatt í 2026 (USA, Bretland, Kanada og Afríki)</h2>
+      <p>Nákvæm áætlan á skattum sjálfstæðstarfandi merkir að skilja launafjarlæga tryggingagjöld og sjúkratryggingagjöld frá framfaraðlegum federálum og ríkisskattalista. Flest netvörk missmarkast með því að sleppa 92,35% Schedule SE breytingu, áætla ekki 20% Section 199A QBI afslætti eða tvöfalda tryggingagjöld þegar þú ert í W-2 starfi. Hér er heildar 2026 tölvinn rammi sem dreifir þessa reiknivél.</p>
 
       <h2>Hversu mikið er Sjálfstætt skattatölur á $30k, $50k og $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Fyrir einstakling í ríkki án ínaðarskattar með 2026 almennan afslátt ($16.100) og 20% QBI afslátt er heildarfederálskattur og sjálfstæðstarfaskattur $5.181 á $30.000 nettóvinni (17,27%), $9.732 á $50.000 nettóvinni (19,46%) og $22.365 á $100.000 nettóvinni (22,36%). Þegar bætt er við ínaðarskatt í Californiu eða Nýjóríu aukar heildarskuldbinding 3% til 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30.000 nettóframleiðsla (einstaklingur, 0% ríkisskattur)</h3><p>SE skattur er $4.239 (14,13%), sem veitir $2.119 hálf-SE afslátt og $2.356 QBI afslátt. Skattgreiðandi tekju í $9.424, sem gefur aðeins $942 í federálum inngildisskatti og $5.181 heildarskatt ($1.295 á fjórðung).</p></div>
+        <div class="eave-box"><h3>$50.000 nettóframleiðsla (einstaklingur, 0% ríkisskattur)</h3><p>SE skattur er $7.065, hálf-SE er $3.532 og QBI fjarlægir $6.074. Eftir $16.100 almennan afslátt, er $24.294 í 10% og 12% federálum skattasvæðum, sem gefur $2.667 federálum skatt og $9.732 heildarskatt ($2.433 á fjórðung).</p></div>
+        <div class="eave-box"><h3>$100.000 nettóframleiðsla (einstaklingur, 0% ríkisskattur)</h3><p>SE skattur er $14.130 ($7.065 hálf-SE afsláttur), QBI fjarlægir $15.367 og skattgreiðandi tekja er $61.468. Federálum inngildisskattur bætir við $8.235 til $22.365 heildarskatt (22,36% veruleg skatthlutfall, $5.591 á fjórðung).</p></div>
+        <div class="eave-box"><h3>$400 skráningargerd vs. 1099 markgildi</h3><p>Þú skyldi greiða greiðslu í vinnuþjóð (Schedule SE) þegar ársalmenna inntektin náður $400, þó þú færði ekki greiðsluform 1099-NEC, 1099-MISC eða 1099-K frá DoorDash, Uber, Etsy, Upwork eða Airbnb. Bruttuinnteki alón eiga ekki áhrif á skatann ef rélegar greiðslur viðskiptavina (Schedule C) draga niður nettoinntekin undir $400.</p></div>
       </div>
 
       <h2>Hvarfor 15.3% SE takmarkun svarað 14.13% á nettoinntekt</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Lögbundinn eisini íslenzkra mannauðsþjóð skv. 15.3% (12.4% tryggingardeild og 2.9% heilsugæld), en greiðslu í vinnuþjóð (Schedule SE) setur þessa 15.3% á 92.35% af nettoforritun þínar í vinnu. Því að 0.153 * 0.9235 = 0.1412955, er réttan eisini á nettoforritun í vinnu (Schedule C) 14.13% upp í lofttaka tryggingardeildar.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Skref 1 (Nettótekjur): SE grunnur = Nettóframleiðsla * 0,9235 (gildir þegar Nettóframleiðsla er jafn $400 eða hærra)</code><br>
+        <code>Skref 2 (Tryggingakerfi 12,4%): SS skattur = min(SE grunnur, max(0, $184.500 - W2 laun)) * 0,124</code><br>
+        <code>Skref 3 (Lyfjasjúkratrygging 2,9% + 0,9%): Lyfjaskattur = (SE grunnur * 0,029) + Auka skattur 0,9% yfir $200k/$250k</code><br>
+        <code>Skref 4 (Hálf-SE breyting): Afslættur á SE = (SS skattur + Lyfjaskattur 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Af hverju margfaldar IRS með 92,35% í stað 100%? Heildarstarfsmenn í W-2 greiða ekki tekjuskatt eða FICA af 7,65% launaskatt sem starfsforingi greiðir í stað sinn. Sjálfstætt starfandi fólk fær 7,65% afslætt áður en SE skattur reiknast (100% - 7,65% = 92,35%) ásamt ofan-um-línu afslætti á hálfa SE skattnum, sem heldur einigum starfsréttum í jafnvægi við W-2 launastarfsemi.</p>
 
       <h2>2026 Ríkisskattabækur, W-2 samningur &amp; 20% QBI greiðslu</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Eftir að halft sjálfstætt starfsskatt, Solo 401(k) innskot og sjálfstæðri heilsuöryggi er dregið frá heildarinnkoma, gildir federáls tekjuskattur yfir sjö framfarandi 2026 skattstig (10% til 37%) yfir 2026 almennan afslátt ($16.100 Einstaklingur, $32.200 Giftir skattasettir samstæðis, $24.150 Húsfreyja). Flestar Schedule C fyrirtæki geta líka afslætt í upp í 20% af lögmætum starfsinnkoma undir Section 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 skatthlutfall</th>
+              <th>Einstaklingur (Almennt afslætt: $16.100)</th>
+              <th>Giftir, skráðir saman ($32.200)</th>
+              <th>Heimilisfyrirstjóri ($24.150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Yfir $640.600</td><td>Yfir $768.700</td><td>Yfir $640.600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Hvernig W-2 laun samræmist $184.500 Tryggingakerfismarkinu</h3>
+      <p>Mörg ráðgjafarfólk og starfsfólk í gig-ekonómi halda W-2 dagsvinnu við 1099-NEC verkefnum. Árið 2026 er IRS tryggingagjaldmark hagsvæðisins $184.500 yfir samlagða W-2 og sjálfstæðrar laun. Laun $150.000 í W-2 launum og $100.000 nettó 1099-vinnu lætur aðeins $34.500 liggja fyrir 12,4% tryggingagjald ($4.278), auk 2,9% lyfjagjald ($2.678) og 0,9% aukin lyfjagjald ($381), sem gefur $7.337 heildar sjálfstæðra gjald í stað $14.130.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI-afslætt (hluti 199A) takmarkanir</h3>
+      <p>Afslætti Section 199A á skilgreindum vinnuinnkoma (QBI) sker 20% af nettó Schedule C fyrirtækjainnkoma (eftir hálft sjálfstætt gjald, Solo 401(k) og sjálfstæða lyfjaöryggi) eða 20% af skattablegum inntaki áður en QBI, hvort er minna. Heilt 20% QBI gildir undir $201.775 Einstaklingar/HoH og $403.500 MFJ skattablegum inntaki.</p>
 
       <h2>Er 25% reglur nokk fyrir frjálsmenn og óstarfsmönnum?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Alþjóðlegur 25% reglan virkar sem praktísk sparaðrögð í snertingu þegar einnig í eignarhaldi tekur $50,000 til $100,000 í ríkjum án tekjuskatts eða kræfur sterkar Schedule C afslætti. Á $85,000 nettóframleiðslu í Californi er heildarskattur $21,158 (24,9%), en hámarkstekjufólk í ríkjum með 9%+ tekjuskatti náir 30% til 35% gildandi skattskeið.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Setja á syði 18% til 22%:</strong> Bíuleiðir undir $45.000 nettóframleiðslu í stöðum án ínntektarskattar (TX, FL, WA, NV, TN, SD, WY, AK, NH), eða skattagreiðendur með miklum bílastigafjárhagsafslættum.</li>
+        <li><strong>Setja á syði 25% til 28%:</strong> Heilráðna frjálstar starfsfolk sem tjá $60.000 til $120.000 í meðalgildum skattastöðum (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Setja á syði 30% til 35%:</strong> Samningstarfsmönn sem tjá ofan $130.000 nettóframleiðslu, búa í CA, NY, NJ, OR, MN eða DC, eða setja 1099-tekjur á ofan við hárar W-2 laun.</li>
       </ul>
 
       <h2>S-Corp valkostur vs. Almenn LLC: Þegar kemur innskráning til atkinna?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Val á S-Corporation skattstefnu með IRS Form 2553 gerir yfirleitt nettó eftir-gjald skattsparingar þegar ársins nettóframleiðslu yfirfær $75,000 til $90,000. Í staðinn fyrir að greiða 14,13% SE skatt á hverja dollar upp í $184,500, deilir S-Corp framleiðslu í réttan W-2 starfsmannslaun (með FICA) og FICA-óskattaðar eiginutréunir.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Nettóframleiðsla (Einstaklingur, 0% stöðuskattur)</th>
+              <th>Sole Prop SE skattur</th>
+              <th>Fjölskyldu- og inntaks skattur</th>
+              <th>Heildarskattur (Eff. %)</th>
+              <th>Áætlað S-Corp nettósparað (eftir $2.5k yfirvöld)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Ekki mælt með (yfirvöld ná yfir spar)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Ekki mælt með ($0 nettóvinning)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3.215/ár nettó (eftir $55.000 W-2 launum)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6.072/ár nettó (eftir $82.500 W-2 launum)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6.314/ár nettó (eftir $137.500 W-2 launum)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Jafnaði starfsmanna-jafnæmis pakka við framleiðsluverkefnadagar með okkar sérstæku tól: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES Fjórðunguðar skattatölugreiningar deadlines &amp; Safe Harbor reglur</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Þarfa ekki viðskiptavini að halda áfram skatt frá greiðslum 1099, IRS telur áætlaðar fjárskráningar á fjórðungu ári með Form 1040-ES þegar þú verður að greiða $1.000 eða meira við skjölun. Vegna tryggðar greiðslu í tryggðalínu greiðsla 90% af 2026 skatt eða 100% af 2025 heild skatt (110% ef yfir $150k inntektsskatt).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
+              <th>2026 fjórðungur</th>
+              <th>Inntaks tímabil sem dregst úr</th>
+              <th>Forsendur 1040-ES</th>
               <th>IRS Online Payment Options</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1. janúar til 31. mars 2026</td><td>15. apríl 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1. apríl til 31. maí 2026</td><td>15. júní 2026</td><td>IRS Direct Pay, EFTPS, kort/víll</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1. júní til 31. ágúst 2026</td><td>15. september 2026</td><td>IRS Direct Pay, EFTPS, 1040-ES vísir</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1. september til 31. desember 2026</td><td>15. janúar 2027</td><td>Eða skrá fullu 2026 skjöl + greiða meðan 1. febrúar 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS fjórðunguþættir eru ójænar: Q2 einkastur er aðeins April og Mai, Q3 er juni til ágúst. Reikna nákvæðustu greiðslu eftir að draga út W-2 skráningu: <a href="/quarterly-tax-calculator/">Fjórðarárleg 1040-ES</a></p>
 
       <h2>Frádrag í Schedule C og tvöfölduð 2026 IRS staðalreiðulíkan</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Herja $1.000 í greiðsluafslætti í Schedule C ræður báði 14,13% eðlilega SE-skatt og rúmmargildi ríkis- og þjóðskatt, eins og þýðir aðgreiningu $240 til $420 í peningum skatt. Árið 2026 eru IRS fjarræktakaðar takmarkanir $0,725 á mil (H1 jan-jun) og $0,76 á mil (H2 jul-des).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Tvöföldugur 2026 Bílkilómetroer</strong> Körfubætt 4 000 mil í H1 ($2 900) og 4 000 mil í H2 ($3 040) gerir $5 940 frádrátt í Schedule C fyrir rithættis, afl og fast Eiendom.</li>
+        <li><strong>Enkleðandi heimili-þjónustu ($5/m²):</strong> Ekkert aðstoðsgerðistofn upp til 300 m² giver upp í $1 500 óbeðnum að reikna út vísitalningardeild eða afskrýningu.</li>
+        <li><strong>Heilbrigðisábyrgð íslensks starfsmanns &amp; Einstaka 401(k):</strong> Ræðandi heilbrigðisábyrgðir á undan þjónustu, samt með Solo 401(k) eða SEP IRA afskrýningar lægra AGI yfir liðinu (þó þeir eiga ekki að draga niður Schedule SE skatt).</li>
+        <li><strong>Útbúnaður, forrit &amp; kaupavélargjöld:</strong> Tölvur, skýjahýsing, Stripe/PayPal vinnslugjöld og ábyrgðartryggingarlegir sjálfstæðiskosturdrag drögast beint á Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Prófaðu nákvæm afskriftir og H1/H2 bílkostnaðarskiptingu í okkar sérstæðu tólnum: <a href="/self-employed-deductions-calculator/">Afslættir &amp; Bílastrika</a></p>
 
       <h2>Alþjóðleg skattur á frjálsum starfi: USA vs. Bretland (HMRC), Kanada (CRA) og Ástralíu (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Lög um sjálfstæðastaðinn skilast mjög útlítið utan Bandaríkjunum, þar af leiðandi inniheldur reiknivél okkar sérstaka flýtir fyrir HMRC (Storbritannien), CRA (Kanada) og ATA (Astralíu) ásamt Bandaríkjunum IRS 2026 reglum.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Dæmi (2026-27)</th>
+              <th>Skattfri mark / BPA</th>
+              <th>Sjálfstæðastaðinn samfélags- / heilbrigðisskattur</th>
+              <th>Dæmi um skatt og gildandi skatthlutfall</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Bandaríkin (IRS 2026)</strong></td><td>$16,100 Sjálfstæðiskosturdrag (Einstaklingur) + 20% QBI</td><td>15,3% SE á 92,35% ($184,500 SS mark)</td><td>$100,000 munur (0% ríkisskattur): $22,365 (22,4%)</td></tr>
+            <tr><td><strong>Storbritannien (HMRC 2026/27)</strong></td><td>£12,570 Persónuleg leyfi (minnkar yfir £100k)</td><td>Flokkur 4 NIC: 6% (£12,570 til £50,270) + 2% yfir</td><td>£60,000 munur: £13,889 (23,1%)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lægsta skatthlutfall)</td><td>CPP 11,90% ($3,500 til $74,600 YMPE, hámark $8,461)</td><td>CA$80,000 munur (ON): CA$21,201 (26,5%)</td></tr>
+            <tr><td><strong>Austurland (ATO 2026-27)</strong></td><td>A$18 200 Frjáls takmarki (Stage 3 rates)</td><td>2.0% Læknisavgift (skjótan over A$27 222)</td><td>A$100 000 inntekt: A$22 520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; skattarreglur í gig-efnahag (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Ef inntekt kemur á Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), eða Form 1099-MISC, þá kemur skjótan eigna í skráningu C þegar netinn inntekt er $400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Skráðu brúðvep úr platformi og áskorðir, svo soubta H1/H2 IRS atvinnuveg, þjónustuábyrgð og forritunarforrit.</li>
+        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Soubta kostnað á vörur, póstsendingar, pakning, skráningarábyrgð, forritunarforrit og kameralausn eða stuðs.</li>
+        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive leigulífir eru oftast skráðir á skráningu E undanþegnu skjótan eignaskatt, þannan leigutímar með mikilvægi gæslutjänustu fallen undir skráningu C.</li>
       </ul>
     </article>
 

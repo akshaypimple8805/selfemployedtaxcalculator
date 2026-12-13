@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Austria (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">85 000 dollari nettotuluga S-Corp valikuga ja umbes 46 750 dollari õiglase W-2 palga saab FICA-d vähendada umbes 4 857 dollariga aastas (umbes 2 357 dollari neto umbes 2 500 dollari palkade ja 1120-S kulude järel).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Kopeeri kokkuvõte</button>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Ehitatud ja verifitseeritud Akshay Pimple vastu IRS avalduse 334, Schedule SE, vormi 1040-ES, teavituse 2026-10, teavituse 2026-11, HMRC 2026/27, CRA 2026 ja ATO 2026-27 tabelite alusel. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Author &amp; Verification:</strong> Ehitatud ja verifitseeritud Akshay Pimple vastu IRS avalduse 334, Schedule SE, vormi 1040-ES, teavituse 2026-10, teavituse 2026-11, HMRC 2026/27, CRA 2026 ja ATO 2026-27 tabelite alusel. See our <a href="/about/">Täiendav teave &amp; arvutusmeetodika</a> leht või avage eraldi kalkulaatorid: <a href="/quarterly-tax-calculator/">Kvartaliline 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Lahendused &amp; Kilomeetrid</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Täielik 2026 iseseisvalt töötavate ja 1099 maksude juhend (valemid, bruttid ja näidisarvutused)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Kuidas arvutada 2026. aastal iseseisva töötava ja 1099-maksud (USA, IBR, Kanada ja Aafrika Ühendvabariik)</h2>
+      <p>Tõhusalt arvutades iseseiseva töö maksu, eristatakse palkadega seotud Sotsiaalsuse ja Medicuse maksu progressiivsetest liitriiklikest ja riigilisest sisekohustuslikust maksukoridoritest. Suurem osa veebipõhiste tööriistadega nurjub, sest nad jäta vahele 92,35% shedule SE kohanduse, sümmeeritavad 20% jaotise 199A QBI lahenduse või korduvat sotsiaalmaksut, kui juba on W-2 töös.</p>
 
       <h2>Kui palju on iseseisva töötamise maksu $30k, $50k ja $100k puhastel tuludel?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Ühekohalise esitaja, kes elab nollatulu-riigis ja nõuab 2026 standardse kohanduse ($16 100) ning 20% QBI lahenduse, võtab kokku liitriiklik ja iseseiseva töö maksu $5 181 kolmandel $30 000 nettotulu (17,27%), $9 732 $50 000 nettotulu (19,46%) ja $22 365 $100 000 nettotulu (22,36%). Liitriikliku sisekohustusliku maksu lisamine Kaliforniast või New Yorkis suurendab kokku maksu 3% kuni 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30 000 puhas kasu (üksikisik, 0% riik)</h3><p>SE-maks on $4 239 (14,13%), mis annab $2 119 puolu SE-maksu soodustuse ja $2 356 QBI soodustuse. Maksuolu tulu langendab $9 424-ks, tekitades vaid $942 liidvabariigi tulumaksu ja $5 181 kokku maks ($1 295 kvartalis).</p></div>
+        <div class="eave-box"><h3>$50 000 puhas kasu (üksikisik, 0% riik)</h3><p>SE-maks on $7 065, puolu SE-maks on $3 532 ja QBI eemaldab $6 074. Pärast $16 100 standardsoodustust jääb $24 294 10% ja 12% liidvabariigi maksetasemete alla, tekitades $2 667 liidvabariigi tulumaksu ja $9 732 kokku maks ($2 433 kvartalis).</p></div>
+        <div class="eave-box"><h3>$100 000 puhas kasu (üksikisik, 0% riik)</h3><p>SE-maks on $14 130 ($7 065 puolu SE-maksu soodustus), QBI eemaldab $15 367 ja maksuolu tulu on $61 468. Liidvabariigi tulumaks lisab $8 235, tekitades $22 365 kokku maks (22,36% efektiivne maksukoormus, $5 591 kvartalis).</p></div>
+        <div class="eave-box"><h3>$400 deklaratsiooni alushinnang vs. 1099-piirang</h3><p>Schedule SE maks on makstud, kui aastane netotost ületab 400 dollarit, isegi ilma Form 1099-NEC, 1099-MISC või 1099-K saamise ilma DoorDashilt, Uberilt, Etsylt, Upworkilt või Airbnbilt. Bruttotulud isegi ei käivita maksu, kui õiged Schedule C kulud vähendavad netotose alla 400 dollariga.</p></div>
       </div>
 
       <h2>Miks 15,3% iseseisva töötamise maksumäär võrdub 14,13% efektiivse maksumääriga puhastel tuludel</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>USA seaduslik töötulu maks on 15,3% (12,4% sotsiaalseltside maks ja 2,9% Medicare), kuid Schedule SE rakendab seda 15,3% ainult 92,35% netoettevõtlusvoost. Koska 0,153 * 0,9235 = 0,1412955, on tõeline efektiivne töötulu maks Schedule C netovoost 14,13% kuni sotsiaalseltside maksukaubani.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Samm 1 (netotulud): SE-põhiväli = puhas kasu * 0,9235 (kehtib, kui puhas kasu on &gt;= $400)</code><br>
+        <code>Samm 2 (sotsiaalseturvamaks 12,4%): SS-maks = min(SE-põhiväli, max(0, $184 500 - W-2 palgad)) * 0,124</code><br>
+        <code>Samm 3 (Medicare 2,9% + 0,9%): Medicare = (SE-põhiväli * 0,029) + lisamaks 0,9% üle $200 000/$250 000</code><br>
+        <code>Samm 4 (puolu SE-maksu kohaldamine): soodustatav SE-maks = (SS-maks + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Miks IRS korrutab 92,35%-ga kui 100%? Traditsioonilised W-2 töötajad ei maksa sisekaitse maksu või sisekaitse maksu vastavuse maksu oma tööandja poolt makstud poolel. Vaatlevalt on iseseisedel kontraktöödel 7,65% soojenduslahendus SE-maksu arvutamisel (100% - 7,65% = 92,35%), mis koosneb üleõige käibemaksu pooleli vähendamisega, et asendada üksiktoojat W-2 palkkide struktuuriga.</p>
 
       <h2>2026 liidvabariigi maksuklassid, W-2 koordineerimine ja 20% QBI vabandus</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Väljapaistva SE-maksu pooleli vähendamise, Solo 401(k) kontribuentside ja iseseise health insurance tootmisest kokkuvõetud sisekaitse, sobib federalne sisekaitse seitsmesse 2026. aja jooksva progresiivsele vahemikule (10% kuni 37%) üle 2026. aasta standardse vähenduse ($16 100 Üksik, $32 200 Üksik ja koosnev, $24 150 Pea majandus). Suurem osa Schedule Cettevõtjatest ka vähendab kuni 20% kvalifitseeritud ettevõtuse sisekaitsega alusel Section 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 maksukoost</th>
+              <th>Üksikisik (standardsoodustus: $16 100)</th>
+              <th>Abikaasa ühendav deklaratsioon ($32 200)</th>
+              <th>Perepea ($24 150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Üle $640 600</td><td>Üle $768 700</td><td>Üle $640 600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Kuidas W-2 palgad koordineerivad $184 500 sotsiaalseturvamaksu piiri</h3>
+      <p>Paljud konsultandid ja gig-töötajad pidavad W-2 päeva töötööd koos 1099-NEC projektidega. 2026. aastal on IRS sotsiaalseltsiku maksukate piiri $184 500 ühendatud W-2 ja iseseisva töötuluga. $150 000 W-2 palga ja $100 000 neto 1099-kasuga jääb $34 500 12,4% sotsiaalseltsiku maksule ($4 278), 2,9% Medicare maksule ($2 678) ja 0,9% lisamedicare maksule ($381), mille tulemusena on kokku $7 337 iseseisva tööt maksuse asemel $14 130.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI Lahendus (Jaotis 199A) Piirangud</h3>
+      <p>Jaotuse 199A kvalifitseeritud ärituluvabanduse vähendab 20% neto äritulust Schedule C (poole iseseisva tööt maksuga, Solo 401(k) ja iseseisva töötervisekindlustuse järel) või 20% kogutulust enne QBI, millegest on väiksem. Täielik 20% QBI kehtib all $201 775 ühekohalise ja HoH kogutuluga ja $403 500 MFJ kogutuluga.</p>
 
       <h2>Kas 25% reegel on piisav vabamadustele ja iseseisvatele lepistele?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Tõhus 25% säädussõna toimib praktilises säästmisülesandes, kui üksikutegevusõnnestus saab $50 000–$100 000 aastatõusu ilma sisekohuse maksu või nõuab suureid Schedule C lahutusi. $85 000 aastatõusu Kalifornias maksuvõt on $21 158 (24,9%), taas kõrgemaid sisekohuse maksajaid 9%+ sisekohuse maksu staatides kohaneb 30%–35% tõhusate maksuastmetega.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Pane sisse 18% kuni 22%:</strong> Sisekaitseprojektid all $45 000 nettotulu maksuvabadates riikides (TX, FL, WA, NV, TN, SD, WY, AK, NH), või kellel on suured kilomeetritõmmete lahutused.</li>
+        <li><strong>Pane sisse 25% kuni 28%:</strong> Tõökorraldajad, kes ansustavad $60 000 kuni $120 000 keskmist tax stateides (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Pane sisse 30% kuni 35%:</strong> Vabandajad, kes ansustavad üle $130 000 nettotulu, elades CA, NY, NJ, OR, MN või DC, või kumbagi 1099 sisekaitsega kõrge W-2 palk.</li>
       </ul>
 
       <h2>S-Corp valik vs ühinistu LLC: millal säästab korporatsioon maksusid?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>S-Corpuse valimine IRS Form 2553 kaudu tavaliselt genereerib netto maksu säästmisi pärast maksuülekandeid, kui konstanstne aastatõus $75 000–$90 000 ületab. Asendades 14,13% sisekohuse maksu iga dollari kuni $184 500, jagab S-Corp karjäärse W-2 juhatuse palkkaga (sisekohuse maksuga) ja FICA-vabast distributiooni.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Nettotulu (Üksik, 0% Riigitulu)</th>
+              <th>Itsetoimetaja SE Maksu</th>
+              <th>Riigitulu</th>
+              <th>Kokku Maksu (Eff. %)</th>
+              <th>Eeldatav S-Corp Rahaõnnestus (Jälgi $2.5k Yletik)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Ei soovitatav (yletik üleb säästmisi)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Ei soovitatav ($0 nettomahupiirang)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3 215/aastal nett (oletades $55 000 W-2 palk)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6 072/aastal nett (oletades $82 500 W-2 palk)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6 314/aastal nett (oletades $137 500 W-2 palk)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Võrrele employee-vastav pakkuja kontraktor päeva hindadega meie eraldi tööriista abil: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 vormi 1040-ES kolmapäevased maksueelarve tähtajad ja turvaharbuse reeglid</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Kuna klientid ei pidameta Form 1099 maksetest tulu- ja FICA-makseid, ootab IRS kolmapäevaseid ennearvestatud makseid Form 1040-ES kaudu, kui maksta saabumisel on vaja maksta 1000 dollarit või rohkem. Välti penaleid Turvaharbori reegli alusel, makstes 90% 2026. aasta maksust või 100% 2025. aasta kokku maksust (110% üle 150 000 dollariga AGI).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 Kvartal</th>
+              <th>Katkestusperiod</th>
+              <th>Vorm 1040-ES tähtpäev</th>
+              <th>IRS-i maksevõimalused internetis</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1. jaanuar – 31. märts 2026</td><td>15. aprill 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1. aprill – 31. mai 2026</td><td>15. juuni 2026</td><td>IRS Direct Pay, EFTPS, kaart/maksuamet</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1. juuni – 31. august 2026</td><td>15. september 2026</td><td>IRS Direct Pay, EFTPS, Vorm 1040-ES maksekirje</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1. september – 31. detsember 2026</td><td>15. jaanuar 2027</td><td>Või esita täielik 2026 deklaratsioon ja maksa 1. veebruariks 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS-i kvartalperioodid on erinevad: Q2 hõlmab ainult aprillist ja maist, samas kui Q3 hõlmab juunist augustini. Arvuta oma täpne maksevõrd W-2 pidurite lahutamisel: <a href="/quarterly-tax-calculator/">Kvartaliline 1040-ES</a></p>
 
       <h2>Kõrvallehtede lahendused &amp; Kaks 2026 IRSi standardmiljoni hinnangukursuse</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Iga 1000 dollari Schedule C äri kulud vähendavad nii 14,13% efektiivset SE-makset kui ka marginaalset liidvabariigi ja riiklikku tulumakset, säästades tavaliselt 240–420 dollarit rahalist maksut. 2026. aastal on IRS kilomeetrimäärad 0,725 dollarit kilomeetrile (H1 jaan–juuni) ja 0,76 dollarit kilomeetrile (H2 juuli–detsember).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Kaksik 2026 auto kilomeetrid:</strong> 4000 kilomeetrit H1 ($2900) ja 4000 kilomeetrit H2 ($3040) annab $5940 Schedule C kulud jaotises sõidukite, kohaletoimetamise ja varahalduse osas.</li>
+        <li><strong>Lihtsustatud kodutöökoht ($5 ruutjalale):</strong> Eksklusiivne tavaline tööruum kuni 300 ruutjalale annab kuni $1500 ilma utiliteetide protsentide või amortisatsiooni jälgimiseta.</li>
+        <li><strong>Tervisekindlustus ja Solo 401(k):</strong> Sobivad meditsiinipreemiad ja Solo 401(k) või SEP IRA panused madaldavad AGI peal linna (kuid ei vähenda Schedule SE maksu).</li>
+        <li><strong>Seadmed, tarkvarad &amp; kaupmeeskonnahoolduse maksed:</strong> Läppjoogid, pilvehosting, Stripe/PayPal töötlemismakset ja vastutusvahenduse kindlustus vähendavad suuri direktelt Schedule C-l.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Määrake oma tühistused ja H1/H2 teejõu jaja jaotis meie eraldi tööriistaga: <a href="/self-employed-deductions-calculator/">Lahendused &amp; Kilomeetrid</a></p>
 
       <h2>Riigivabali maksuvaba töötaja maksu: US vs. UK (HMRC), Kanada (CRA) &amp; Austraalia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Iseseisev toidu saaja seadustavad välismaal oluliselt erinevalt, seega meie arvutis on eraldi jaotised HMRC (Ita), CRA (Kanada) ja ATO (Austraalia) koos USA IRS 2026 seadustega.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
               <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Tõusuvaba maksu / BPA</th>
+              <th>Iseseisev toidu saaja sotsiaalsus-/tervishoiusmaksu</th>
+              <th>Töötav näide maksu &amp; tõeline hind</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>£12,570 Personal Allowance (tapers over £100k)</td><td>Class 4 NIC: 6% (£12,570 to £50,270) + 2% above</td><td>£60,000 profit: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 maksuvaba piirmäär (etapp 3 hinnakujundus)</td><td>2,0% Medicare Levy (shade-in üle A$27,222)</td><td>A$100,000 tulu: A$22,520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Töökavanduse maksu säädused (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Olgu sissetulek Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) või Form 1099-MISC, voolab maksustav iseseisva töötulu Schedule C peale, kui aastane netotulu jõuab 400 dollari</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Ariplatformide bruto väljamaksed ja veeranded Schedule C, millelt peale lahutada H1/H2 IRS ärikoolivõimalused, teenusetasu ja ärimobiiliplaani kulud</li>
+        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Vähenda müydud varade hinda, postitusi, pakendamist, nimekirja tasusid, tarkvara tellimusi ja kaamera- või stuudiovarustust</li>
+        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passiivsed rentals tavaliselt Schedule E ilma Schedule SE maksuta, samas kui külalistele pakuvad olulist teenust, kehtib Schedule C</li>
       </ul>
     </article>
 

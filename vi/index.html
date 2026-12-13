@@ -111,7 +111,7 @@
         <a href="/vi/" class="active" aria-current="page">Máy tính thuế</a>
         <a href="/quarterly-tax-calculator/">Nộm tạm 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">Khấu trừ &amp; Quãng đường</a>
-        <a href="/1099-vs-w2-calculator/">1099 so với W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 so W-2</a>
         <a href="#tax-guide">Hướng dẫn thuế</a>
         <a href="/contact/">Liên hệ</a>
       </nav>
@@ -138,13 +138,13 @@
       <a href="/vi/" class="micro-pill active" aria-current="page">Thuế 1099 &amp; SE</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">Nộm tạm 1040-ES</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">Khấu trừ &amp; Quãng đường</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 so với W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 so W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">Mỹ (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">Anh (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Úc (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Tại lời nhuận $85.000, chọn S-Corp với lương W-2 lý tưởng ~$46.750 có thể giảm thuế FICA khoảng $4.857/năm (~$2.357 ròng sau chi phí $2.500 quản lý bảng 1120-S).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Sao chép tóm tắt</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Thu nhập doanh nghiệp tự làm việc</td><td class="num">$100,000</td></tr>
+              <tr><td>Chi phí kinh doanh</td><td class="num">-$15,000</td></tr>
+              <tr><td>Lợi nhuận kinh doanh ròng</td><td class="num">$85,000</td></tr>
+              <tr><td>Cơ sở thuế tự làm việc (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Thuế Bảo hiểm Xã hội (12,4% đến $184.500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Thuế Medicare (2,9% + 0,9% Phụ)</td><td class="num">$2,276</td></tr>
+              <tr><td>Trừ thuế tự làm việc một nửa</td><td class="num">-$6,005</td></tr>
+              <tr><td>Trừ 20% QBI (Phần 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Thuế Thu nhập Liên bang (Phần 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>Thuế Thu nhập bang CA</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Tổng thuế ước tính</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Lợi nhuận ròng nhận được</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Xây dựng và xác minh bởi Akshay Pimple đối với IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, và ATO 2026-27 lịch trình. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Tác giả &amp; Xác minh:</strong> Xây dựng và xác minh bởi Akshay Pimple đối với IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, và ATO 2026-27 lịch trình. Xem của chúng tôi <a href="/about/">Giới thiệu &amp; Phương pháp tính toán</a> trang hoặc mở các máy tính chuyên dụng: <a href="/quarterly-tax-calculator/">Nộm tạm 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Khấu trừ &amp; Quãng đường</a>, <a href="/1099-vs-w2-calculator/">1099 so W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Hướng dẫn đầy đủ thuế Doanh nhân &amp; 1099 năm 2026 (Công thức, Ngưỡng &amp; Ví dụ thực tế)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Cách tính thuế tự làm việc &amp; 1099 năm 2026 (US, UK, CA &amp; AU)</h2>
+      <p>Ước tính chính xác thuế tự nghiệp nghĩa là tách biệt thuế Xã hội và Medicare tương đương lương từ thuế thu nhập liên bang và tiểu bang theo thang tiến bộ. Hầu hết các công cụ trực tuyến thất bại vì bỏ qua điều chỉnh 92,35% của Schedule SE, bỏ qua khấu trừ QBI 20% theo Điều 199A, hoặc tính zweimal thuế Xã hội khi bạn đã có công việc W-2. Dưới đây là khung số toàn bộ năm 2026 hỗ trợ máy tính này.</p>
 
       <h2>Bao nhiêu thuế Doanh nghiệp với $30k, $50k, và $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Đối với người nộp thuế đơn thân ở tiểu bang không thu thu nhập, hưởng khấu trừ tiêu chuẩn năm 2026 ($16.100) và khấu trừ QBI 20%, tổng thuế liên bang và thuế tự nghiệp là $5.181 trên lợi nhuận ròng $30.000 (17,27%), $9.732 trên lợi nhuận ròng $50.000 (19,46%) và $22.365 trên lợi nhuận ròng $100.000 (22,36%). Thêm thuế thu nhập tiểu bang ở California hoặc New York làm tăng tổng nợ thuế từ 3% đến 7%.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 Lợi nhuận thuần (Độc thân, 0% Tiểu bang)</h3><p>Thuế SE đạt $4,239 (14,13%), tạo khoản khấu trừ nửa SE $2,119 và khoản khấu trừ QBI $2,356. Thu nhập chịu thuế giảm xuống còn $9,424, tạo ra chỉ $942 thuế thu nhập liên bang và tổng thuế $5,181 ($1,295 mỗi quý).</p></div>
+        <div class="eave-box"><h3>$50,000 Lợi nhuận thuần (Độc thân, 0% Tiểu bang)</h3><p>Thuế SE bằng $7,065, nửa SE bằng $3,532, và QBI loại bỏ $6,074. Sau khoản khấu trừ chuẩn $16,100, $24,294 chịu thuế theo khung 10% và 12% liên bang cho $2,667 thuế liên bang và tổng thuế $9,732 ($2,433 mỗi quý).</p></div>
+        <div class="eave-box"><h3>$100,000 Lợi nhuận thuần (Độc thân, 0% Tiểu bang)</h3><p>Thuế SE đạt $14,130 (khoản khấu trừ nửa SE $7,065), QBI loại bỏ $15,367, và thu nhập chịu thuế nằm ở $61,468. Thuế thu nhập liên bang thêm $8,235 cho tổng thuế $22,365 (hiệu suất thực 22,36%, $5,591 mỗi quý).</p></div>
+        <div class="eave-box"><h3>Ngưỡng nộp hồ sơ $400 so với ngưỡng 1099</h3><p>Bạn phải đóng thuế Schedule SE khi lợi nhuận ròng hàng năm đạt $400, ngay cả khi không nhận được Form 1099-NEC, 1099-MISC hay 1099-K từ DoorDash, Uber, Etsy, Upwork hay Airbnb. Thu nhập thô đơn độc không kích hoạt thuế nếu khoản chi phí lịch trình C hợp lệ đẩy lợi nhuận ròng dưới $400.</p></div>
       </div>
 
       <h2>Tại sao Tỷ lệ 15.3% thuế Doanh nghiệp Bằng hiệu quả 14.13% trên Lợi nhuận ròng</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Thuế tự kinh doanh luật định của Mỹ là 15.3% (12.4% Bảo hiểm xã hội cộng thêm 2.9% Medicare), tuy nhiên Schedule SE áp dụng tỷ lệ 15.3% chỉ vào 92.35% lợi nhuận kinh doanh ròng của bạn. Vì 0.153 * 0.9235 = 0.1412955, tỷ lệ thuế tự kinh doanh thực tế trên lợi nhuận ròng lịch trình C là 14.13% cho đến ngưỡng giới hạn lương Bảo hiểm xã hội.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Bước 1 (Thu nhập thuần): Cơ sở SE = Lợi nhuận thuần * 0,9235 (áp dụng khi Lợi nhuận thuần &gt;= $400)</code><br>
+        <code>Bước 2 (Bảo hiểm Xã hội 12,4%): Thuế SS = min(Cơ sở SE, max(0, $184.500 - Lương W-2)) * 0,124</code><br>
+        <code>Bước 3 (Medicare 2,9% + 0,9%): Medicare = (Cơ sở SE * 0,029) + Thuế Medicare bổ sung 0,9% trên $200.000/$250.000</code><br>
+        <code>Bước 4 (Điều chỉnh nửa SE): Khoản khấu trừ SE = (Thuế SS + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Tại sao IRS nhân với 92,35% thay vì 100%? Các nhân viên W-2 truyền thống không phải đóng thu nhập cá nhân hay thuế FICA cho khoản phù hợp 7,65% mà nhà tuyển dụng trả thay cho họ. Việc tặng cho các thợ tự do một chiết khấu 7,65% trước khi tính thuế tự làm việc (100% - 7,65% = 92,35%) cộng thêm một khoản trừ trên dòng trên cho nửa thuế tự làm việc tương ứng giúp chủ doanh nghiệp riêng lẻ đặt mình trên cùng trình độ bù đắp với cấu trúc bồi thường W-2.</p>
 
       <h2>Khung thuế thu nhập liên bang 2026, phối hợp W-2 và khấu trừ 20% QBI</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Sau khi trừ đi nửa thuế tự làm việc, khoản đóng góp Solo 401(k), và bảo hiểm y tế tự làm việc từ tổng thu nhập, thuế thu nhập liên bang áp dụng theo bảy khung tiến độ năm 2026 (từ 10% đến 37%) trên mức trừ chuẩn 2026 ($16.100 Độc thân, $32.200 Đăng ký kết hôn chung, $24.150 Trưởng gia đình). hầu hết các doanh nghiệp Schedule C cũng trừ được tối đa 20% thu nhập kinh doanh phù hợp theo Điều 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>Lệ thuế năm 2026</th>
+              <th>Độc thân (Khấu trừ chuẩn: $16.100)</th>
+              <th>Vô gia cư chung ($32.200)</th>
+              <th>Chủ hộ gia đình ($24.150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Trên $640.600</td><td>Trên $768.700</td><td>Trên $640.600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Cách Lương W-2 Điều phối Ngưỡng Bảo hiểm Xã hội $184.500</h3>
+      <p>Nhiều chuyên gia tư vấn và công nhân tự do giữ công W-2 chính kèm theo các dự án 1099-NEC. Năm 2026, giới hạn thu nhập bảo hiểm xã hội của IRS trên tổng thu nhập W-2 và tự do là 184.500 USD. Thu nhập 150.000 USD lương W-2 cộng với 100.000 USD lời nhuận ròng 1099 chỉ để lộ 34.500 USD chịu thuế bảo hiểm xã hội (4.278 USD), cộng thêm 2.9% Medicare (2.678 USD) và 0.9% Medicare bổ sung (381 USD), tạo thành thuế tự do 7.337 USD thay vì 14.130 USD.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>Khấu trừ 20% QBI (Mục 199A) Giới hạn</h3>
+      <p>Khấu trừ Chất lượng Thu nhập Doanh nghiệp (Section 199A) cắt giảm 20% từ lời nhuận ròng lịch trình C (sau khi trừ đi một nửa thuế tự do, Solo 401(k) và bảo hiểm y tế tự do) hoặc 20% từ thu nhập chịu thuế trước QBI, tùy số nào nhỏ hơn. QBI 20% đầy đủ áp dụng dưới mức thu nhập chịu thuế 201.775 USD (Độc thân/HoH) và 403.500 USD (Kết hôn chung nhau).</p>
 
       <h2>Có đủ quy tắc 25% cho Freelancers và Độc lập thợ?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Quy tắc 25% phổ biến là một cách tiện lợi để tiết kiệm khi chủ doanh nghiệp đơn thuần thu nhập từ 50.000 đến 100.000 USD ở bang không thu thuế thu nhập hoặc có nhiều khoản khấu trừ Schedule C. Với lợi nhuận ròng 85.000 USD tại California, tổng thuế là 21.158 USD (24.9%), trong khi người thu nhập cao ở các bang có thuế thu nhập 9% trở lên phải chịu tỷ lệ hiệu quả từ 30% đến 35%.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Để dành 18% đến 22%:</strong> Những công việc phụ dưới $45,000 lợi nhuận ròng tại các bang không thu thuế thu nhập (TX, FL, WA, NV, TN, SD, WY, AK, NH), hoặc người nộp thuế có nhiều khoản khấu trừ chi phí di chuyển.</li>
+        <li><strong>Để dành 25% đến 28%:</strong> Nhân viên tự do toàn thời gian kiếm $60,000 đến $120,000 tại các bang thuế trung bình (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Để dành 30% đến 35%:</strong> Nhà thầu kiếm trên $130,000 lợi nhuận ròng, sống ở CA, NY, NJ, OR, MN, hoặc DC, hoặc kết hợp doanh thu 1099 trên mức lương W-2 cao.</li>
       </ul>
 
       <h2>Chọn S-Corp so với LLC Doanh nhân đơn: Khi nào việc thành công ty tiết kiệm thuế?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Việc chọn hình thức thuế S-Corporation qua Form 2553 của IRS thường tạo ra tiết kiệm thuế ròng sau khi trừ phí khi lợi nhuận ròng hàng năm ổn định vượt quá 75.000 đến 90.000 USD. Thay vì trả thuế SE 14,13% cho mỗi USD đến 184.500, S-Corp chia lợi nhuận thành lương W-2 hợp lý cho viên chức (có FICA) và phân phối chủ sở hữu miễn FICA.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Lợi nhuận ròng (Độc thân, 0% Bang)</th>
+              <th>Thuế SE Doanh nghiệp cá nhân</th>
+              <th>Thuế thu nhập Liên bang</th>
+              <th>Tổng thuế (Tỷ lệ hiệu quả %)</th>
+              <th>Tiết kiệm S-Corp ước tính (Sau chi phí quản lý $2.5k)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Không khuyên dùng (chi phí quản lý vượt quá tiết kiệm)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Không khuyên dùng ($0 lãi ròng)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/năm ròng (giả sử lương W-2 $55,000)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/năm ròng (giả sử lương W-2 $82,500)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/năm ròng (giả sử lương W-2 $137,500)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>So sánh gói tương đương nhân viên với mức lương ngày của nhà thầu bằng công cụ chuyên dụng của chúng tôi: <a href="/1099-vs-w2-calculator/">1099 so W-2</a></p>
 
       <h2>Hạn ngộ kỳ thuế 1040-ES dự toán năm 2026 &amp; Quy tắc Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Vì khách hàng không trừ thuế thu nhập hay thuế FICA từ thanh toán Form 1099, IRS kỳ vọng các khoản thuế dự toán hàng quý qua Form 1040-ES khi bạn sẽ phải nộp $1,000 hoặc nhiều hơn khi nộp thuế. Tránh phạt theo quy tắc Safe Harbor bằng cách trả 90% thuế 2026 hoặc 100% thuế tổng 2025 (110% nếu thu nhập điều chỉnh trên $150k).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>Quý 2026</th>
+              <th>Khoảng thời gian thu nhập được bao phủ</th>
+              <th>Hạn chót nộp Form 1040-ES</th>
+              <th>Tùy chọn thanh toán trực tuyến IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 tháng 1 đến 31 tháng 3, 2026</td><td>15 tháng 4, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 tháng 4 đến 31 tháng 5, 2026</td><td>15 tháng 6, 2026</td><td>IRS Direct Pay, EFTPS, thẻ/ví điện tử</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 tháng 6 đến 31 tháng 8, 2026</td><td>15 tháng 9, 2026</td><td>IRS Direct Pay, EFTPS, phiếu Form 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 tháng 9 đến 31 tháng 12, 2026</td><td>15 tháng 1, 2027</td><td>Hoặc nộp đầy đủ 2026 return + thanh toán đến 1/2/2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>Các kỳ nộp quý của IRS không bằng nhau: Q2 bao gồm chỉ tháng 4 và 5, trong khi Q3 bao gồm tháng 6 đến 8. Tính khoản cài đặt chính xác sau khi trừ thuế W-2 đã cắt giảm: <a href="/quarterly-tax-calculator/">Nộm tạm 1040-ES</a></p>
 
       <h2>Các khoản khấu trừ Schedule C hàng đầu &amp; Lệ phí di chuyển tiêu chuẩn IRS 2026 kép</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Mỗi 1.000 USD chi phí khấu hao trên Schedule C cắt giảm cả thuế SE hiệu quả 14,13% và thuế thu nhập liên bang và bang biên độ, thường tiết kiệm từ 240 đến 420 USD thuế tiền mặt. Năm 2026, mức phí lái xe của IRS là 0,725 USD/dặm (H1 tháng 1-6) và 0,76 USD/dặm (H2 tháng 7-12).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Duyệt xe du lịch 2026</strong> Lái xe 4.000 km trong H1 (2.900 USD) và 4.000 km trong H2 (3.040 USD) tạo ra khoản trừ Schedule C là 5.940 USD cho xe hailing, giao nhận và bất động sản.</li>
+        <li><strong>Phòng làm đơn giản ($5/m²):</strong> Khu vực làm việc độc quyền tối đa 300 m² cho phép tối đa 1.500 USD mà không cần theo dõi phần trăm phí cước hay khấu hao.</li>
+        <li><strong>Bảo hiểm sức khỏe tự-nghiệp &amp; Solo 401(k):</strong> Phí y tế đủ điều kiện cộng với khoản góp Solo 401(k) hoặc SEP IRA giảm AGI trên đầu (dù chúng không giảm thuế Schedule SE).</li>
+        <li><strong>Thiết bị, Phần mềm &amp; Phí thanh toán:</strong> Laptop, lưu trữ đám mây, phí xử lý Stripe/PayPal và bảo hiểm trách nhiệm trừ trực tiếp trên Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Kiểm tra chính xác các khoản khấu trừ và chia tỷ lệ dặm H1/H2 trong công cụ chuyên dụng của chúng tôi: <a href="/self-employed-deductions-calculator/">Khấu trừ &amp; Quãng đường</a></p>
 
       <h2>Thuế tự do quốc tế: Mỹ so với Anh (HMRC), Canada (CRA) &amp; Úc (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Quy định về tự doanh khác biệt rõ rệt ngoài Hoa Kỳ, lý do máy tính của chúng tôi có các tab chuyên dụng cho HMRC (Anh), CRA (Canada), và ATO (Australia) bên cạnh quy định IRS 2026 của Mỹ.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Khu vực pháp lý (2026-27)</th>
+              <th>Ngưỡng miễn thuế / BPA</th>
+              <th>Thuế Xã hội / Y tế cho Tự doanh</th>
+              <th>Ví dụ tính thuế &amp; Hiệu suất thuế</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Hoa Kỳ (IRS 2026)</strong></td><td>$16,100 Khấu trừ tiêu chuẩn (Độc thân) + 20% QBI</td><td>15,3% SE trên 92,35% ($184.500 giới hạn SS)</td><td>Lợi nhuận $100.000 (0% bang): $22.365 (22,4%)</td></tr>
+            <tr><td><strong>Vương quốc Anh (HMRC 2026/27)</strong></td><td>£12.570 Khoản miễn trừ cá nhân (giảm dần trên £100k)</td><td>NIC Lớp 4: 6% (£12.570 đến £50.270) + 2% trên mức đó</td><td>Lợi nhuận £60.000: £13.889 (23,1%)</td></tr>
+            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16.452 BPA Liên bang (14% khấu suất thấp nhất)</td><td>CPP 11,90% ($3.500 đến $74.600 YMPE, tối đa $8.461)</td><td>Lợi nhuận CA$80.000 (ON): CA$21.201 (26,5%)</td></tr>
+            <tr><td><strong>Úc (ATO 2026-27)</strong></td><td>Ngưỡng miễn thuế A$18,200 (Lớp thuế giai đoạn 3)</td><td>Thuế Medicare 2.0% (trên mức A$27,222)</td><td>Lợi nhuận A$100,000: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>Quy tắc thuế 1099-NEC, 1099-K &amp; Kinh tế nhượng quyền (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Nếu thu nhập đến từ Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), hoặc Form 1099-MISC, thu nhập tự làm việc chịu thuế sẽ chuyển sang Schedule C khi lợi nhuận ròng năm đạt $400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Xe cộ chia sẻ &amp; Giao hàng (Uber, Lyft, DoorDash, Instacart):</strong> Báo cáo tổng thu nhập từ nền tảng cộng thêm tiền tip, sau đó trừ số dặm kinh doanh H1/H2 của IRS, phí dịch vụ, và chi phí kế hoạch di động cho doanh nghiệp.</li>
+        <li><strong>Thương mại điện tử &amp; Người sáng tạo nội dung (Etsy, Shopify, YouTube, Upwork):</strong> Trừ chi phí hàng hóa bán ra, phí gửi bưu điện, bao bì, phí đăng ký, phí thuê phần mềm, và thiết bị camera hoặc studio.</li>
+        <li><strong>Thuê ngắn hạn (Airbnb, VRBO):</strong> Thuê nhà thụ động thường báo cáo trên Schedule E không có thuế tự làm việc Schedule SE, trong khi các lưu trú có dịch vụ chăm sóc khách đáng kể sẽ nằm dưới Schedule C.</li>
       </ul>
     </article>
 

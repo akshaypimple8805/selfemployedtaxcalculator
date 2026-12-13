@@ -111,7 +111,7 @@
         <a href="/th/" class="active" aria-current="page">เครื่องคำนวณภาษี</a>
         <a href="/quarterly-tax-calculator/">1040-ES รายไตรมาส</a>
         <a href="/self-employed-deductions-calculator/">ส่วนลดและระยะทาง</a>
-        <a href="/1099-vs-w2-calculator/">1099 เทียบกับ W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 เทียบ W-2</a>
         <a href="#tax-guide">คำแนะนำภาษี</a>
         <a href="/contact/">ติดต่อ</a>
       </nav>
@@ -138,7 +138,7 @@
       <a href="/th/" class="micro-pill active" aria-current="page">1099 &amp; ภาษี SE</a>
       <a href="/quarterly-tax-calculator/" class="micro-pill">1040-ES รายไตรมาส</a>
       <a href="/self-employed-deductions-calculator/" class="micro-pill">ส่วนลดและระยะทาง</a>
-      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 เทียบกับ W-2</a>
+      <a href="/1099-vs-w2-calculator/" class="micro-pill">1099 เทียบ W-2</a>
     </nav>
     <div class="country-tabs" role="tablist" aria-label="Tax jurisdiction">
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">สหรัฐอเมริกา (IRS 2026)</button>
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">งานเสริม $30k</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">ฟรีแลนซ์ $50k</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">ผู้รับเหมา $100k</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">หนึ่งแสนบวกกับหนึ่งแสนห้าหมื่นบัญชี W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">ที่รายได้สุทธิ 85,000 ดอลลาร์ การเลือกตั้ง S-Corp พร้อมเงินเดือน W-2 ที่สมเหตุสมผลประมาณ 46,750 ดอลลาร์ อาจลด FICA ประมาณ 4,857 ดอลลาร์/ปี (~2,357 ดอลลาร์สุทธิหลังค่าใช้จ่าย payroll/1120-S ประมาณ 2,500 ดอลลาร์)</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">สรุปการคัดลอก</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>รายได้รวมผู้ประกอบการอิสระ</td><td class="num">$100,000</td></tr>
+              <tr><td>ค่าใช้จ่ายธุรกิจ</td><td class="num">-$15,000</td></tr>
+              <tr><td>กำไรสุทธิธุรกิจ</td><td class="num">$85,000</td></tr>
+              <tr><td>ฐานภาษี SE (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>ภาษีสังคมประกันสังคม (12.4% สูงสุด $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>ภาษีเมดิแคร์ (2.9% + 0.9% เพิ่ม)</td><td class="num">$2,276</td></tr>
+              <tr><td>หักค่าใช้จ่ายภาษี SE ครึ่งหนึ่ง</td><td class="num">-$6,005</td></tr>
+              <tr><td>ส่วนลด QBI 20% (มาตรา 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>ภาษีเงินได้สหพันธ์ (ส่วน 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>ภาษีเงินได้รัฐ (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>ภาษีรวมที่ประมาณการ</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>กำไรสุทธิที่ได้รับจริง</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> สร้างและตรวจสอบโดย Akshay Pimple ตาม IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, และ ATO 2026-27 See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>ผู้เขียน &amp; การตรวจสอบ:</strong> สร้างและตรวจสอบโดย Akshay Pimple ตาม IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, และ ATO 2026-27 ดูของเรา <a href="/about/">เกี่ยวกับ &amp; วิธีการคำนวณสูตร</a> หน้า หรือเปิดเครื่องคำนวณเฉพาะทาง: <a href="/quarterly-tax-calculator/">1040-ES รายไตรมาส</a>, <a href="/self-employed-deductions-calculator/">ส่วนลดและระยะทาง</a>, <a href="/1099-vs-w2-calculator/">1099 เทียบ W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>คู่มือภาษีผู้ประกอบการอิสระและ 1099 ปี 2026 แบบสมบูรณ์ (สูตร อัตราภาษี &amp; ตัวอย่างการคำนวณ)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>วิธีคำนวณภาษีผู้ประกอบการอิสระ &amp; 1099 ในปี 2026 (สหรัฐ, สหราชอาณาจักร, แคนาดา &amp; ออสเตรเลีย)</h2>
+      <p>การคำนวณภาษีผู้ประกอบการอิสระอย่างแม่นยำหมายถึงการแยกภาษี Social Security และ Medicare ที่เทียบเท่ากับค่าจ้างออกจากภาษีเงินได้ส่วนกลางและภาษีรัฐแบบก้าวหน้า เครื่องมือออนไลน์ส่วนใหญ่ล้มเหลวเพราะข้ามการปรับแผนภาษี Schedule SE ที่ 92.35% ไม่สนใจการหักภาษี QBI 20% แบบ Section 199A หรือเรียกเก็บภาษี Social Security ซ้ำเมื่อคุณมีงาน W-2 อยู่แล้ว แสดงด้านล่างคือโครงสร้างตัวเลขครบถ้วนสำหรับปี 2026 ที่ขับเคลื่อนเครื่องคำนวณนี้</p>
 
       <h2>ภาษีผู้ประกอบการอิสระที่รายได้ 30,000, 50,000 และ 100,000 ดอลลาร์เท่าไหร่?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>สำหรับผู้ยื่นภาษีคนเดียวในรัฐที่ไม่มีภาษีเงินได้ ยึดมาตราด่วน 2026 ($16,100) และการหัก QBI 20% ภาษีรวมทั้งภาษีเงินได้ส่วนกลางและภาษี Self-employment เท่ากับ $5,181 จากรายได้สุทธิ $30,000 (17.27%), $9,732 จาก $50,000 (19.46%), และ $22,365 จาก $100,000 (22.36%) การเพิ่มภาษีเงินได้ของรัฐในแคลิฟอร์เนียหรือนิวยอร์กจะเพิ่มภาระภาษีรวมขึ้น 3% ถึง 7%</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>กำไรสุทธิ 30,000 ดอลลาร์ (โสด, รัฐ 0%)</h3><p>ภาษี SE อยู่ที่ 4,239 ดอลลาร์ (14.13%) ทำให้ได้หักค่า SE ครึ่งหนึ่ง 2,119 ดอลลาร์ และหัก QBI 2,356 ดอลลาร์ รายได้ที่ต้องเสียภาษีลดเหลือ 9,424 ดอลลาร์ เสียภาษีเงินได้ federal เพียง 942 ดอลลาร์ และภาษีรวม 5,181 ดอลลาร์ (1,295 ดอลลาร์ต่อไตรมาส)</p></div>
+        <div class="eave-box"><h3>กำไรสุทธิ 50,000 ดอลลาร์ (โสด, รัฐ 0%)</h3><p>ภาษี SE เท่ากับ 7,065 ดอลลาร์ หัก SE ครึ่งหนึ่ง 3,532 ดอลลาร์ และ QBI ลดออก 6,074 ดอลลาร์ หลังหักค่าลดหย่อนมาตรฐาน 16,100 ดอลลาร์ รายได้ 24,294 ดอลลาร์ ตกอยู่ในเกณฑ์ภาษี federal 10% และ 12% เสียภาษี federal 2,667 ดอลลาร์ และภาษีรวม 9,732 ดอลลาร์ (2,433 ดอลลาร์ต่อไตรมาส)</p></div>
+        <div class="eave-box"><h3>กำไรสุทธิ 100,000 ดอลลาร์ (โสด, รัฐ 0%)</h3><p>ภาษี SE สูงถึง 14,130 ดอลลาร์ (หัก SE ครึ่งหนึ่ง 7,065 ดอลลาร์) QBI ลดออก 15,367 ดอลลาร์ และรายได้ที่ต้องเสียภาษีอยู่ที่ 61,468 ดอลลาร์ ภาษีเงินได้ federal เพิ่มอีก 8,235 ดอลลาร์ รวมภาษีทั้งหมด 22,365 ดอลลาร์ (อัตราภาษีที่แท้จริง 22.36%, 5,591 ดอลลาร์ต่อไตรมาส)</p></div>
+        <div class="eave-box"><h3>เกณฑ์ยื่นภาษี 400 ดอลลาร์ vs เกณฑ์ 1099</h3><p>คุณต้องเสียภาษี Schedule SE เมื่อกำไรสุทธิรายปีถึง 400 ดอลลาร์ แม้จะไม่ได้รับแบบฟอร์ม 1099-NEC, 1099-MISC หรือ 1099-K จาก DoorDash, Uber, Etsy, Upwork หรือ Airbnb รายรับรวมเพียงอย่างเดียวไม่กระตุ้นภาษีหากค่าใช้จ่าย Schedule C ที่ถูกต้องดันกำไรสุทธิต่ำกว่า 400 ดอลลาร์</p></div>
       </div>
 
       <h2>ทำไมอัตรา SE 15.3% จึงเทียบเท่ากับอัตราเฉลี่ย 14.13% ของผลกำไรสุทธิ?</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>อัตราภาษีการประกันตนของสหรัฐอเมริกาแบบบังคับบัญชาอยู่ที่ 15.3% (12.4% สำหรับประกันสังคมบวก 2.9% สำหรับประกันสุขภาพ) แต่แบบฟอร์ม Schedule SE จะใช้ภาษี 15.3% กับกำไรสุทธิธุรกิจ 92.35% เท่านั้น เนื่องจาก 0.153 * 0.9235 = 0.1412955 อัตราภาษีการประกันตนที่แท้จริงบนกำไรสุทธิ Schedule C คือ 14.13% จนถึงขีดจำกัดค่าจ้างประกันสังคม</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>ขั้นตอนที่ 1 (รายได้สุทธิ): ฐาน SE = กำไรสุทธิ * 0.9235 (ใช้เมื่อกำไรสุทธิ &gt;= 400 ดอลลาร์)</code><br>
+        <code>ขั้นตอนที่ 2 (ประกันสังคม 12.4%): ภาษี SS = min(ฐาน SE, max(0, 184,500 ดอลลาร์ - ค่าจ้าง W-2)) * 0.124</code><br>
+        <code>ขั้นตอนที่ 3 (เมดิแคร์ 2.9% + 0.9%): ภาษี Medicare = (ฐาน SE * 0.029) + ภาษี Medicare เพิ่มเติม 0.9% สำหรับรายได้เกิน 200,000/250,000 ดอลลาร์</code><br>
+        <code>ขั้นตอนที่ 4 (ปรับหักครึ่งหนึ่งของ SE): ค่า SE ที่หักได้ = (ภาษี SS + ภาษี Medicare 2.9%) * 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>ทำไม IRS คูณด้วย 92.35% แทน 100%? พนักงาน W-2 แบบดั้งเดิมไม่ต้องจ่ายภาษีรายได้หรือภาษี FICA ส่วน 7.65% ที่นายจ้างจ่ายให้แทน การให้ส่วนลด 7.65% ก่อนคำนวณภาษี SE (100% - 7.65% = 92.35%) และการหักภาษี SE ครึ่งหนึ่งเหนือบรรทัด จะทำให้ผู้ประกอบการรายเดียวเทียบเท่ากับโคร Strucure ค่าจ้าง W-2</p>
 
       <h2>อัตราภาษีเงินได้ federal ปี 2026 การประสานงาน W-2 และส่วนลด QBI 20%</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>หลังจากหักภาษี SE ครึ่งหนึ่ง โบนัส Solo 401(k) และประกันสุขภาพผู้ประกอบอิสระจากรายได้รวม ภาษีเงินได้ federal จะใช้กับช่วงภาษีแบบก้าวหน้า 7 ช่วง (10% ถึง 37%) สูงกว่าส่วนลดมาตรฐาน 2026 ($16,100 คนเดียว, $32,200 สมรสร่วมกันยื่น, $24,150 หัวหน้าครอบครัว) ส่วนใหญ่ธุรกิจ Schedule C ยังสามารถหักได้สูงสุด 20% ของรายได้จากกิจการที่มีคุณภาพตาม Section 199A</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>อัตราภาษีปี 2026</th>
+              <th>โสด (ค่าลดหย่อนมาตรฐาน: 16,100 ดอลลาร์)</th>
+              <th>แต่งงาน ยื่นร่วมกัน (32,200 ดอลลาร์)</th>
+              <th>หัวหน้าครอบครัว (24,150 ดอลลาร์)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>มากกว่า 640,600 ดอลลาร์</td><td>มากกว่า 768,700 ดอลลาร์</td><td>มากกว่า 640,600 ดอลลาร์</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>วิธีที่ค่าจ้าง W-2 ส่งผลต่อเพดานประกันสังคม 184,500 ดอลลาร์</h3>
+      <p>ที่ปรึกษาและคนทำงานกิ๊กหลายคนทำงานประจำ W-2 ควบคู่กับโครงการ 1099-NEC ในปี 2568 ขีดจำกัดฐานค่าจ้างประกันสังคมของ IRS คือ 184,500 ดอลลาร์สหรัฐสำหรับรายได้รวมจาก W-2 และงานอิสระ การมีค่าจ้าง W-2 150,000 ดอลลาร์บวกกับกำไรสุทธิ 1099 100,000 ดอลลาร์ ทำให้เหลือเพียง 34,500 ดอลลาร์ที่ต้องเสียภาษีประกันสังคม 12.4% (4,278 ดอลลาร์) บวก Medicare 2.9% (2,678 ดอลลาร์) และ Additional Medicare 0.9% (381 ดอลลาร์) รวมภาษี SE ทั้งหมด 7,337 ดอลลาร์ แทนที่จะเป็น 14,130 ดอลลาร์</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>ขีดจำกัดการหักลด 20% QBI (ส่วนที่ 199A)</h3>
+      <p>การหักภาษีรายได้ธุรกิจที่มีคุณสมบัติภายใต้มาตรา 199A (QBI) ลดรายได้สุทธิจากธุรกิจใน Schedule C ลง 20% (หลังหักภาษี SE ครึ่งหนึ่ง Solo 401(k) และค่าประกันสุขภาพ SE) หรือ 20% ของรายได้ที่ต้องเสียภาษีก่อน QBI ขึ้นอยู่กับจำนวนที่น้อยกว่า การหัก QBI เต็ม 20% ใช้ได้เมื่อรายได้ที่ต้องเสียภาษีต่ำกว่า 201,775 ดอลลาร์สำหรับผู้ยื่นคนเดียว/หัวหน้าครอบครัว และ 403,500 ดอลลาร์สำหรับคู่สมรสยื่นร่วมกัน</p>
 
       <h2>กฎ 25% เพียงพอสำหรับผู้รับเหมาอิสระและผู้รับเหมาอิสระหรือไม่?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>กฎ 25% ที่นิยมใช้เป็นทางลัดการออมที่ใช้งานได้จริงเมื่อเจ้าของกิจการรายเดียวมีรายได้ 50,000 ถึง 100,000 ดอลลาร์ในรัฐที่ไม่เก็บภาษีเงินได้ หรืออ้างอิงค่าลดหย่อน Schedule C ที่สูง ที่กำไรสุทธิ 85,000 ดอลลาร์ในแคลิฟอร์เนีย ภาษีทั้งหมดเท่ากับ 21,158 ดอลลาร์ (24.9%) ในขณะที่ผู้มีรายได้สูงในรัฐที่มีภาษีเงินได้ 9% ขึ้นไปต้องเผชิญอัตราภาษีที่แท้จริง 30% ถึง 35%</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>จัดสรร 18% ถึง 22%:</strong> ธุรกิจข้างเคียงรายได้สุทธิต่ำกว่า 45,000 ดอลลาร์ในรัฐที่ไม่มีภาษีรายได้ (TX, FL, WA, NV, TN, SD, WY, AK, NH), หรือผู้ยื่นแบบที่มีการหักค่าใช้จ่ายค่าเดินทางสูง</li>
+        <li><strong>จัดสรร 25% ถึง 28%:</strong> ฟรีแลนซ์ทำงานเต็มเวลารายได้ 60,000 ถึง 120,000 ดอลลาร์ในรัฐภาษีปานกลาง (CO, IL, NC, PA, AZ, GA)</li>
+        <li><strong>จัดสรร 30% ถึง 35%:</strong> ผู้รับเหมาได้รับรายได้สุทธิเกิน 130,000 ดอลลาร์ อาศัยอยู่ใน CA, NY, NJ, OR, MN หรือ DC หรือเพิ่มรายได้จาก 1099 ขึ้นบนเงินเดือน W-2 ที่สูง</li>
       </ul>
 
       <h2>การเลือกตั้ง S-Corp กับเจ้าของธุรกิจล้มเหลวแบบ Sole Proprietor LLC: เมื่อใดที่การจดทะเบียนช่วยประหยัดภาษี?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>การเลือกตั้งเป็นบริษัท S-Corporation ผ่านแบบฟอร์ม IRS 2553 มักจะสร้างภาษีสุทธิที่ประหยัดได้หลังหักค่าธรรมเนียม เมื่อรายได้สุทธิประจำปีคงที่เกิน 75,000 ถึง 90,000 ดอลลาร์ แทนที่จะจ่ายภาษี SE 14.13% บนทุกดอลลาร์จนถึง 184,500 ดอลลาร์ บริษัท S-Corp จะแบ่งกำไรออกเป็นเงินเดือน W-2 ที่สมเหตุผลสำหรับผู้บริหาร (พร้อม FICA) และการแจกจ่ายเป็นเจ้าของที่ไม่ต้องจ่าย FICA</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>กำไรสุทธิ (โสด, 0% รัฐ)</th>
+              <th>ภาษี SE ของผู้ประกอบการรายเดียว</th>
+              <th>ภาษีเงินได้ส่วนกลาง</th>
+              <th>ภาษีรวม (อัตราเฉลี่ย)</th>
+              <th>เงินเก็บทั้งสิ้น S-Corp (หลังหักค่าใช้จ่าย 2,500 ดอลลาร์)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>ไม่แนะนำ (ค่าใช้จ่ายเกินกว่าผลประหยัด)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>ไม่แนะนำ (ผลตอบแทนสุทธิ 0)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>ประมาณ 3,215 ดอลลาร์/ปี (สมมติเงินเดือน W-2 55,000 ดอลลาร์)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>ประมาณ 6,072 ดอลลาร์/ปี (สมมติเงินเดือน W-2 82,500 ดอลลาร์)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>ประมาณ 6,314 ดอลลาร์/ปี (สมมติเงินเดือน W-2 137,500 ดอลลาร์)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>เปรียบเทียบแพ็คเกจพนักงานเทียบเท่ากับอัตราค่าจ้างวันของผู้รับเหมาโดยใช้เครื่องมือเฉพาะทางของเรา: <a href="/1099-vs-w2-calculator/">1099 เทียบ W-2</a></p>
 
       <h2>กำหนดการชำระภาษี estimated ปี 2026 Form 1040-ES และกฎ Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>เนื่องจากลูกค้าไม่ได้หักภาษีเงินได้และ FICA จากการชำระเงินผ่าน Form 1099 IRS จึงคาดหวังให้ชำระภาษีประมาณการรายไตรมาสผ่าน Form 1040-ES เมื่อคุณคาดว่าจะต้องเสียภาษี 1,000 ดอลลาร์ขึ้นไปเมื่อยื่นภาษี หลีกเลี่ยงค่าปรับภายใต้กฎ Safe Harbor โดยชำระ 90% ของภาษีปี 2026 หรือ 100% ของภาษีทั้งหมดปี 2025 (110% หาก AGI สูงกว่า 150,000 ดอลลาร์)</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>ไตรมาส 2026</th>
+              <th>ช่วงเวลารับรายได้</th>
+              <th>วันกำหนดยื่นแบบฟอร์ม 1040-ES</th>
+              <th>ตัวเลือกการชำระเงินออนไลน์ของ IRS</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 มกราคม ถึง 31 มีนาคม 2569</td><td>15 เมษายน 2569</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 เมษายน ถึง 31 พฤษภาคม 2569</td><td>15 มิถุนายน 2569</td><td>IRS Direct Pay, EFTPS, บัตร/กระเป๋าเงิน</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 มิถุนายน ถึง 31 สิงหาคม 2569</td><td>15 กันยายน 2569</td><td>IRS Direct Pay, EFTPS, ใบชำระเงินแบบฟอร์ม 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 กันยายน ถึง 31 ธันวาคม 2569</td><td>15 มกราคม 2570</td><td>หรือยื่นแบบแสดงรายการภาษีเต็มปี 2569 และชำระภายในวันที่ 1 กุมภาพันธ์ 2570</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>รอบภาษีไตรมาสของ IRS ไม่เท่ากัน: Q2 ครอบเฉพาะเดือนเมษายนและพฤษภาคม ในขณะที่ Q3 ครอบตั้งแต่เดือนมิถุนายนถึงสิงหาคม คำนวณงวดที่แน่นอนของคุณหลังจากหักภาษีที่ถูกหักจาก W-2 แล้ว: <a href="/quarterly-tax-calculator/">1040-ES รายไตรมาส</a></p>
 
       <h2>ค่าลดหย่อนตารางเวลา C ชั้นนำ &amp; อัตราค่ามาตรฐาน IRS ปี 2026 สองทาง</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>ทุก 1,000 ดอลลาร์ในค่าใช้จ่ายหักภาษี Schedule C จะช่วยลดทั้งภาษี SE ที่แท้จริง 14.13% และภาษีเงินได้ federal และ state ตามอัตราขั้นบันได โดยปกติประหยัดภาษีเงินสด 240 ถึง 420 ดอลลาร์ ในปี 2026 อัตราค่าไมล์ของ IRS คือ 0.725 ดอลลาร์ต่อไมล์ (H1 มกราคม-มิถุนายน) และ 0.76 ดอลลาร์ต่อไมล์ (H2 กรกฎาคม-ธันวาคม)</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>ระยะทางขับรถเพื่อธุรกิจคู่ปี 2569:</strong> การขับรถ 4,000 ไมล์ในครึ่งปีแรก ($2,900) และ 4,000 ไมล์ในครึ่งปีหลัง ($3,040) ให้ผลหักภาษี Schedule C จำนวน $5,940 สำหรับการแชร์รถ การจัดส่ง และอสังหาริมทรัพย์</li>
+        <li><strong>สำนักงานที่บ้านแบบเรียบง่าย ($5/ตารางฟุต):</strong> พื้นที่ทำงานเฉพาะที่ใช้เป็นประจำสูงสุด 300 ตารางฟุต ให้หักได้สูงสุด $1,500 โดยไม่ต้องติดตามเปอร์เซ็นต์ค่าสาธารณูปโภคหรือค่าเสื่อมราคา</li>
+        <li><strong>ประกันสุขภาพผู้ประกอบอาชีพอิสระและ Solo 401(k):</strong> เบี้ยประกันสุขภาพที่มีสิทธิ์รวมถึงเงินสมทบ Solo 401(k) หรือ SEP IRA ช่วยลด AGI ได้เหนือเส้น (แม้ว่าจะไม่ลดภาษี Schedule SE)</li>
+        <li><strong>อุปกรณ์, ซอฟต์แวร์ &amp; ค่าธรรมเนียมพ่อค้า:</strong> แล็ปท็อป, ค่าโฮสต์คลาวด์, ค่าธรรมเนียมการประมวลผล Stripe/PayPal, และค่าเบี้ยประกันความรับผิดสามารถหักได้โดยตรงใน Schedule C</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>ทดสอบการหักค่าใช้จ่ายที่แน่นอนและการแบ่งระยะทางขับรถ H1/H2 ในเครื่องมือเฉพาะทางของเรา: <a href="/self-employed-deductions-calculator/">ส่วนลดและระยะทาง</a></p>
 
       <h2>ภาษีอิสระระหว่างประเทศ: US ต่อ UK (HMRC), Canada (CRA) &amp; Australia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>กฎสำหรับผู้ประกอบการอิสระมีความแตกต่างกันมากเมื่ออยู่นอกสหรัฐอเมริกา ซึ่งเป็นเหตุผลที่เครื่องคำนวณของเรามีแท็บเฉพาะสำหรับ HMRC (สหราชอาณาจักร), CRA (แคนาดา), และ ATO (ออสเตรเลีย) พร้อมกฎ IRS 2026 ของสหรัฐอเมริกา</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>เขตอำนาจศัพท์ (2026-27)</th>
+              <th>เกณฑ์ภาษีอิสระ / BPA</th>
+              <th>ภาษีสังคม/สาธารณสุขสำหรับผู้ประกอบการอิสระ</th>
+              <th>ตัวอย่างการคำนวณภาษี &amp; อัตราสุทธิ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>สหรัฐอเมริกา (IRS 2026)</strong></td><td>ค่าหักมาตรฐาน $16,100 (โสด) + 20% QBI</td><td>15.3% SE บน 92.35% ($184,500 แคป SS)</td><td>กำไร $100,000 (0% รัฐ): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>สหราชอาณาจักร (HMRC 2026/27)</strong></td><td>เงินปอนด์อังกฤษ £12,570 เงินส่วนบุคคล (ลดลงเหนือ £100k)</td><td>Class 4 NIC: 6% (£12,570 ถึง £50,270) + 2% สูงกว่า</td><td>กำไร £60,000: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>แคนาดา (CRA 2026, ON)</strong></td><td>เงินดอลลาร์แคนาดา CA$16,452 เงินส่วนกลาง BPA (อัตราส่วน 14% ชั้นต่ำสุด)</td><td>CPP 11.90% ($3,500 ถึง $74,600 YMPE, สูงสุด $8,461)</td><td>กำไร CA$80,000 (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>ออสเตรเลีย (ATO 2026-27)</strong></td><td>เกณฑ์ปลอดภาษี A$18,200 (อัตราภาษีระยะที่ 3)</td><td>ค่า Medicare Levy 2.0% (เริ่มเก็บเมื่อเกิน A$27,222)</td><td>กำไร A$100,000: A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; กฎหมายภาษีเศรษฐกิจแบบแบ่งปัน (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>ไม่ว่ารายได้จะมาผ่าน Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) หรือ Form 1099-MISC รายได้จากการประกอบอาชีพอิสระที่ต้องเสียภาษีจะถูกรายงานบน Schedule C เมื่อกำไรสุทธิรายปีถึง $400</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>รถร่วมและส่งอาหาร (Uber, Lyft, DoorDash, Instacart):</strong> รายงานการจ่ายเงินจากแพลตฟอร์มทั้งหมดรวมค่าทิปบน Schedule C จากนั้นหักค่าไมล์ธุรกิจ H1/H2 ของ IRS ค่าธรรมเนียมบริการ และค่าแผนมือถือเพื่อธุรกิจ</li>
+        <li><strong>พาณิชย์อิเล็กทรอนิกส์และผู้สร้างคอนเทนต์ (Etsy, Shopify, YouTube, Upwork):</strong> หักต้นทุนสินค้าที่ขาย ค่าจัดส่ง ค่าบรรจุภัณฑ์ ค่าธรรมเนียมการลงประกาศ ค่าสมัครซอฟต์แวร์ และค่าอุปกรณ์กล้องหรือสตูดิโอ</li>
+        <li><strong>ที่พักระยะสั้น (Airbnb, VRBO):</strong> การให้เช่าเชิงพักผ่อนโดยทั่วไปรายงานบน Schedule E โดยไม่ต้องเสียภาษี Schedule SE ในขณะที่การเข้าพักที่มีบริการแขกอย่างมากอยู่ภายใต้ Schedule C</li>
       </ul>
     </article>
 

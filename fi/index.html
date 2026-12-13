@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">30 000 dollarin sivutulot</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">50 000 dollarin freelancer</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">100 000 dollarin urakoitsija</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">100 000 dollaria + 150 000 dollarin W-2</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85 000 bruttovoitosta S-Corp-valinta ~46 750 euron kohtuullinen W-2-palkka voisi vähentää FICA-veroa noin 4 857 €/vuodessa (~2 357 € netto ~2 500 € palkkailmoituksen/1120-S -kuluista).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Kopioi yhteenveto</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Itsenäisen yrittäjän brutto-liikevaihto</td><td class="num">$100,000</td></tr>
+              <tr><td>Yrityksen kulut</td><td class="num">-$15,000</td></tr>
+              <tr><td>Liikevoitto</td><td class="num">$85,000</td></tr>
+              <tr><td>Verotettava SE-pohja (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Sosiaaliturvavero (12,4% asti $184 500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Lääketurvavero (2,9% + 0,9% Lisä)</td><td class="num">$2,276</td></tr>
+              <tr><td>Puolikkaan SE-verovähennys</td><td class="num">-$6,005</td></tr>
+              <tr><td>20 % QBI-vähennys (Osio 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Valtion tulovero (1099 -osa)</td><td class="num">$5,790</td></tr>
+              <tr><td>Valtion tulvero (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Arvioitu kokonaisvero</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Ota-kotiin jäävä netto-liikevoitto</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Rakennettu ja varmistettu Akshay Pimpleä vastaan IRS Julkaisu 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 ja ATO 2026-27 -aikataulujen mukaan. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Tekijä &amp; vahvistus:</strong> Rakennettu ja varmistettu Akshay Pimpleä vastaan IRS Julkaisu 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 ja ATO 2026-27 -aikataulujen mukaan. Katso meidän <a href="/about/">Tietoja ja laskentakaavan menetelmä</a> sivu tai avaa omat laskurit: <a href="/quarterly-tax-calculator/">Neljännesvuosittaiset 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Lopukset ja kilometrit</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Täydellinen 2026 Itsensä työllistetty &amp; 1099 Veroguide (Kaavat, Veropalkit &amp; Työesimerkit)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Kuinka lasketaan itsenäisten yrittäjien ja 1099-verot 2026 (US, UK, CA &amp; AU)</h2>
+      <p>Itsenäisen yrittäjän veroja arvioimalla tarkasti erotetaan palkkaverotuksesta vastaava sosiaaliturva- ja sairausvakuutusmaksut progressiivisista liittovaltion ja valtion tuloveroasteikoista. Useimmat nettityökalut epäonnistuvat jättämättä 92,35%:n Schedule SE -korjauksen huomioimatta, unohtaen 20%:n Section 199A QBI-lupausmahdollisuuden tai perimällä kaksinkertaisesti sosiaaliturvaa, jos sinulla on jo W-2 -työ. Alla on täydellinen 2026 numeraalinen viitekehys, joka ohjaa tätä laskinta.</p>
 
       <h2>Montako on itsensä työllistetty vero 30 000, 50 000 ja 100 000 dollarilla?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Yhden verovelvollisen nollaverotilassa, joka vaatii 2026-luvun vakiokorotuksen ($16 100) ja 20% QBI-lupauksen, liittovaltion ja itsenäisen yrittäjän veron kokonaismäärä on $5 181 $30 000 nettotuoton kohdalla (17,27%), $9 732 $50 000 nettotuoton kohdalla (19,46%) ja $22 365 $100 000 nettotuoton kohdalla (22,36%). Kalifornian tai New Yorkin veronlisäys kasvattaa kokonaisvastuuvelvollisuutta 3%:n ja 7%:n välillä.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>30 000 dollarin nettovoitto (sinkku, 0 % osavero)</h3><p>Yrittäjäveroksi kertyy 4 239 dollaria (14,13 %), mikä antaa 2 119 dollarin puolikkaan yrittäjäverovähennyksen ja 2 356 dollarin QBI-vähennyksen. Verotettava tulo laskee 9 424 dollariin, jolloin liittovaltion tuloveroksi kertyy vain 942 dollaria ja kokonaisveroksi 5 181 dollaria (1 295 dollaria neljänneksessä).</p></div>
+        <div class="eave-box"><h3>50 000 dollarin nettovoitto (sinkku, 0 % osavero)</h3><p>Yrittäjävero on 7 065 dollaria, puolikas yrittäjäverosta 3 532 dollaria ja QBI poistaa 6 074 dollaria. Kun 16 100 dollarin vakio vähennys on tehty, 24 294 dollaria kohtaa 10 % ja 12 % liittovaltion veroluokat, jolloin liittovaltion vero on 2 667 dollaria ja kokonaisvero 9 732 dollaria (2 433 dollaria neljänneksessä).</p></div>
+        <div class="eave-box"><h3>100 000 dollarin nettovoitto (sinkku, 0 % osavero)</h3><p>Yrittäjävero nousee 14 130 dollariin (7 065 dollarin puolikas yrittäjäverovähennys), QBI poistaa 15 367 dollaria ja verotettava tulo on 61 468 dollaria. Liittovaltion tulovero lisää 8 235 dollaria, jolloin kokonaisvero on 22 365 dollaria (22,36 % efektiivinen veroprosentti, 5 591 dollaria neljänneksessä).</p></div>
+        <div class="eave-box"><h3>400 dollarin ilmoituskynnys vs. 1099-kynnys</h3><p>Sinun on maksettava Schedule SE -vero, kun vuotuinen nettovoitto ylittää 400 dollaria, vaikka et saisi lomakkeita 1099-NEC, 1099-MISC tai 1099-K DoorDashilta, Uberilta, Etsyltä, Upworkilta tai Airbnb:ltä. Bruttotulot eivät yksinään laukaise veroa, jos lailliset Schedule C -kulut laskevat nettovoiton alle 400 dollarin.</p></div>
       </div>
 
       <h2>Miksi 15,3% itsensä työllistetyn veron nopeus vastaa tehokasta 14,13% netto-tuotoista</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Yhdysvaltojen lakisääteinen itsensätyöllistävien veroaste on 15,3 % (12,4 % sosiaaliturvaa ja 2,9 % Medicarea), mutta Schedule SE soveltaa tätä 15,3 %:a vain 92,35 %:iin nettoliikevoitostasi. Koska 0,153 * 0,9235 = 0,1412955, todellinen tehokas itsensätyöllistävien veroprosentti nettovoitosta Schedule C:ssä on 14,13 % sosiaaliturvan palkkakattoon asti.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Vaihe 1 (Nettotulot): SE-pohja = Nettovoitto * 0,9235 (koskee, kun nettovoitto on vähintään 400 dollaria)</code><br>
+        <code>Vaihe 2 (Sosiaaliturva 12,4 %): SS-vero = min(SE-pohja, max(0, 184 500 dollaria - W2-palkat)) * 0,124</code><br>
+        <code>Vaihe 3 (Medicare 2,9 % + 0,9 %): Medicare = (SE-pohja * 0,029) + lisä-Medicare 0,9 % yli 200 000/250 000 dollaria</code><br>
+        <code>Vaihe 4 (Puolikkaan SE-säätö): Vähennettävä SE = (SS-vero + Medicare 2,9 %) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Miksi IRS kertoo 92,35-prosentilla eikä 100-prosentilla? Perinteiset W-2-työntekijät eivät maksa tuloveroa tai FICA-veroa 7,65-prosenttisen palkkaveromaksun korvaajalta, joka työnantaja maksaa heidän puolestaan. Itsensä työllistäjille annetaan 7,65-prosenttinen alennus ennen itsenäisen työn veron laskentaa (100 % - 7,65 % = 92,35 %) sekä ylärajan vähennyspuolustus puolet syntyneestä SE-verosta, jotta yksityisyritykset pysyvät tasapainossa W-2-palkkioiden kanssa.</p>
 
       <h2>2026 Federal Income Tax Brackets, W-2 Koordinaatio &amp; 20% QBI vähennys</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Itsenäisen työn veron puolet vähentämisen jälkeen Solo 401(k) -panostukset ja itsenäisen yrittäjän terveysvakuutus vähennetään kokonaistulosta, ja liittovaltion tulovero sovelletaan seitsemään 2026 progressiiviseen veroprosenttiin (10 % - 37 %) yli 2026 standardivähennyksen ($16 100 yksin, $32 200 avioitunut hakeva yhteinen, $24 150 perheen pää). Useimmat Schedule C -yritykset vähentävät myös jopa 20 %:n verotettavasta liiketoimintatuloistaan Section 199A -säännöksen mukaisesti.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 veroprosentti</th>
+              <th>Sinkku (vakio vähennys: 16 100 dollaria)</th>
+              <th>Aviopuolisot yhteisverotuksessa (32 200 dollaria)</th>
+              <th>Perhe-elättäjä (24 150 dollaria)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Yli 640 600 dollaria</td><td>Yli 768 700 dollaria</td><td>Yli 640 600 dollaria</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Kuinka W-2-palkat koordinoivat 184 500 dollarin sosiaaliturvakattoa</h3>
+      <p>Monet konsultit ja keikkatyöntekijät yhdistävät W-2-päivätyön ja 1099-NEC-projektit. Vuonna 2026 IRS:n sosiaaliturvan palkkatuloraja on 184 500 dollaria yhdistetyissä W-2- ja yrittäjätuloissa. 150 000 dollarin W-2-palkka ja 100 000 dollarin netto-1099-tuotto jättävät vain 34 500 dollaria 12,4 prosentin sosiaaliturvan piiriin (4 278 dollaria), plus 2,9 prosentin Medicare (2 678 dollaria) ja 0,9 prosentin lisä-Medicare (381 dollaria), jolloin SE-veroksi tulee yhteensä 7 337 dollaria 14 130 dollarin sijaan.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI-korvaus (Osio 199A) -rajoitukset</h3>
+      <p>Osa 199A Qualified Business Income -vähennys leikkaa 20 prosenttia netistä Schedule C -liiketulosta (puolen SE-veron, Solo 401(k):n ja SE-sairausvakuutuksen jälkeen) tai 20 prosenttia verotettavasta tulosta ennen QBI-vähennystä, riippuen siitä, kumpi on pienempi. Täysi 20 prosentin QBI-vähennys koskee alle 201 775 dollarin verotettavia tuloja (yksin asuvat/HoH) ja 403 500 dollaria (MFJ).</p>
 
       <h2>Riittääkö 25% sääntö freelance-työläisille ja itsenäisille contractoreille?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Suosittu 25 % -sääntö toimii käytännön säästövinkkinä, kun yksityisyritys ansaitsee 50 000–100 000 dollaria verovapaassa osavaltiossa tai vaatii vahvoja Schedule C -vähennyksiä. Kaliforniassa 85 000 dollarin nettotuottoon liittyy veroa 21 158 dollaria (24,9 %), kun taas 9 %:n tai korkeampi verotusvaltion korkeat ansiotavat kohtaavat 30–35 % tehokkaan verokannan.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Varatkaa 18–22%:</strong> Sivutyöt alle 45 000 euron nettotuottoa nollaverotusvaltioissa (TX, FL, WA, NV, TN, SD, WY, AK, NH) tai verovelvollisilla runsaasti kilometrimatkojen vähennyksiä.</li>
+        <li><strong>Varatkaa 25–28%:</strong> Työtä tekevät freelancerit ansaitsemassa 60 000–120 000 euroa kohtuullisissa verovaltioissa (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Varatkaa 30–35%:</strong> Yrittäjät, joiden nettotuotto on yli 130 000 euroa, asuvat CA, NY, NJ, OR, MN tai DC, tai jotka yhdistävät 1099-tuloja korkeaan W-2-palkkaansa.</li>
       </ul>
 
       <h2>S-Corp-valinta vs. Yksityinen yritys: Milloin yhtiöituminen säästää veroja?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>S-Corp-verotuksen valitseminen IRS-lomakkeella 2553 tuottaa yleensä netto verosäästöjä, kun tasainen vuosittainen nettotuotto ylittää 75 000–90 000 dollaria. Sen sijaan, että maksettaisiin 14,13 % itsensä työllistävä veroa jokaisesta dollarista jopa 184 500 dollariin, S-Corp jakaa voiton kohtuulliseksi W-2-palkaksi (FICA-muotoon) ja FICA-vapaiksi omistajan jakosummiksi.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Nettotuotto (Yksin, 0% verovaltio)</th>
+              <th>Yrittäjän SE-matkapoikavevero</th>
+              <th>Valtion tulovero</th>
+              <th>Yhteensä veroa (Tehokas %)</th>
+              <th>Arvioitu S-Corp-nettosäästö (2 500 euron ylikustannuksen jälkeen)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Ei suositella (kustannukset ylittävät säästöt)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Ei suositella (nollavoitto)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~3 215 €/vuosi netto (olettaen 55 000 euron W-2-palkan)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~6 072 €/vuosi netto (olettaen 82 500 euron W-2-palkan)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~6 314 €/vuosi netto (olettaen 137 500 euron W-2-palkan)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Vertaa työntekijöiden vastaavia paketteja itsensätyöllistämispäiväpalkkoja käyttäen erikoistettua työkalua: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES Neljännesvuosittaiset arvioitavat verotilit &amp; Safe Harbor -säännöt</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Koska asiakkaat eivät pidätä tuloveroa tai FICA-veroa Form 1099 -maksuista, IRS odottaa neljännesvuosittaisia ennakkomaksuja lomakkeella Form 1040-ES, kun maksettavaa on 1 000 dollaria tai enemmän verotuksen yhteydessä. Vältä sakot Safe Harbor -säännön nojalla maksamalla 90 % vuoden 2026 verosta tai 100 % vuoden 2025 kokonaisverosta (110 % yli 150 000 dollarin AGI:lla).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
+              <th>2026 kvartaali</th>
+              <th>Kattama aikajakso</th>
+              <th>Lomake 1040-ES Eräpäivä</th>
               <th>IRS Online Payment Options</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1. tammikuuta – 31. maaliskuuta 2026</td><td>15. huhtikuuta 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1. huhtikuuta – 31. toukokuuta 2026</td><td>15. kesäkuuta 2026</td><td>IRS Direct Pay, EFTPS, kortti/lompakko</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1. kesäkuuta – 31. elokuuta 2026</td><td>15. syyskuuta 2026</td><td>IRS Direct Pay, EFTPS, lomake 1040-ES voucher</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1. syyskuuta – 31. joulukuuta 2026</td><td>15. tammikuuta 2027</td><td>Tai täytä koko vuoden 2026 veroilmoitus + maksu 1.2.2027 mennessä</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS:n neljänneksen jaksot ovat epätasaiset: Q2 kattaa vain huhtikuun ja toukokuun, kun Q3 kattaa kesäkuun elokuun. Laske tarkka erä vähentämällä W-2-verotulppa: <a href="/quarterly-tax-calculator/">Neljännesvuosittaiset 1040-ES</a></p>
 
       <h2>Ylinen Schedule C -vähennykset ja kaksinkertaiset 2026 IRS:n standardikilometrit</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Jokainen 1 000 dollarin Schedule C -liiketoimintavähennys leikkaa sekä 14,13 %:n tehokasta SE-veroa että marginaalista liittovaltion ja osavaltion tuloveroa, säästäen tyypillisesti 240–420 dollaria käteisveroissa. Vuonna 2026 IRS:n kilometrikorvaus on 0,725 dollaria/mile (H1 tammi–kesäkuu) ja 0,76 dollaria/mile (H2 heinä–joulukuu).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Kaksinkertainen 2026 yritysmatkojen km-laskenta:</strong> 4 000 km ajoa H1:ssä (2 900 €) ja 4 000 km H2:ssa (3 040 €) tuottaa 5 940 € Schedule C -vähennys matkailijoille, toimituksille ja kiinteistöalalle.</li>
+        <li><strong>Yksinkertainen kotitoimisto (5 €/m²):</strong> Vain säännöllinen työtila enintään 300 m² antaa enintään 1 500 € ilman käyttöprosenttien tai poistojen seurantaa.</li>
+        <li><strong>Yrittäjän sairausvakuutus &amp; Yksityinen 401(k):</strong> Eligible lääkintäkustannukset plus Solo 401(k) tai SEP IRA -kannat alittavat AGI:n yläpuolelta (vaikka ne eivät vähennä Schedule SE -veroa).</li>
+        <li><strong>Laitteet, ohjelmistot &amp; kauppiaamaksut:</strong> Läppärit, pilvipalvelut, Stripe/PayPal käsittelymaksut ja vastuuvakuutus vähennetään suoraan Lomakkeella C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Testaa tarkat vähennyksesi ja H1/H2 matkaosuuksilla tavoittelemamme työkalu: <a href="/self-employed-deductions-calculator/">Lopukset ja kilometrit</a></p>
 
       <h2>Kansainvälinen freelance-verotus: US vs. UK (HMRC), Kanada (CRA) &amp; Australia (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Yrittäjäsäännöt poikkeavat oleellisesti Yhdysvaltojen ulkopuolella, minkä vuoksi laskentatyökalumme sisältää erikoistuneet välilehdet HMRC (UK), CRA (Kanada) ja ATO (Australia) yhdessä US IRS 2026 -sääntöjen kanssa.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Toimiala (2026-27)</th>
+              <th>Verovapaa raja / BPA</th>
+              <th>Yrittäjän sosiaaliraha/terveysvero</th>
+              <th>Verotusnäyte &amp; tehokkuusaste</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Yhdysvallat (IRS 2026)</strong></td><td>16 100 € standardivähennys (yksin) + 20 % QBI</td><td>15,3 % yrittäjävero 92,35 %:stä ($184 500 SS‑korkeinmäärä)</td><td>100 000 € voitto (0 % valtionvero): 22 365 € (22,4 %)</td></tr>
+            <tr><td><strong>Yhdistynyt kuningaskunta (HMRC 2026/27)</strong></td><td>12 570 £ henkilökohtainen verovapaa määrä (tasaus yli 100 000 £)</td><td>Luokka 4 NIC: 6 % (12 570 £ – 50 270 £) + 2 % yläpuolelta</td><td>60 000 £ voitto: 13 889 £ (23,1 %)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$ 16 452 federal BPA (14 % alin verokanta)</td><td>CPP 11,90 % ($3 500 – $74 600 YMPE, enimmäismäärä $8 461)</td><td>CA$ 80 000 voitto (ON): CA$ 21 201 (26,5 %)</td></tr>
+            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18 200 veroton kynnys (vaiheen 3 veroprosentit)</td><td>2,0 % Medicare-maksu (asteittain yli A$27 222)</td><td>A$100 000 voitto: A$22 520 (22,5 %)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Gigin verosäännöt (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Olipa tulo saapunut lomakkeella 1099-NEC, 1099-K (Stripe, PayPal, Etsy, eBay) tai 1099-MISC, verotettava itsenäisen ammatinharjoittajan liikevaihto siirtyy lomakkeelle Schedule C, kun vuotuinen nettovoitto ylittää 400 dollaria.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Kyytipalvelu ja ruokakuljetus (Uber, Lyft, DoorDash, Instacart):</strong> Ilmoita bruttomaksut ja tipit lomakkeella Schedule C, ja vähennä sitten H1/H2 IRS:n työmatkat, palvelumaksut ja työpuhelimen kulut.</li>
+        <li><strong>Verkkokauppa ja sisällöntuottajat (Etsy, Shopify, YouTube, Upwork):</strong> Vähennä myytävien tuotteiden hankintahinta, postitus, pakkaus, listausmaksut, ohjelmistotilaukset sekä kamerat ja studiolaitteet.</li>
+        <li><strong>Lyhytaikaiset vuokraukset (Airbnb, VRBO):</strong> Passiiviset vuokrat ilmoitetaan yleensä lomakkeella Schedule E ilman Schedule SE -veroa, kun taas majoitukset, joihin sisältyy merkittäviä vieraspalveluita, kuuluvat lomakkeelle Schedule C.</li>
       </ul>
     </article>
 

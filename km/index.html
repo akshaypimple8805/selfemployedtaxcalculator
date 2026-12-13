@@ -111,7 +111,7 @@
         <a href="/km/" class="active" aria-current="page">ឧបករណ៍គណនាពត៌មាន</a>
         <a href="/quarterly-tax-calculator/">ប្រចាំត្រីប៉ារាមាយ 1040-ES</a>
         <a href="/self-employed-deductions-calculator/">ការបន្ថយនិងរបៀបដើម្បីទស្សនា</a>
-        <a href="/1099-vs-w2-calculator/">១០៩៩ ជាមួយ W-2</a>
+        <a href="/1099-vs-w2-calculator/">1099 ជាមួយ W-2</a>
         <a href="#tax-guide">មតិសុីពត៌មាន</a>
         <a href="/contact/">ទំនាប់ទូទាត់</a>
       </nav>
@@ -159,7 +159,7 @@
           <button type="button" class="preset-btn" data-gross="30000" data-expenses="0" data-w2="0">$30k ការងារខ្ចី</button>
           <button type="button" class="preset-btn" data-gross="50000" data-expenses="5000" data-w2="0">$50k អ្នកដំណើរការឯកជន</button>
           <button type="button" class="preset-btn active" data-gross="100000" data-expenses="15000" data-w2="0">អ្នកម៉ៅការ $100k</button>
-          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2 (ការប្រាក់ខ្សែ)</button>
+          <button type="button" class="preset-btn" data-gross="100000" data-expenses="0" data-w2="150000">$100k + $150k W-2</button>
         </div>
 
         <div class="field-grid">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">នៅ $85,000 ចំណេញប្រាក់សមមុល, ការជ្រើសរើស S-Corp ជាមួយ W-2 ខ្លួនឯង ~$46,750 អាចកាត់ FICA ចុង ~$4,857/ឆ្នាំ (~$2,357 សមមុលក្នុងការបង់ប្រាក់ប្រាក់ខ្លួន/1120-S ~$2,500)។</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">ចម្លងការប្រយោជន៍</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>ចំណេញទឹកប្រាក់ដែលដាក់ទំនិញខ្លួនឯង</td><td class="num">$100,000</td></tr>
+              <tr><td>ចំណាយហិរញ្ញវត្ថុ</td><td class="num">-$15,000</td></tr>
+              <tr><td>ចំណេញប្រាក់សមមុលហិរញ្ញវត្ថុ</td><td class="num">$85,000</td></tr>
+              <tr><td>មូលដ្ឋានពាក្យរង្វាន់ SE (92.35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>ពាក្យសង្គមសុខភាព (12.4% រហូតដល់ $184,500)</td><td class="num">$9,734</td></tr>
+              <tr><td>ពាក្យមេឌីកែរ (2.9% + 0.9% បន្ថែម)</td><td class="num">$2,276</td></tr>
+              <tr><td>ការលប់ពន្ធពានរង្វាន់ច្រានទី១២</td><td class="num">-$6,005</td></tr>
+              <tr><td>ការលប់ QBI 20% (Sec. 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>ការចាប់អាយុសន្ធសហប្ដាហ៍ (ផ្នែក 1099)</td><td class="num">$5,790</td></tr>
+              <tr><td>ការចាប់អាយុសន្ធរដ្ឋ (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>សរុបការចាប់អាយុសន្ធដោយប្រើការណ៍</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>អានទីក្រុងប្រាក់និយមសរុប</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> បានបង្កើត និងបញ្ជាក់ដោយ Akshay Pimple ជំនួយពី IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, និង ATO 2026-27 ក្រឡាមុខ។ See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>អ្នកនិន័យ និងការបញ្ជាក់៖</strong> បានបង្កើត និងបញ្ជាក់ដោយ Akshay Pimple ជំនួយពី IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, និង ATO 2026-27 ក្រឡាមុខ។ មើលការរំពឹងរបស់យើង <a href="/about/">អំពីនិងវិធីគ្រប់គ្រងសូទៅប្រាក៊ាយ</a> ទំព័រ ឬបើកការគិតប្រាក៊ាយដែលមានលក្ខណៈ៖ <a href="/quarterly-tax-calculator/">ប្រចាំត្រីប៉ារាមាយ 1040-ES</a>, <a href="/self-employed-deductions-calculator/">ការបន្ថយនិងរបៀបដើម្បីទស្សនា</a>, <a href="/1099-vs-w2-calculator/">1099 ជាមួយ W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>មាតិកាពិនិត្យពាក្យសេដ្រីនិង 1099 ឆ្នាំ 2026 (សូត្រគត់, ប្រអប់អតិបរមា និង ឧបករណ៍ឧបត្ថម្ព)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>របៀបគិតពិន្ទុពាក្យរង្វាន់ដែលដាក់ទំនិញខ្លួនឯង និង 1099 ឆ្នាំ 2026 (US, UK, CA និង AU)</h2>
+      <p>ការប្រាកដពីការកំណត់ពិនិត្យអាចប្រើប្រាស់សម្រាប់ការការងារផ្សព្វផ្សាយនេះមានតម្រូវការដើម្បីប្តូរពីការចូលរួមនៃការចូលរួមសុខភាពសង្ក្តានៅក្នុងប្រព័ន្ធសុខភាពសង្ក្តានៅក្នុងប្រទេសអាមេរិកនិងការចូលរួមសុខភាពសង្ក្តានៅក្នុងប្រព័ន្ធសុខភាពសង្ក្តានៅក្នុងប្រទេសអាមេរិកពីការចូលរួមសុខភាពសង្ក្តានៅក្នុងប្រព័ន្ធសុខភាពសង្ក្តានៅក្នុងប្រទេសអាមេរិកនិងការចូលរួមសុខភាពសង្ក្តានៅក្នុងប្រព័ន្ធសុខភាពសង្ក្តានៅក្នុងប្រទេសអាមេរិកនិងការចូលរ ឧបករណ៍អនឡុយដែលមានអត្ថបទចាស់ដែលបានធ្វើដោយក្បាលលើកការកំណត់អាសន្ន 92.35% នៃ Schedule SE, របាយការណ៍ការបម្លែង 20% នៃ Section 199A QBI, ឬប្ដូរទាប់ទុកប្រាក់សុវត្ថិភាពសង្ក្តាយសុខភាពសូស៊ីល័ក្ខណៈ (Social Security) នៅពេលដែលអ្នកមានការងារនៃ W-2 រួចរាល់ហើយ។ ការគ្រប់គ្រងលេខប្រចាំឆ្នាំ 2026 ដែលជាអង្គការរបស់ការគិតពីការប្រាកដពីការធ្វើការផ្សព្វផ្សាយនេះ។</p>
 
       <h2>ពាក្យសេដ្រីសម្រាប់ការធ្វើការផ្តល់សុខនារីនៅនៅ $30k, $50k, និង $100k?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>សម្រាប់អ្នកបញ្ជាក់ឯកជនមួយនៅក្នុងរដ្ឋដែលមិនមានពន្ធខាងចំណូល ($0) ដែលប្រើការដកចេញស្ថានភាពឆ្នាំ ២០២៦ ($១៦,១០០) និងការដកចេញ ២០% QBI សរុបពន្ធរដ្ឋាភិបាលនិងពន្ធដីដីកំណើតខ្លួនគ្នាគឺ $៥,១៨១ លើចំណូលសមមុខ $៣០,០០០ (១៧.២៧%) $៩,៧៣២ លើ $៥០,០០០ (១៩.៤៦%) និង $២២,៣៦៥ លើ $១០០,០០០ (២២.៣៦%)។ ការបន្ថែមការចំណាយពន្ធអាយុករណ៍នៅការនៃកាលីហ្គូរិន ឬនុវុវីក បន្ទាប់ពីមានការប្រាក់សម្រាប់ការចំណាយទូទៅដល់ 3% ដល់ 7%។</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 ប្រាក៊ាយនិយមសរុប (បន្ទាប់មួយ, 0% រដ្ឋ)</h3><p>ការចាប់អាយុសន្ធសរុបប៉ុន្តែនឹងប្រាក៊ាយ $4,239 (14.13%), ផលអប្បបរមាលប្រាក៊ារចាប់អាយុសន្ធច្រានទី១២ $2,119 និងការលប់ QBI $2,356. រាយការណ៍ដែលមានអាយុសន្ធជាមួយនឹង $9,424, បង្កើតការចាប់អាយុសន្ធសហប្ដាហ៍តែមួយ $942 និងសរុបការចាប់អាយុសន្ធដោយប្រើការណ៍ $5,181 ($1,295 ប្រចាំថ្ងៃទី៤).</p></div>
+        <div class="eave-box"><h3>សមត្ថភាពសុខមិនមានចំនួន $50,000 (ប្រុសឯក, ០% រajាសម្រាប់រដូវ)</h3><p>ពិន្ទុការពិសេសកម្រើន (SE tax) គឺ $7,065។ ការបែងចែកពិន្ទុការពិសេសកម្រើន (half-SE) គឺ $3,532។ ការកាត់បន្ថែមរបស់ QBI ដកចេញ $6,074។ បន្តនៅពេលបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានបានប</p></div>
+        <div class="eave-box"><h3>ចំណេញប្រាក់សមមុល $100,000 (មួយឯង, 0% រដ្ឋ)</h3><p>ពន្ធសេវាកម្មបានចុចដល់ $14,130 ($7,065 ការដកចេញពីការប្រាក់ពន្ធសេវាកម្មក្រោមការបែងចែក), QBI ដកចេញ $15,367, និងចំណូលដែលត្រូវបង់ពន្ធក្នុងចំណុចចុងក្រោយគឺ $61,468។ ពលរដ្ឋអាយុវិស្សកម្មប្រាក់ $8,235 សម្រាល់ $22,365 សច្ចុប្បន្ន (អារម្មណ៍ប្រើប្រាស់ 22.36%, $5,591 ប្រចាំក្របខែ)។</p></div>
+        <div class="eave-box"><h3>ប្រាក់៤០០ ដើម្បីកំណត់បានប្រាក៊ឹម្ម vs. បណ្តាញសម្រាប់ 1099</h3><p>អ្នកត្រូវបង់ពេលខ្ចីសម្រាប់ពន្ធសេវាកម្ម Schedule SE នៅពេលចំណូលសមត្ថភាពប្រចាំឆ្នាំបន្ថែមទៅលើ $400 ដោយគ្មានការទទួលទម្រង់ Form 1099-NEC, 1099-MISC ឬ 1099-K ពី DoorDash, Uber, Etsy, Upwork ឬ Airbnb ក៏ដោយ។ លើកប្រាក់ទាំងអស់មិនធ្វើឱ្យបានការពារពន្ធពានរង្វាន់ប្រាក់ប៉ុន្តះ ប៉ុន្តែប្រើ Schedule C កំណត់សម្រាប់ចំណុចចូលចិត្តដោយជ្រើសរើសអាចធ្វើឱ្យប្រាក់ប្រាក់ខាងក្រោម $400 បាន។</p></div>
       </div>
 
       <h2>ហេតុអ្វី 15.3% អាយុរបរមាននៃពាក្យសេដ្រីសម្រាប់ការធ្វើការផ្តល់សុខនារីសម្រាប់ 14.13% នៅលើប្រអប់អតិបរមាននៃប្រាក៊ាប្រចាំលើក?</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>អនុវត្តន៍នៃអាជ្ញាធរមានន័យរបស់សហរដ្ឋអាមេរិកសម្រាប់ពិធីការពិនិត្យពីការផ្គត់ផ្គង់របស់អ្នកឯកជនគឺ ១៥.៣% (១២.៤% សង្គមសុខភាព និង ២.៩% មេឌីកែរ) ប៉ុន្តែ Schedule SE ប្រើអនុវត្តន៍នេះទៅតែតែ ៩២.៣៥% នៃចំណេញផ្សេងៗពីអត្រាការហិរញ្ញវត្ថុអាជីវកម្មរបស់អ្នកប៉ុណ្ណោះ។ ពីរូបវិធី 0.153 បន្ទាប់ 0.9235 = 0.1412955, អត្រាពិនិត្យសាល់ពីរបរិច្ឆាន់សុខភាពនៃការធ្វើការផ្សព្វផ្សាយនៃការប្រើប្រាស់ Schedule C គឺ 14.13% ដោយក្រោយកំណត់ប្រាក៊ិនសុខភាពសង្ក្កាយសិទ្ធិ។</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>ជំនាញ ១ (ចំណេញដល់សមមុខ): អាស៊ីអីអីបាស៊ី = សុវិស្សប្រាក់ × 0.9235 (អនុញ្ញាតបន្តិចនឹង សុវិស្សប្រាក់ ≥ $400)</code><br>
+        <code>បន្តទី ២ (សុឞាសីសូស៊ីអានុសិទ្ធិ ១២.៤%): ការគិតពីសុខភាពសម្រាប់ការងារផ្សាយរបស់អ្នក = min(SE Base, max(0, $184,500 - W-2 Wages)) * 0.124</code><br>
+        <code>បន្ទាប់ទី ៣ (មេដិកᬶរី 2.9% + 0.9%): Medicare = (SE Base * 0.029) + Addl Medicare 0.9% ក្នុង $200k/$250k កំពុងបើក</code><br>
+        <code>ប្រភេទ 4 (ការកំណត់ច្រាមអានិយមសេលាប្រាក់ទី១២): សុទ្ធសាលាសម្រាប់ SE = (សាលាសីលាស្សី + មេដីការ 2.9%) × 0.50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>តើ IRS អ្នកចូលចិត្តជាមួយនឹង 92.35% ជាក្រុមហ៊ុនដែលមានអ្នកដែលធ្វើការដោយក្រុមហ៊ុនរបស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់របស់ ករណីដែលមាន W-2 ប្រើប្រាស់បានមិនបានបញ្ចូលពន្ធពាណិត្យអាយុសាលនិង FICA នៅលើអតិបរមារង្សារបស់អគ្គីសនីដែលបានបង់ជាមួយនឹងអគ្គីសនីរបស់លោកអ្នកការងារ។ ការផ្តល់បាតប្តូរ ៧.៦៥% ជាមុនការគណនាពន្ធការងារដោយខ្លួនឯង (១០០% - ៧.៦៥% = ៩២.៣៥%) និងការដកចេញពីចំណូលសម្រាប់ការបង់ពន្ធការងារដោយខ្លួនឯងក្នុងចំនួនក្រុមពីរ ធ្វើឱ្យម្ចាស់ផ្សេងៗត្រូវគ្នាជាមួយការបង់ប្រាក់ជា W-2។</p>
 
       <h2>ប្រអប់អតិបរមាពាក្យសេដ្រីសម្រាប់សហរដ្ឋអាមេរិកឆ្នាំ 2026, ការរួមបញ្ជានៃ W-2 និងការបម្លប់ 20% QBI</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>ក្នុងការដកចំនួនពីរនាក់នៃពិន្ទុខ្ចីសម្រាប់ការបង់ពិន្ទុខ្ចីដែលដឹកនាំដោយខ្លួនឯង (Self-Employment Tax), ការបញ្ចូលទិន្នន័យរបស់ Solo 401(k), និងការធ្វើប្រាក់សម្រាប់ការធានាសុខភាពដែលដឹកនាំដោយខ្លួនឯង ពីចំណូលសរុប ពិន្ទុខ្ចីរដ្ឋាភិបាលសហរដ្ឋនឹងត្រូវបានអនុវត្តលើជាប់បីបួនក្រុមពិន្ទុខ្ចីក្នុងឆ្នាំ 2026 (10% ដល់ 37%) ខុសពីការដកចំនួនស្ថិតនៃឆ្នាំ 2026 ($16,100 សង្គម, $32,200 ប្រពន្ធបានចាប់ផ្តើមជាមួយគ្នា, $24,150 មេខគ្រួសារ)។ ការបញ្ចុះទឹកប្រាក់របស់អាជីវកម្ម Schedule C មានការបញ្ចុះទឹកប្រាក់រួចដោយអតិថិជនដល់ 20% នៃចំណូលអាជីវកម្មដែលមានគុណតម្លៃក្នុងផ្នែក 199A។</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>អនុគ្រោះពាក្យពន្ធ ២០២៦</th>
+              <th>ឯក (ការលប់តាមទំនង: $16,100)</th>
+              <th>បុរសប្រើគ្នា ($32,200)</th>
+              <th>គ្រប់គ្រងគ្រួសពីក្រុង ($24,150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>ច្រាល់ $640,600</td><td>ច្រាល់ $768,700</td><td>ច្រាល់ $640,600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>របៀបដំណើរការរបៀរការងារ W-2 នឹងកំណត់បន្ទាប់ $184,500 សុខភាពសង្គម</h3>
+      <p>មន្ត្រីជំនួយដំណឹង និងអ្នកធ្វើការ gig ច្រើននាក់រក្សាទុកការងារ W-2 ជាមួយនឹងគណនី 1099-NEC។ ឆ្នាំ ២០២៦ អាយុស័ក្តិសម្រាប់ការប្រាក់សុខភាពសង្គមរបស់ IRS គឺ $184,500 សម្រាម្ដងទៅកាន់ក្នុងការប្រាក់របស់ W-2 និងការធ្វើការផ្សព្វផ្សាយ។ ការប្រាក់ចំនួន $150,000 នៅក្នុង W-2 និងចំនួន $100,000 នៃចំណេញផ្សេងៗ 1099 បង្ហាញថាមានតែ $34,500 តែងតែត្រូវបានដាក់លើ 12.4% សុខភាពសង្គម ($4,278) និង 2.9% មេឌីកែរ ($2,678) និង 0.9% មេឌីកែរបន្ថែម ($381) ដែលបង្ហាញលទ្ធផលសរុប $7,337 នៃពន្ធ SE ជាការជ្រុងទៅលើ $14,130។</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>ការកាត់ប្រាក់ 20% QBI (មុខវិជ្ជមាន 199A)</h3>
+      <p>ការដកចេញពីចំណូលអាជីវកម្មដែលមានសិទ្ធិផ្ទាល់ខ្លួនតាមផ្នែក 199A កំណត់តែ 20% នៃចំណូលអាជីវកម្ម Schedule C សុទ្ធតែបណ្តាញ (ក្នុងក្រោយការដកចេញការប្រាក់ការងារផ្ទាល់ខ្លួនក្របខែទី២ Solo 401(k) និងការធានាសុខភាពផ្ទាល់ខ្លួន) ឬ 20% នៃចំណូលដែលត្រូវបានការពិនិត្យការប្រាក់សិទ្ធិមុនពេល QBI ក៏ដោយ ដែលតិចជាងគ្នា។ អត្រា QBI 20% ប្រើប្រាស់ក្នុងថ្នាក់ក្រុងប្រាក់ចូលដែលកំពុងកាត់ពន្ធនៅក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់ក្នុងប្រអប់ប្រាក់</p>
 
       <h2>គ្រប់គ្រង 25% ត្រូវប្រាក៊ាប្រចាំលើកឬទេ សម្រាប់អតិបរមាននៃការធ្វើការផ្តល់សុខនារី និងអតិបរមាននៃការធ្វើការដោយផ្សព្វផ្សាយ?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>គោលការណ៍ 25% ពេញនិយម ជាការលុបបានសមរម្យសម្រាប់ការសន្សំចំណូល ពេលណាអ្នកដឹកជញ្ជូនឯកជន បានចំណូល $50,000 ដល់ $100,000 នៅក្នុងរដ្ឋដែលគ្មានពន្ធខ្ចីចំណូល ឬបញ្ជាក់ថាមានការលុបចំណាយ Schedule C ខ្លាំង។ នៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅនៅ</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>កំណត់បន្ទាប់ 18% ដល់ 22%:</strong> ការងារខ្សែក្រោយក្រោយក្នុងកំណត់បន្ទាប់ $45,000 នៅក្នុងរដ្ឋមិនមានការចំណាយពាណិជ្ជកម្ម (TX, FL, WA, NV, TN, SD, WY, AK, NH), ឬអ្នកសរុបមានការកាត់ប្រាក់របស់មាស៊ីឡេកចម្រុះចំណងជើង។</li>
+        <li><strong>កំណត់បន្ទាប់ 25% ដល់ 28%:</strong> អ្នកដឹកនាំប្រើប្រួតពេលពេញនិយ័តនៅក្នុងប្រទេសកំណត់បន្ទាប់ប្រាំពីរដង្វាន់ (CO, IL, NC, PA, AZ, GA)។</li>
+        <li><strong>កំណត់បន្ទាប់ 30% ដល់ 35%:</strong> អ្នកដឹកនាំប្រើប្រួតដែលបានលុយច្រាល់ $130,000, រស់នៅ CA, NY, NJ, OR, MN, ឬ DC, ឬបញ្ចូលប្រាក់ 1099 លើប្រាក់ W-2 ចម្រុះចំណងជើង។</li>
       </ul>
 
       <h2>ការជ្រើសរើស S-Corp ប៉ុន្តែ Sole Proprietor LLC: ថ្នាក់ណាដែលការបង្កើតក្រុមហ៊ុនអាចរហ័សពាក្យសេដ្រី?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>ការជ្រើសរើសការខែសម្រួលពីរបៀបក្នុងកម្មវិធី S-Corporation ដោយប្រើទម្រង់ IRS Form 2553 ជាញឹកញាប់បង្ហាញការសន្សំពេលខ្លះក្នុងការបង់ពិន្ទុបានបន្ថែមទៀត ពេលណាចំណូលប្រាក់ប្រច្រប្រាក់ប្រច្រួលឆ្នាំនៃការងារលើសពី $75,000 ដល់ $90,000។ ប្រសើរទាំងអស់នៅក្នុងប្រចាំដុល្លារទំនងដោយអាយុ 14.13% ពីមុខទីមួយដល់ $184,500, S-Corp ចែកមុខរបរដោយប្រើប្រាស់ប្រាកដប្រើប្រាស់អគ្គនាយក W-2 (មាន FICA) និងប្រាកដអគ្គនាយកដោយប្រើប្រាស់អាយុមិនមាន FICA។</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>លុយសរុប (ប៉ិន្តិច, 0% រដ្ឋ)</th>
+              <th>ពន្ធការងារឯកជន SE</th>
+              <th>ពន្ធចំណូលជាតិ</th>
+              <th>ពន្ធសរុប (អនុវត្តភាគរយ %)</th>
+              <th>ការសំណល់ S-Corp ប្រាក់បានប្រមាណ (ក្នុងការចែកចំណូល $2.5k)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>មិនណែនាំ (ការចែកចំណូលខ្ពស់ជាងការសំណល់)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>មិនណែនាំ ($0 ការកម្រើសទទួល)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/ឆ្នាំ ប្រាក់បានប្រមាណ (កំណត់ត្រា $55,000 W-2)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/ឆ្នាំ ប្រាក់បានប្រមាណ (កំណត់ត្រា $82,500 W-2)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/ឆ្នាំ ប្រាក់បានប្រមាណ (កំណត់ត្រា $137,500 W-2)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>ប្រៀបធៀបកម្មករដែលត្រូវបានគេសម្របជាមួយអត្រាកម្មករជួរដៃ ដោយប្រើឧបករណ៍ពិសេសរបស់យើង: <a href="/1099-vs-w2-calculator/">1099 ជាមួយ W-2</a></p>
 
       <h2>ការបញ្ចូលពាក្យសេដ្រីសម្រាប់ការបង់ពាក្យសេដ្រីប្រចាំថ្នាក់បរិច្ឆេទ Form 1040-ES ឆ្នាំ 2026 និងគោលដៅរបស់ Safe Harbor</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>រូបវិកាសចូលរួមមិនបានកាត់ពន្ធពាណិជ្ជកម្មនៃពន្ធការពារនិង FICA ពីប្រអប់ Form 1099 អ្នកប្រើអ្នកត្រូវការបញ្ចូលប្រាក់ប្រាក់ក្នុងប្រអប់ប្រចាំថ្នាក់វិច្ឆិកាដោយប្រើ Form 1040-ES ប៉ុន្តះដល់ពេលកំណត់ប្រាក់ចូលចំណាយដោយមានអាចប្រាក់ចូលចំណាយទៅប្រាក់ដោយប្រាក់ចំនួន $1,000 ឬច្រើនជាងនេះ។ ការបង់ពន្ធនាយកដោយប្រើគ្រប់គ្រងសុវត្ថិភាពដើម្បីការបន្តបានដោយមិនមានការប្រាំដង។ បង់ 90% នៃពន្ធនាយកឆ្នាំ 2026 ឬ 100% នៃពន្ធនាយកឆ្នាំ 2025 (110% ប៉ុន្តះប្រាកដ AGI លើ $150,000)។</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>ត្រីមាស 2026</th>
+              <th>រយៈពេលចំណូលដែលបានគិតត្រូវ</th>
+              <th>ថ្ងៃបញ្ជារបស់ Form 1040-ES</th>
+              <th>ជំនួសទូតសាលាអាមេរិកសិក្សាអនិយាយ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>ថ្ងៃទី១ មករា ដល់ ថ្ងៃទី៣១ មីនា ២០២៦</td><td>ថ្ងៃទី១៥ មេសា ២០២៦</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>ថ្ងៃទី១ មេសា ដល់ ថ្ងៃទី៣១ មិថុនា ២០២៦</td><td>ថ្ងៃទី១៥ មិថុនា ២០២៦</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
+            <tr><td><strong>Q3</strong></td><td>ថ្ងៃទី១ មិថុនា ដល់ ថ្ងៃទី៣១ សីហា ២០២៦</td><td>ថ្ងៃទី១៥ កញ្ញា ២០២៦</td><td>IRS Direct Pay, EFTPS, ប័ត្រចុះឈ្មោះ Form 1040-ES</td></tr>
+            <tr><td><strong>Q4</strong></td><td>ថ្ងៃទី១ កញ្ញា ដល់ ថ្ងៃទី៣១ ធ្នូស ២០២៦</td><td>ថ្ងៃទី១៥ មករា ២០២៧</td><td>ដាក់បញ្ជាក់ការបង់ប្រាក់ការបញ្ជាក់ឆ្នាំ ២០២៦ និងបង់ប្រាក់នៅថ្ងៃទី១ ខែកុម្ភៈ ២០២៧</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>រយៈពេលបើកត្រឹមបន្ថែមរបស់ IRS មិនស្មើគ្នាទេ៖ តំបន់ ២ រដូវកាលត្រូវប្រាកដអាពិតនៃកាលបរិច្ឆេទនៅក្នុងរដូវកាលនេះ។ តំបន់ ៣ រដូវកាលត្រូវប្រាកដអាពិតនៃកាលបរិច្ឆេទនៅក្នុងរដូវកាលនេះ។ គណនាការបង់ប្រាក់រាលដងដែលត្រឹមត្រូវក្នុងការដកចេញពីការកាត់បង់ W-2: <a href="/quarterly-tax-calculator/">ប្រចាំត្រីប៉ារាមាយ 1040-ES</a></p>
 
       <h2>ការបម្លប់អតិបរមាននៃ Schedule C និងអតិបរមាននៃអត្រារយៈប្រើរាយការណ៍ទីពីរឆ្នាំ 2026 IRS</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>ការចែកចាយការងារដែលមានតម្លៃ $1,000 នៅក្នុង Schedule C បញ្ចប់ទាំងពីរការប្រាក់ពិន្ទុរបស់អ្នក៖ 14.13% សម្រាប់ពិន្ទុ SE ដែលមានលទ្ធផលជាមួយនឹងពិន្ទុចំណូលសហប្រតិបត្តិការនិងរដ្ឋក្រសួងដែលមានអត្ថបទផ្សេងៗ ដែលជួយរក្សាទុកប្រាក់សាច់បានចំនួន $240 ដល់ $420។ នៅឆ្នាំ 2026, អាតុលមិនរបស់ IRS គត់ដល់ $0.725 ដុល្លារ/ម៉ាយលី (មាសមករាពីថ្នាំមុនទី១ ពីថ្ងៃទី១ ដល់ថ្ងៃទី៣០) និង $0.76 ដុល្លារ/ម៉ាយលី (មាសមករាពីថ្នាំមុនទី២ ពីថ្ងៃទី១ ដល់ថ្ងៃទី៣១)។</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>ម៉ាយលេងអាកាសផ្ទាល់ខ្លួនពីរ ២០២៦:</strong> ការដឹកជញ្ញា 4,000 ម៉ាយនៅក្នុង H1 ($2,900) និង 4,000 ម៉ាយនៅក្នុង H2 ($3,040) បង្ហាញទៅបញ្ចប់នឹង $5,940 ការបន្លាញ់ក្នុង Schedule C សម្រាប់ rideshare, delivery, និង real estate។</li>
+        <li><strong>អាហារស្រុកសម្រាប់សម័យប្រើក្នុងផែនដី ($5/គុណម៉ែត្រគុណ):</strong> កន្លែងធ្វើការជាបណ្តុះជាប្រចាំដែលមានទំហំរហូតដល់ ៣០០ ក្រាប់ក្រឡា អាចឱ្យបានរហូតដល់ ១,៥០០ ដុល្លារ ដោយមិនត្រូវតែតាមដានភាគរយនៃថ្លៃប្រើប្រាស់ ឬការធ្លាក់ចុះតម្លៃ។</li>
+        <li><strong>ការធានាសុខភាពសម្រាប់អ្នកធ្វើការដោះស្រាយដែលមិនមានអ្នកជួបជាមួយ &amp; Solo 401(k):</strong> ការបង់ប្រាក់ប្រាក់ធានាសុខភាពដែលអាចប្រើបាន និងការដាក់ទុករបស់ Solo 401(k) ឬ SEP IRA ក្នុងការគិតលុយចំណាយដែលអាចប្រើបាន នឹងធ្វើឱ្យ AGI ឡើងខាងលើរបស់ the line (ទោះបីជាពួកគេមិនធ្វើឱ្យពន្ធខ្វះសម្រាប់ការគិតពន្ធរបស់ Schedule SE ទេ)។</li>
+        <li><strong>ឧបករណ៍។ មេដុកកម្មវិធី។ និងគ្រប់គ្រងគណៈអាសន្ន។</strong> លាបធូប, សេវាគ្របអាស័យដ្ឋានអាជីវកម្ម, ការគិតប្រាក់ប្រើ Stripe/PayPal, និងប្រាក់ប្រាក៊ូប្រើប្រាស់បាននៅលើ Schedule C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>ព័ត៌មានការលប់ប្រាកដនិងការផ្សព្វផ្សាយរហូតដើមដល់បច្ចុប្បន្ននៃអ្នកនៅក្នុងឧបករណ៍ដែលបានកំណត់អោយនេះ។ <a href="/self-employed-deductions-calculator/">ការបន្ថយនិងរបៀបដើម្បីទស្សនា</a></p>
 
       <h2>ពាក្យសេដ្រីសម្រាប់ការធ្វើការផ្តល់សុខនារីអាណត្តិទូត: អាមេរិក vs. អង់គ្លេស (HMRC), កាណាដា (CRA) និងអូស្ត្រាលី (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>គ្រប់គ្រងអាជីពផ្សព្វផ្សាឆ្នាំក្នុងអាមេរិកនឹងប៉ុន្តែក្នុងប្រទេសក្រោយមិនជានិច្ចទាំងអស់។ ការគ្រប់គ្រងនេះកំពុងប្រើក្រុមប្រើសម្រាប់ HMRC (អង់គ្លេស), CRA (កាណាដា), និង ATO (អូស្ត្រាលី) ជាក្រុងក្នុងការគ្រប់គ្រងនៃ IRS នៅអាមេរិក 2026។</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>ដប់លើកសរុប (2026-27)</th>
+              <th>អតិបរមាពិនិត្យឧបសគ្គ / BPA</th>
+              <th>ពិនិត្យសង្គម / សុខភាពសម្រាប់អ្នកដឹងចិត្តការងារ</th>
+              <th>ឧទាសរបស្រាប់ពិនិត្យ និងអតិបរមាអាយុករណ៍</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>សហរដ្ឋអាមេរិក (IRS 2026)</strong></td><td>$16,100 ការដកចំណាយស្ថិត (មួយឯង) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 ចំណេញផ្សេងៗ (0% រដ្ឋ): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>អង្គលិច (HMRC 2026/27)</strong></td><td>£12,570 ការអនុញ័យផ្ទាល់ខ្លួន (ហួសហេតុឡើងលើ £100k)</td><td>ថ្នាក់ទី 4 NIC: 6% (£12,570 ដល់ £50,270) + 2% ខាងលើ</td><td>£60,000 profit: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>កាណាដា (CRA 2026, ON)</strong></td><td>CA$16,452 ប្រាក់បន្ទប់សាលាក្នុងប្រទេស (ប្រអប់ 14% ប្រចាំក្រោយក្រងបច្ចុប្បន្ន)</td><td>CPP 11.90% ($3,500 ដល់ $74,600 YMPE, អតិបរមា $8,461)</td><td>ប្រាក់ដែលបានរហ័ស CA$80,000 (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>អូស្ត្រាលី (ATO 2026-27)</strong></td><td>កំណត់ចំនួនទទួលមិនគ្រប់គ្រងទាក់ទងទាក់ទង A$18,200 (អត្រាការកម្រិតទី 3)</td><td>2.0% ពិន្ទុមេឌីការ (បន្ថែមឡើងលើ A$27,222)</td><td>ចំណេញផ្សេងៗ A$100,000 A$22,520 (22.5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>គ្រប់គ្រងពាក្យសេដ្រី 1099-NEC, 1099-K និងគ្រប់គ្រងពាក្យសេដ្រីសម្រាប់ការធ្វើការអាចចូលរួម (Uber, DoorDash, Etsy និង Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>រាល់ថ្នាក់អាចមាននៅលើ Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay), ឬ Form 1099-MISC របស់អ្នក ប្រសិនបើប្រាក់ប្រាប់សរុបក្នុងមួយឆ្នាំប៉ុន្តាមលើកទី៤ហ្នឹងដូឡា របស់អ្នកនឹងបញ្ចូលវិជ្ជាសាល់ការងាររបស់អ្នកទៅលើ Schedule C។</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>ការដឹកជញ្ជូន និង ការផ្ទេរ (Uber, Lyft, DoorDash, Instacart)</strong> រាយការណ៍ប្រាក់ចំណូលទូទៅពីវេទិកាផ្ទាល់ខ្លួនជាមួយជំនួយផ្តល់លើ Schedule C បន្ថែមទៀតដកចេញម៉ាយធ្វើការងារ IRS H1/H2 ងាយសម្រាប់ការងារ ងាយសេវាកម្ម និងការចំណាយកម្ពស់ទូរស័ព្ទដៃសម្រាប់ការងារ។</li>
+        <li><strong>អាជីវកម្មអេ-កម្មសេវា &amp; អ្នកបង្កើតមុខងារ (Etsy, Shopify, YouTube, Upwork):</strong> លប់តម្លៃសច្ចាត្រដើមមុខសញ្ញា សារសាលា ការបុប្បន្ត ការចាប់ផ្តើមប្រាក់ប្រាក៊ាន ការសម្រាប់ក្នុងម៉ាស៊ីនគ្រឿង និងឧបករណ៍ក្រាមេឫស្តី ឬស្ទុដីអាវិការាយន្ត។</li>
+        <li><strong>ការអាកាសចរណ៍ស្តាយរហូតដើមដែលមានលក្ខណៈពិសេស (Airbnb, VRBO):</strong> ការអាកាសចរណ៍ស្តាយរហូតដើមដែលមានលក្ខណៈពិសេសត្រូវបានរាយការណ៍នៅលើ Schedule E ដោយគ្មានការកំណត់ពន្ធការពារ Schedule SE ដោយជ្រើសរើស។ ការអាកាសចរណ៍ស្តាយរហូតដើមដែលមានសេវាជំនួយអតិបរមាជាងទំព័រនេះត្រូវបានប្រើការណ៍នៅលើ Schedule C។</li>
       </ul>
     </article>
 

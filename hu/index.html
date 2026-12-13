@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Ausztria (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">$85 000 bruttó haszonnál egy S-Corp választékkal ~$46 750 megbízható W-2 bérlet FICA-kedvezményt jelenthet ~$4 857/év (~$2 357 nettó ~$2 500 payroll/1120-S felügyelet után).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Összeg másolása</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Önműködő bruttó bevétel</td><td class="num">$100,000</td></tr>
+              <tr><td>Cégbérleti kiadások</td><td class="num">-$15,000</td></tr>
+              <tr><td>Netto vállalati haszon</td><td class="num">$85,000</td></tr>
+              <tr><td>Adózható SE alap (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Bűntetési adó (12,4% $184 500-ig)</td><td class="num">$9,734</td></tr>
+              <tr><td>Orvosi adó (2,9% + 0,9% További)</td><td class="num">$2,276</td></tr>
+              <tr><td>Fel fele SE adókivonat</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI kivonat (199A. §)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Fédi áfa (1099 rész)</td><td class="num">$5,790</td></tr>
+              <tr><td>Állami áfa (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Összes estimated adó</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Nettó take-home haszon</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimple építette meg és ellenőrizte az IRS Publikáció 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 és ATO 2026-27 ütemezései alapján. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Szerző és ellenőrzés:</strong> Akshay Pimple építette meg és ellenőrizte az IRS Publikáció 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 és ATO 2026-27 ütemezései alapján. Lásunk <a href="/about/">Részletek és számítási módszertan</a> oldal, vagy nyissa meg a dedikált számológépeket: <a href="/quarterly-tax-calculator/">Nehéz 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Kedvezmények és Kilométerszámítás</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Teljes 2026-os önállóan tevékenykedő és 1099 adóútmutató (képletek, adótáblázatok és példaszámítások)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Hogyan számoljuk ki a 2026-os önműködő és 1099 adókat (USA, UK, CA &amp; AU)</h2>
+      <p>A magánmunkáltó adóinak pontos becslése azt jelenti, hogy különválassza a vállalati egyenértékű Szociális Biztonsági és Orvosi Biztosítás adókat a progreszív szövetségi és állami adóbraktáktól. A legtöbb online eszköz sikertelenül hagyja ki a 92,35%-os Schedule SE módosítást, figyelmen kívül hagyja a 20%-os Section 199A QBI vonatkozatot, vagy kétszer számolja a Szociális Biztonsági adót, ha már W-2 állást is tart.</p>
 
       <h2>Mennyi az önálló adó $30k, $50k és $100k-nál?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>Egyetleneknek nyitóadóssal rendelkező állami adóbraktában 2026-ban, a 20% QBI vonatkozattal, a $30.000 bruttó profitra (17,27%), a $50.000 bruttó profitra (19,46%) és a $100.000 bruttó profitra (22,36%) teljes szövetségi és magánmunkáltó adó $5.181, $9.732 és $22.365. California vagy New York állami adó hozzáadása 3%-os és 7%-os tartalommal növeli az összelihetőséget.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>$30,000 nettó profit (egyedülálló, 0% államadó)</h3><p>Az SE adó $4,239 (14,13%), ami $2,119-os fél-SE levonást és $2,356-os QBI-levonást eredményez. A adható bevétel $9,424-re csökken, így csak $942 federal adó és $5,181 összes adó keletkezik ($1,295 negyedévente).</p></div>
+        <div class="eave-box"><h3>$50,000 nettó profit (egyedülálló, 0% államadó)</h3><p>Az SE adó $7,065, a fél-SE $3,532, a QBI pedig $6,074-et vesz le. A $16,100-os szabványos lejárat után $24,294 a 10% és 12% federal adótartományba esik, ami $2,667 federal adót és $9,732 összes adót eredményez ($2,433 negyedévente).</p></div>
+        <div class="eave-box"><h3>$100,000 nettó profit (egyedülálló, 0% államadó)</h3><p>Az SE adó $14,130 ($7,065-os fél-SE levonással), a QBI $15,367-et vesz le, és az adható bevétel $61,468-ra kerül. A federal adó $8,235, összesen $22,365 adó (22,36% érvényes adórata, $5,591 negyedévente).</p></div>
+        <div class="eave-box"><h3>$400 bejelentési határ vs. 1099 határ</h3><p>Schedule SE adatot fizetni kell, ha az éves nettó profit eléri a 400 dollárt, még akkor is, ha nem kap Form 1099-NEC, 1099-MISC vagy 1099-K dokumentumot DoorDash, Uber, Etsy, Upwork vagy Airbnb-től. A bruttó bevétel maga nem indít adót, ha a legitim Schedule C kiadások a nettó profitt 400 dollár alá szorítják.</p></div>
       </div>
 
       <h2>Miért egyenlő a 15,3%-os SE ráta a nettó profit 14,13%-os hatékony rátaival</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>A jogszabályi amerikai önfoglalkoztatási adó 15,3% (12,4% szociális biztonsági hozzájárulás és 2,9% Medicare), de a Schedule SE ezt a 15,3%-ot csak a nettó üzleti profit 92,35%-ára alkalmazza. Mivel 0,153 * 0,9235 = 0,1412955, a valódi hatékony önfoglalkoztatási adó a nettó Schedule C profitra 14,13% a szociális biztonsági korlátig.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>1. lépés (Nettó bevétel): SE alap = Nettó profit * 0,9235 (érvényes, ha a Nettó profit &gt;= $400)</code><br>
+        <code>2. lépés (Szociális Biztosítás 12,4%): SS adó = min(SE alap, max(0, $184 500 - W2 bér)) * 0,124</code><br>
+        <code>3. lépés (Medicare 2,9% + 0,9%): Medicare = (SE alap * 0,029) + További Medicare 0,9% a $200e/$250e felett</code><br>
+        <code>4. lépés (Fél-SE beállítás): Levonomható SE = (SS adó + Medicare 2,9%) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Miért szorozza az IRS 92,35%-al, helyette 100%-al? A hagyományos W-2 állami dolgozók nem fizetik be az állami adót vagy a FICA-t a 7,65%-os munkaadói adószámukra, amit az állítólagukra fizetnek. Független munkáltatóknak 7,65%-os kedvezményt adnak el a SE adószámítás előtt (100% - 7,65% = 92,35%), valamint egy fölébb vonható levonás a kapott SE adóról félre, hogy a egyéni vállalkozók W-2 bérlési szerkezetekkel egyformák legyenek.</p>
 
       <h2>2026 évi Szövetségi Bevételi Adócsomagok, W-2 Koordináció és 20%-os QBI Kettvágás</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>A saját SE adószámának félének levonása után, Solo 401(k) hozzájárulások és önkéntelen egészségbiztosítás teljes bevételeből, az országos állami adó 2026-es fokozatos ájlai (10%-ig 37%-ig) alkalmazása a 2026-es szabványos levonás ($16 100 Egyéni, $32 200 Együttesen nyilvántartott, $24 150 Fejlesztői főnök) fölé történik. legtöbb Schedule C vállalkozás is levonja legfeljebb 20% a minősített vállalkozási bevételekről Section 199A alapján.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026-os adórata</th>
+              <th>Egyedülálló (Szabványos lejárat: $16 100)</th>
+              <th>Házastársak közös bejelentése ($32 200)</th>
+              <th>Családfő ($24 150)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Felett $640 600</td><td>Felett $768 700</td><td>Felett $640 600</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Hogyan koordinálják a W-2 bérek a $184 500-os Szociális Biztosítási korlátot</h3>
+      <p>Sok tanácsadó és gig munka Vállalati W-2 állás mellett 1099-NEC projekteket is végez. 2026-ban az IRS szociális biztosítási bázis limitje 184 500 dollár a kombinált Vállalati és önálló bevétel esetén. 150 000 dollár Vállalati bér mellett 100 000 dollár nettó 1099 profit csak 34 500 dollárt veszélyeztet 12,4% szociális biztosítási adóval (4 278 dollár), valamint 2,9% Medicare-ot (2 678 dollár) és 0,9% További Medicare-ot (381 dollár), így összesen 7 337 dollár önálló adó keletkezik 14 130 dollár helyett.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% QBI Deduction (Section 199A) Határok</h3>
+      <p>A 199A szakasz Kvalifikált Vállalati Bevétel leírása 20%-os csökkentést biztosít a nettó Schedule C vállalati bevételből (fél önálló adó, Solo 401(k) és önálló egészségbiztosítás után) vagy 20%-ot a QBI elötti adózható bevételből, attól függően, melyik kisebb. A teljes 20%-os QBI a 201 775 dollárnál alacsonyabb Egyedülálló/HoH és 403 500 dollárnál alacsonyabb MFJ adózható bevétel esetén vonatkozik.</p>
 
       <h2>Elég-e a 25% szabály a szabadúszók és független szerződők számára?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>A népszerű 25% szabály gyakorlati mentési rövidút, amikor egy egyedülálló vállalkozó 50 000 és 100 000 dolláros bevételt szerez egy bevételt nem adó államban vagy erős Schedule C levonásokra jogosult. 85 000 dolláros nettó profit esetén California-ban a teljes adó 21 158 dollár (24,9%), míg a magas bevételekkel rendelkezőek 9%-nál vagy magasabb állami adóban 30%-ot és 35%-ot éreznek.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Felvesz 18%-ot 22%-ot:</strong> Oldalprojektek alacsony nettóprofit alatt $45.000-ban állami adómentes államokban (TX, FL, WA, NV, TN, SD, WY, AK, NH), vagy azoknak, akiknek nehezen levonható kilométer-deduction van.</li>
+        <li><strong>Felvesz 25%-ot 28%-ot:</strong> Teljes munkaidős szabadúszók, akik $60.000-$120.000 nettóprofitot szereznek közepes adóállami államokban (CO, IL, NC, PA, AZ, GA).</li>
+        <li><strong>Felvesz 30%-ot 35%-ot:</strong> Folyószerződők, akik nettóprofitot szereznek $130.000 fölé, akik élnek CA, NY, NJ, OR, MN vagy DC-ben, vagy akik 1099 bevételt tettek fel egy magas W-2 bér mellett.</li>
       </ul>
 
       <h2>S-Corp választás vs. egyéni vállalkozó LLC: Mikor takarít meg adóval a cégalkotás?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Az S-Corp adózati választék kiválasztása IRS Form 2553 formájában általában akkor hoz webes adófogadék megtakarítást, ha egyéges éves nettó profitja meghaladja a 75 000 és 90 000 dollárt. Ehelyett 14,13%-os SE adó minden dollárra a 184 500 dolláros határig, egy S-Corp a senséges W-2 bírsági bérbe osztja a profitot, és az elosztások FICA adótól mentesek.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Nettóprofit (Egyéni, 0% Állami Adó)</th>
+              <th>Sole Prop SE Adó</th>
+              <th>Fédi Állami Adó</th>
+              <th>Összes Adó (Eff. %)</th>
+              <th>Értékesített S-Corp Mentés (After $2.5k Overhead)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Nem javasolt (az overhead meghaladja a mentést)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Nem javasolt ($0 nettó nyereség)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3.215/év net (feltételezve $55.000 W-2 bér)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6.072/év net (feltételezve $82.500 W-2 bér)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6.314/év net (feltételezve $137.500 W-2 bér)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Hasonlítsd össze az employee-egyenlő csomagokat a contractor napi díjainkkal a specialized eszközzel: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026-os 1040-ES negyedéves becsült adóhatáridők és biztonsági határ szabályok</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Mivel az ügyfelek nem vonnak le bevételeket vagy FICA adókat a Form 1099 fizetésekről, az IRS negyedéves becsült fizetéseket vár a Form 1040-ES használatával, ha a bejelentkezéskor $1 000 vagy több adót kell fizetnie. Kerülje a büntetéseket a Safe Harbor szabály szerint, ha 90%-ot fizet a 2026-os adóról vagy 100%-ot a 2025-os összes adóról (110% $150k AGI felett).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 negyedéves</th>
+              <th>Befektetési időszak</th>
+              <th>Form 1040-ES határideje</th>
+              <th>IRS online fizetési lehetőségek</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>2026. január 1. – március 31.</td><td>2026. április 15.</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>2026. április 1. – május 31.</td><td>2026. június 15.</td><td>IRS Direct Pay, EFTPS, kártya/digitalis pénztárca</td></tr>
+            <tr><td><strong>Q3</strong></td><td>2026. június 1. – augusztus 31.</td><td>2026. szeptember 15.</td><td>IRS Direct Pay, EFTPS, Form 1040-ES fizetési lap</td></tr>
+            <tr><td><strong>Q4</strong></td><td>2026. szeptember 1. – december 31.</td><td>2027. január 15.</td><td>Vagy a teljes 2026-os adóbevallás leadása és fizetése 2027. február 1-ig</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>Az IRS negyedéves időszakai nem egyenlők: Q2 csak április és májusot tartalmaz, míg Q3 június-tól augusztusig tart. Számítsa ki pontos részfizetését a W-2 tartózkodás levonása után: <a href="/quarterly-tax-calculator/">Nehéz 1040-ES</a></p>
 
       <h2>Legfőbb Schedule C levonások és a 2026-os IRS szabványos kilométerarány</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Minden $1 000-es Schedule C üzleti leírás csökkenti a 14,13% hatékony SE adót és a határos fed. és államadókat, általában $240 és $420 közötti pénzügyi megtakarítást eredményezve. 2026-ban az IRS kilométerdíjak $0,725/km (H1 jan-jun) és $0,76/km (H2 júl-dec).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Dupla 2026-os üzleti kilométerdíjazás:</strong> 4 000 mérföld vezetés az első félévben (2 900 dollár) és 4 000 mérföld a második félévben (3 040 dollár) 5 940 dolláros Schedule C-költséget eredményez rideshare, kiszállítás és ingatlanüzlet esetén.</li>
+        <li><strong>Egyszerűsített otthoni irodai támogatás (5 dollár/négyzetláb):</strong> Kizárólagos és rendszeres munkahely akár 300 négyzetlábig akár 1 500 dollárt adhat, anélkül, hogy az üzemanyag- vagy értékcsökkenési arányokat nyomon követné.</li>
+        <li><strong>Önálló egészségbiztosítás és Solo 401(k):</strong> A jogoros orvosi prémiumok valamint a Solo 401(k) vagy SEP IRA befizetések csökkentik az AGI-t a vonal felett (azonban nem csökkik a Schedule SE adót).</li>
+        <li><strong>Eszközök, Szoftver &amp; Kereskedelmi díjak:</strong> Laptopok, felhő-hozzáférés, Stripe/PayPal feldolgozási díjak és felelősségbiztosítási biztosítás közvetlenül vonható le Schedule C-hez.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Próbálja meg pontosan kiszámolni a levonásait és az H1/H2 kilométerszámok felosztását a specialized eszközünkben: <a href="/self-employed-deductions-calculator/">Kedvezmények és Kilométerszámítás</a></p>
 
       <h2>Nemzeti szoftverfejlesztő adó: US vs. UK (HMRC), Kanada (CRA) &amp; Ausztrália (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>A sajátállami adózási szabályok drasztikusan eltérnek Egyesült Államok kívül, ezért a kalkulátornk rendelkezik HMRC (UK), CRA (Kanada) és ATO (Ausztria) dedikált fülökkel, mellett az amerikai IRS 2026 szabályokkal is.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Jogszék (2026-27)</th>
+              <th>Adómentes határérték / BPA</th>
+              <th>Önálló társadalmi / egészségügyi adó</th>
+              <th>Működési példa Adó és Hatékonysági ráta</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Egyesült Államok (IRS 2026)</strong></td><td>$16,100 Általános levonás (Egyén) + 20% QBI</td><td>15.3% Önálló vállalkozói a 92.35%-ra ($184,500 SS határ)</td><td>$100,000 profit (0% állam): $22,365 (22.4%)</td></tr>
+            <tr><td><strong>Egyesült Királyság (HMRC 2026/27)</strong></td><td>£12,570 Személyi levonási engedély (csökken £100-en át)</td><td>Osztály 4 NIC: 6% (£12,570-ig £50,270-ig) + 2% fölötte</td><td>£60,000 profit: £13,889 (23.1%)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$16,452 Fédrális BPA (14% legalsó oszlop)</td><td>CPP 11.90% ($3,500-ig $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): CA$21,201 (26.5%)</td></tr>
+            <tr><td><strong>Ausztrália (ATO 2026-27)</strong></td><td>A$18 200 adómentes határ (3. fázisú adórendszer)</td><td>2,0% Medicare-díj (A$27 222 felett fokozatosan érvényes)</td><td>A$100 000 profit: A$22 520 (22,5%)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K és Gig-economi adó szabályok (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Bár a bevétel Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) vagy Form 1099-MISC-en érkezik, a adózható önálló bevétel Schedule C-re kerül, ha az éves nettó profit eléri a 400 dollárt.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Utasszállítás és kiszállítás (Uber, Lyft, DoorDash, Instacart):</strong> Nyilatkoztassa a platform által fizetett bruttó összeget és a baksiseket Schedule C-n, majd vonja le az H1/H2 IRS üzleti kilométereket, a szolgáltatási díjakat és az üzleti mobil előfizetési költségeket.</li>
+        <li><strong>E-kereskedelem és tartalomteremtők (Etsy, Shopify, YouTube, Upwork):</strong> Vonja le az eladott áruk költségét, a postázást, a csomagolást, a listázási díjakat, a szoftver-előfizetéseket és a kamerai vagy stúdióberendezéseket.</li>
+        <li><strong>Rövidtávú bérlés (Airbnb, VRBO):</strong> A passzív bérlések általában Schedule E-n kerülnek jelentésre Schedule SE adó nélkül, míg a vendégekhez jelentős szolgáltatásokkal kapcsolatos tartókozások Schedule C alá tartoznak.</li>
       </ul>
     </article>
 

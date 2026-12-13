@@ -144,7 +144,7 @@
       <button type="button" class="tab-btn active" data-country="us" role="tab" aria-selected="true">US (IRS 2026)</button>
       <button type="button" class="tab-btn" data-country="uk" role="tab" aria-selected="false">UK (HMRC 2026/27)</button>
       <button type="button" class="tab-btn" data-country="ca" role="tab" aria-selected="false">Canada (CRA 2026)</button>
-      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australia (ATO 2026-27)</button>
+      <button type="button" class="tab-btn" data-country="au" role="tab" aria-selected="false">Australien (ATO 2026-27)</button>
     </div>
 
     <section id="calculator" class="calc-shell" aria-label="Interactive Self-Employed Tax Calculator">
@@ -269,7 +269,7 @@
           </div>
         </div>
 
-        <div id="scorp-callout" class="callout-scorp">At $85,000 net profit, an S-Corp election with a ~$46,750 reasonable W-2 salary could reduce FICA by ~$4,857/yr (~$2,357 net after ~$2,500 payroll/1120-S overhead).</div>
+        <div id="scorp-callout" class="callout-scorp">Vid $85 000 nettofortjänst kan ett S-bolagsval med en ~$46 750 rimlig W-2-lön minska FICA med ~$4 857/år (~$2 357 netto efter ~$2 500 löneadministration/1120-S-kostnader).</div>
 
         <div class="action-row">
           <button id="btn-copy-summary" type="button" class="btn-primary">Kopiera sammanfattning</button>
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Self-Employed Revenue</td><td class="num">$100,000</td></tr>
-              <tr><td>Business Expenses</td><td class="num">-$15,000</td></tr>
-              <tr><td>Net Business Profit</td><td class="num">$85,000</td></tr>
-              <tr><td>Taxable SE Base (92.35%)</td><td class="num">$78,498</td></tr>
-              <tr><td>Social Security Tax (12.4% up to $184,500)</td><td class="num">$9,734</td></tr>
-              <tr><td>Medicare Tax (2.9% + 0.9% Addl)</td><td class="num">$2,276</td></tr>
-              <tr><td>Half-SE Tax Deduction</td><td class="num">-$6,005</td></tr>
-              <tr><td>20% QBI Deduction (Sec. 199A)</td><td class="num">-$12,579</td></tr>
-              <tr><td>Federal Income Tax (1099 Portion)</td><td class="num">$5,790</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">$3,358</td></tr>
-              <tr class="row-highlight"><td>Total Estimated Tax</td><td class="num">$21,158</td></tr>
-              <tr class="row-highlight"><td>Take-Home Net Profit</td><td class="num">$63,842</td></tr>
+              <tr><td>Bruttoselvständig intäkt</td><td class="num">$100,000</td></tr>
+              <tr><td>Affärskostnader</td><td class="num">-$15,000</td></tr>
+              <tr><td>Nettotillgång för företag</td><td class="num">$85,000</td></tr>
+              <tr><td>Skattbar SE-bas (92,35%)</td><td class="num">$78,498</td></tr>
+              <tr><td>Socialskatt (12,4% upp till $184 500)</td><td class="num">$9,734</td></tr>
+              <tr><td>Medicinsk skatt (2,9% + 0,9% Extra)</td><td class="num">$2,276</td></tr>
+              <tr><td>Hälften av SE-skatt-avdrag</td><td class="num">-$6,005</td></tr>
+              <tr><td>20% QBI-avdrag (Avsnitt 199A)</td><td class="num">-$12,579</td></tr>
+              <tr><td>Federal inkomstskatt (1099-delen)</td><td class="num">$5,790</td></tr>
+              <tr><td>Statsinkomstskatt (CA)</td><td class="num">$3,358</td></tr>
+              <tr class="row-highlight"><td>Total skattad uppskattning</td><td class="num">$21,158</td></tr>
+              <tr class="row-highlight"><td>Uttagande nettotillgång</td><td class="num">$63,842</td></tr>
             </tbody>
           </table>
         </div>
@@ -326,172 +326,160 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Byggd och verifierad av Akshay Pimple mot IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 och ATO 2026-27 scheman. See our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/quarterly-tax-calculator/">Quarterly 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Deductions &amp; 2026 Mileage</a>, and <a href="/1099-vs-w2-calculator/">1099 vs W-2 Break-Even</a>.</p>
+      <p><strong>Författare &amp; verifiering:</strong> Byggd och verifierad av Akshay Pimple mot IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026 och ATO 2026-27 scheman. Se vår <a href="/about/">Om &amp; formelmetodik</a> sida eller öppna dedikerade kalkylatorer: <a href="/quarterly-tax-calculator/">Kvartalsvis 1040-ES</a>, <a href="/self-employed-deductions-calculator/">Avdrag &amp; Mil</a>, <a href="/1099-vs-w2-calculator/">1099 vs W-2</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>Komplett 2026-guide för egenföretagare och 1099-skatt (formler, skatteskalor och räkneexempel)</h2>
-      <p>Estimating self-employed taxes accurately means separating payroll-equivalent Social Security and Medicare taxes from progressive federal and state income tax brackets. Most online tools fail by skipping the 92.35% Schedule SE adjustment, ignoring the 20% Section 199A QBI deduction, or double-charging Social Security when you already hold a W-2 job. Below is the complete 2026 numerical framework powering this calculator.</p>
+      <h2>Så här beräknar du självständiga och 1099-skatter 2026 (US, UK, CA &amp; AU)</h2>
+      <p>Att uppskatta självständiga skatter noggrant betyder att skilja lönereknad Socialförsäkring och Medicare från progressiva federala och statliga inkomstskatteskalor. De flesta nätbaserade verktygen misslyckas genom att hoppa över 92,35 % justeringen för Schedule SE, förbise den 20 % avdragsgilla QBI-avdraget enligt avsnitt 199A eller dubbelräkna Socialförsäkring när du redan har ett W-2-jobb. Här är det fullständiga 2026 numeriska ramverket som driver denna räknare.</p>
 
       <h2>Hur mycket är egenföretagarskatt vid 30 000, 50 000 och 100 000?</h2>
-      <p>For a single filer in a zero-income-tax state claiming the 2026 standard deduction ($16,100) and the 20% QBI deduction, total federal plus self-employment tax equals <strong>$5,181</strong> on $30,000 net profit (17.27%), <strong>$9,732</strong> on $50,000 net profit (19.46%), and <strong>$22,365</strong> on $100,000 net profit (22.36%). Adding state income tax in California or New York increases total liability by 3% to 7%.</p>
+      <p>En ensam skattskyldig i en stat med noll inkomstskatt som kräver den 2026 standardavdrag ($16 100) och den 20 % QBI-avdraget medför att total federal samt självständighetsskatt blir $5 181 på $30 000 nettointäkt (17,27 %), $9 732 på $50 000 nettointäkt (19,46 %) och $22 365 på $100 000 nettointäkt (22,36 %). Att lägga till statlig inkomstskatt i Kalifornien eller New York ökar total skatt med 3 % till 7 %.</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$30,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax hits $4,239 (14.13%), giving a $2,119 half-SE deduction and $2,356 QBI deduction. Taxable income drops to $9,424, producing just $942 in federal income tax and <strong>$5,181 total tax</strong> ($1,295 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$50,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax equals $7,065, half-SE equals $3,532, and QBI removes $6,074. After the $16,100 standard deduction, $24,294 faces the 10% and 12% federal brackets for $2,667 federal tax and <strong>$9,732 total tax</strong> ($2,433 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Net Profit (Single, 0% State)</h3>
-          <p>SE tax reaches $14,130 ($7,065 half-SE deduction), QBI removes $15,367, and taxable income lands at $61,468. Federal income tax adds $8,235 for <strong>$22,365 total tax</strong> (22.36% effective rate, $5,591 per quarter).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$400 Filing Floor vs. 1099 Threshold</h3>
-          <p>You owe Schedule SE tax once annual net profit reaches <strong>$400</strong>, even without receiving Form 1099-NEC, 1099-MISC, or 1099-K from DoorDash, Uber, Etsy, Upwork, or Airbnb. Gross receipts alone do not trigger tax if legitimate Schedule C expenses push net profit below $400.</p>
-        </div>
+        <div class="eave-box"><h3>30 000 kr nettovinst (ensamstående, 0 % statlig skatt)</h3><p>SE-skatt blir 4 239 kr (14,13 %), vilket ger ett halvt SE-avdrag på 2 119 kr och ett QBI-avdrag på 2 356 kr. Skattepliktig inkomst sjunker till 9 424 kr, vilket ger endast 942 kr i federal inkomstskatt och 5 181 kr i total skatt (1 295 kr per kvartal).</p></div>
+        <div class="eave-box"><h3>50 000 kr nettovinst (ensamstående, 0 % statlig skatt)</h3><p>SE-skatt uppgår till 7 065 kr, halva SE-skatt till 3 532 kr, och QBI tar bort 6 074 kr. Efter standardavdraget på 16 100 kr beskattas 24 294 kr enligt de federala skattesatserna 10 % och 12 % för 2 667 kr i federal skatt och 9 732 kr i total skatt (2 433 kr per kvartal).</p></div>
+        <div class="eave-box"><h3>100 000 kr nettovinst (ensamstående, 0 % statlig skatt)</h3><p>SE-skatt når 14 130 kr (7 065 kr halvt SE-avdrag), QBI tar bort 15 367 kr, och skattepliktig inkomst hamnar på 61 468 kr. Federal inkomstskatt tillkommer med 8 235 kr för 22 365 kr i total skatt (22,36 % effektiv skattesats, 5 591 kr per kvartal).</p></div>
+        <div class="eave-box"><h3>400 kr deklarationsgräns vs. 1099-tröskel</h3><p>Du måste betala Schedule SE-skatt när årlig nettovinst når 400 dollar, även om du inte får Formulär 1099-NEC, 1099-MISC eller 1099-K från DoorDash, Uber, Etsy, Upwork eller Airbnb. Bruttointäkter utlöser inte skatt om legitima Schedule C-utgifter pressar nettovinsten under 400 dollar.</p></div>
       </div>
 
       <h2>Varför 15,3 % SE-sats motsvarar en effektiv 14,13 % på nettovinst</h2>
-      <p>The statutory US self-employment tax rate is 15.3% (12.4% Social Security plus 2.9% Medicare), yet Schedule SE applies that 15.3% only to 92.35% of your net business profit. Because <code>0.153 * 0.9235 = 0.1412955</code>, the true effective self-employment tax rate on net Schedule C profit is <strong>14.13%</strong> up to the Social Security wage cap.</p>
+      <p>Den lagstadgade amerikanska egenföretagarskatten är 15,3 % (12,4 % social trygghet plus 2,9 % Medicare), men Schedule SE tillämpar 15,3 % endast på 92,35 % av din nettovinst från företaget. Eftersom 0,153 * 0,9235 = 0,1412955, är den verkliga effektiva egenföretagarskatten på nettovinsten från Schedule C 14,13 % upp till taket för social trygghet.</p>
 
       <div class="formula-box">
-        <strong>Step 1 (Net Earnings):</strong> <code>SE Base = Net Profit * 0.9235</code> (applies when Net Profit &gt;= $400)<br>
-        <strong>Step 2 (Social Security 12.4%):</strong> <code>SS Tax = min(SE Base, max(0, $184,500 - W2 Wages)) * 0.124</code><br>
-        <strong>Step 3 (Medicare 2.9% + 0.9%):</strong> <code>Medicare = (SE Base * 0.029) + Addl Medicare 0.9% above $200k/$250k</code><br>
-        <strong>Step 4 (Half-SE Adjustment):</strong> <code>Deductible SE = (SS Tax + Medicare 2.9%) * 0.50</code>
+        <code>Steg 1 (Nettointäkter): SE-bas = Nettovinst * 0,9235 (gäller när nettovinst &gt;= 400 kr)</code><br>
+        <code>Steg 2 (Social trygghet 12,4 %): SS-skatt = min(SE-bas, max(0, 184 500 kr - W-2-löner)) * 0,124</code><br>
+        <code>Steg 3 (Medicare 2,9 % + 0,9 %): Medicare = (SE-bas * 0,029) + Ytterligare Medicare 0,9 % över 200 000 kr / 250 000 kr</code><br>
+        <code>Steg 4 (Halv-SE-justering): Avdragsgill SE-skatt = (SS-skatt + Medicare 2,9 %) * 0,50</code>
       </div>
 
-      <p>Why does the IRS multiply by 92.35% instead of 100%? Traditional W-2 employees do not pay income tax or FICA on the 7.65% payroll tax match their employer pays on their behalf. Giving independent contractors a 7.65% discount before computing SE tax (`100% - 7.65% = 92.35%`) plus an above-the-line deduction for half of the resulting SE tax keeps sole proprietors on par with W-2 compensation structures.</p>
+      <p>Varför multiplicerar IRS med 92,35 % istället för 100 %? Traditionella W-2-utgångspersoner betalar inte inkomstskatt eller FICA på den 7,65 % arbetsgivaravgift de betalar på deras vägnar. Att ge oberoende entreprenörer en 7,65 % rabatt innan SE-skatt beräknas (100 % - 7,65 % = 92,35 %) samt en ovan-linje-avdrag för hälften av den resulterande SE-skatten håller enskilda näringsidkare jämställda med W-2-lönestrukturer.</p>
 
       <h2>2026 federala inkomstskatteskalor, W-2-koordinering och 20 % QBI-avdrag</h2>
-      <p>After subtracting half of your self-employment tax, Solo 401(k) contributions, and self-employed health insurance from total income, federal income tax applies across seven 2026 progressive brackets (10% to 37%) above the 2026 standard deduction ($16,100 Single, $32,200 Married Filing Jointly, $24,150 Head of Household). Most Schedule C businesses also deduct up to 20% of qualified business income under Section 199A.</p>
+      <p>Efter att dragit bort hälften av din självständighetsskatt, Solo 401(k)-avgifter och självständiga sjukförsäkringar från total inkomst, tillämpas federal inkomstskatt över sju 2026 progressiva skattekupper (10 % till 37 %) ovanför 2026 standardavdrag ($16 100 ensam, $32 200 gift tillsammans, $24 150 Hov över hushållet). De flesta Schema C-företag drar också av upp till 20 % av kvalificerad näringsverksamhet enligt avsnitt 199A.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Tax Rate</th>
-              <th>Single (Std Ded: $16,100)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026 skattesats</th>
+              <th>Ensamstående (standardavdrag: 16 100 kr)</th>
+              <th>Gifta som deklarerar tillsammans (32 200 kr)</th>
+              <th>Hushållsförsörjare (24 150 kr)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>Över 640 600 kr</td><td>Över 768 700 kr</td><td>Över 640 600 kr</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>How W-2 Wages Coordinate the $184,500 Social Security Cap</h3>
-      <p>Many consultants and gig workers keep a W-2 day job alongside 1099-NEC projects. In 2026, the IRS Social Security wage base limit is <strong>$184,500</strong> across all combined W-2 and self-employed earnings. Suppose you earn <strong>$150,000</strong> in W-2 wages and <strong>$100,000</strong> in net 1099 profit as a Single filer in Texas. Your W-2 job already consumes $150,000 of the cap, leaving only <code>$184,500 - $150,000 = $34,500</code> exposed to the 12.4% Social Security tax ($4,278 instead of $11,451). Your $92,350 SE base still owes the uncapped 2.9% Medicare tax ($2,678) plus 0.9% Additional Medicare tax on combined earned income exceeding $200,000 ($381), yielding <strong>$7,337 total SE tax</strong> rather than $14,130.</p>
+      <h3>Hur W-2-löner samordnar 184 500 kr-taket för social trygghet</h3>
+      <p>Många konsulter och gig-arbetare kombinerar ett W-2-dagjobb med 1099-NEC-projekt. År 2026 är IRS Social Security-lönebasgränsen 184 500 dollar för kombinerade W-2- och egenföretagarinkomster. Att tjäna 150 000 dollar i W-2-lön plus 100 000 dollar i netto 1099-vinst lämnar endast 34 500 dollar exponerat för 12,4 % Social Security (4 278 dollar), plus 2,9 % Medicare (2 678 dollar) och 0,9 % Additional Medicare (381 dollar), vilket ger totalt 7 337 dollar i SE-skatt istället för 14 130 dollar.</p>
 
-      <h3>20% QBI Deduction (Section 199A) Limits</h3>
-      <p>The Section 199A Qualified Business Income deduction trims 20% off your net Schedule C business income (after subtracting half-SE, Solo 401(k), and SE health insurance) or 20% of taxable income before QBI, whichever is smaller. In 2026, full 20% QBI applies below <strong>$201,775</strong> taxable income for Single/HoH filers and <strong>$403,500</strong> for Married Filing Jointly, phasing out linearly across $201,775 to $276,775 (Single/HoH) and $403,500 to $553,500 (MFJ).</p>
+      <h3>20% avdrag för kvalificerad näringsverksamhet (avsnitt 199A)</h3>
+      <p>Avdraget för Section 199A Qualified Business Income minskar 20 % av din netto Schedule C-företagsinkomst (efter halva SE-skatt, Solo 401(k) och SE-sjukförsäkring) eller 20 % av skattepliktig inkomst före QBI, beroende på vilket som är lägre. Full 20 % QBI gäller under 201 775 dollar för ensamstående/HoH och 403 500 dollar för MFJ i skattepliktig inkomst.</p>
 
       <h2>Räcker 25 %-regeln för frilansare och oberoende entreprenörer?</h2>
-      <p>The popular <strong>25% rule</strong> works as a practical savings shortcut when a sole proprietor earns $50,000 to $100,000 in a no-income-tax state or claims strong Schedule C deductions. At $85,000 net profit in California (our default scenario), total tax equals $21,158, or exactly <strong>24.9%</strong>. However, high earners or contractors in 9%+ income tax states face effective rates closer to 30% to 35%.</p>
+      <p>Den populära 25-procentsregeln fungerar som ett praktiskt sparande genväg när en enskild näringsidkare tjänar 50 000 till 100 000 dollar i en stat utan inkomstskatt eller gör starka avdrag på Schemaläggning C. Vid 85 000 dollar nettovinst i Kalifornien blir total skatt 21 158 dollar (24,9%), medan höga inkomsttagare i stater med 9%+ inkomstskatt möter effektiva skatterater på 30% till 35%.</p>
       <ul>
-        <li><strong>Set aside 18% to 22%:</strong> Side hustles under $45,000 net profit in TX, FL, WA, NV, TN, SD, WY, AK, or NH, or filers with heavy mileage deductions.</li>
-        <li><strong>Set aside 25% to 28%:</strong> Full-time freelancers earning $60,000 to $120,000 in moderate-tax states (CO, IL, NC, PA, AZ, GA).</li>
-        <li><strong>Set aside 30% to 35%:</strong> Contractors earning above $130,000 net profit, living in CA, NY, NJ, OR, MN, or DC, or stacking 1099 revenue on top of a high W-2 salary where incremental income lands in the 24% to 35% marginal brackets.</li>
+        <li><strong>Sätt undan 18% till 22%:</strong> Side-hustle med nettovinst under 45 000 USD i nollskattestater (TX, FL, WA, NV, TN, SD, WY, AK, NH), eller skattebetalare med tunga avdrag för mil</li>
+        <li><strong>Sätt undan 25% till 28%:</strong> Heltid frilansare som tjänar 60 000 till 120 000 USD i medelstata (CO, IL, NC, PA, AZ, GA)</li>
+        <li><strong>Sätt undan 30% till 35%:</strong> Kontraktörer med nettovinst över 130 000 USD, bosatta i CA, NY, NJ, OR, MN eller DC, eller som adderar intäkter från 1099 intill en hög W-2-lön</li>
       </ul>
 
       <h2>S-Corp-val vs. enskild firma LLC: När sparar incorporation skatt?</h2>
-      <p>Electing S-Corporation taxation via IRS Form 2553 typically starts generating net after-fee tax savings once consistent annual net profit exceeds <strong>$75,000 to $90,000</strong>. While a single-member LLC pays the 14.13% effective SE tax on every dollar up to $184,500, an S-Corp splits profit into a reasonable W-2 officer salary (subject to 15.3% FICA) and owner distributions (exempt from FICA, though still subject to federal and state income tax).</p>
+      <p>Att välja S-bolagsskatt via IRS-formulär 2553 genererar vanligtvis nettoskattningssparande efter avgifter när konsekvent årlig nettovinst överstiger 75 000 till 90 000 istället för att betala 14,13% självständighetsskatt på varje dollar upp till 184 500 dollar. En S-bolag delar istället upp vinsten i en rimlig W-2-chefslön (med FICA) och FICA-fria ägarutdelningar.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Net Profit (Single, 0% State)</th>
-              <th>Sole Prop SE Tax</th>
-              <th>Federal Income Tax</th>
-              <th>Total Tax (Eff. %)</th>
-              <th>Est. S-Corp Net Savings (After $2.5k Overhead)</th>
+              <th>Nettovinst (Enskild, 0% statsskatt)</th>
+              <th>SEB för enskild näringsidkare</th>
+              <th>Federal inkomstskatt</th>
+              <th>Total skatt (Effektiv %)</th>
+              <th>Uppskattat nätbesparingsbelopp för S-företag (efter 2 500 USD i overhead)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Not recommended (overhead exceeds savings)</td></tr>
-            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Not recommended ($0 net gain)</td></tr>
-            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~$3,215/yr net (assuming $55,000 W-2 salary)</td></tr>
-            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~$6,072/yr net (assuming $82,500 W-2 salary)</td></tr>
-            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~$6,314/yr net (assuming $137,500 W-2 salary)</td></tr>
+            <tr><td><strong>$30,000</strong></td><td>$4,239</td><td>$942</td><td>$5,181 (17.3%)</td><td>Ej rekommenderat (overhead överstiger besparingar)</td></tr>
+            <tr><td><strong>$50,000</strong></td><td>$7,065</td><td>$2,667</td><td>$9,732 (19.5%)</td><td>Ej rekommenderat (noll nettovinst)</td></tr>
+            <tr><td><strong>$100,000</strong></td><td>$14,130</td><td>$8,235</td><td>$22,365 (22.4%)</td><td>~3 215 USD/år (antagande $55 000 W-2-lön)</td></tr>
+            <tr><td><strong>$150,000</strong></td><td>$21,194</td><td>$16,413</td><td>$37,608 (25.1%)</td><td>~6 072 USD/år (antagande $82 500 W-2-lön)</td></tr>
+            <tr><td><strong>$250,000</strong></td><td>$29,851</td><td>$36,505</td><td>$66,356 (26.5%)</td><td>~6 314 USD/år (antagande $137 500 W-2-lön)</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Compare full employee-equivalent packages against contractor day rates using our <a href="/1099-vs-w2-calculator/">1099 vs. W-2 Break-Even Calculator</a>, which models employer FICA, 401(k) matching, health premiums, paid time off, and QBI simultaneously.</p>
+      <p>Jämför anställdapaket mot frilansaravgångar med vårt dedikerade verktyg: <a href="/1099-vs-w2-calculator/">1099 vs W-2</a></p>
 
       <h2>2026 Form 1040-ES kvartalsvisa uppskattade skatteförfallodagar och safe harbor-regler</h2>
-      <p>Because clients do not withhold income or FICA taxes from Form 1099 payments, the IRS expects quarterly estimated payments via Form 1040-ES whenever you will owe <strong>$1,000 or more</strong> at filing time. You avoid IRS underpayment penalties under the Safe Harbor rule by paying the smaller of <strong>90% of your 2026 tax</strong> or <strong>100% of your 2025 Line 24 total tax</strong> (110% if 2025 AGI exceeded $150,000).</p>
+      <p>Eftersom kunder inte drar inkomst- eller FICA-skatter från Form 1099-betalningar förväntar sig IRS kvartalsvisa uppskattade betalningar via Form 1040-ES när du kommer att skulda 1 000 dollar eller mer vid deklarationstillfället. Undvik påföljder enligt Safe Harbor-regeln genom att betala 90 % av 2026 års skatt eller 100 % av 2025 års totala skatt (110 % över 150 000 dollar AGI).</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Quarter</th>
-              <th>Income Period Covered</th>
-              <th>Form 1040-ES Due Date</th>
-              <th>IRS Online Payment Options</th>
+              <th>2026 kvartal</th>
+              <th>Intäktsperiod</th>
+              <th>Form 1040-ES förfallodag</th>
+              <th>IRS onlinebetalningsalternativ</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Q1</strong></td><td>January 1 to March 31, 2026</td><td>April 15, 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
-            <tr><td><strong>Q2</strong></td><td>April 1 to May 31, 2026</td><td>June 15, 2026</td><td>IRS Direct Pay, EFTPS, card/wallet</td></tr>
-            <tr><td><strong>Q3</strong></td><td>June 1 to August 31, 2026</td><td>September 15, 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES voucher</td></tr>
-            <tr><td><strong>Q4</strong></td><td>September 1 to December 31, 2026</td><td>January 15, 2027</td><td>Or file full 2026 return + pay by Feb 1, 2027</td></tr>
+            <tr><td><strong>Q1</strong></td><td>1 januari till 31 mars 2026</td><td>15 april 2026</td><td>IRS Direct Pay, EFTPS, IRS2Go</td></tr>
+            <tr><td><strong>Q2</strong></td><td>1 april till 31 maj 2026</td><td>15 juni 2026</td><td>IRS Direct Pay, EFTPS, kort/plånbok</td></tr>
+            <tr><td><strong>Q3</strong></td><td>1 juni till 31 augusti 2026</td><td>15 september 2026</td><td>IRS Direct Pay, EFTPS, Form 1040-ES-betalningsblankett</td></tr>
+            <tr><td><strong>Q4</strong></td><td>1 september till 31 december 2026</td><td>15 januari 2027</td><td>Eller lämna in hela 2026 års deklaration och betala senast 1 februari 2027</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice that IRS quarterly periods are unequal: Q2 covers only two months (April and May), while Q3 covers three months (June through August). Use our <a href="/quarterly-tax-calculator/">Quarterly 1040-ES Safe Harbor Calculator</a> to compute your exact remaining installment amount after subtracting W-2 withholding and prior quarterly payments.</p>
+      <p>IRS kvartalsperioder är ojämna: Q2 täcker endast april och maj, medan Q3 täcker juni till augusti. Beräkna din exakta delbetalning efter att ha dragit av W-2 skatteavdrag: <a href="/quarterly-tax-calculator/">Kvartalsvis 1040-ES</a></p>
 
       <h2>Top avdrag för Schema C &amp; Dubbla 2026 IRS standard milsats</h2>
-      <p>Every $1,000 in legitimate Schedule C business write-offs cuts both your 14.13% effective SE tax and your marginal federal and state income tax, typically saving $240 to $420 in real cash taxes. For 2026, the IRS announced two separate standard mileage rates: <strong>$0.725 per mile</strong> for January 1 to June 30 (Notice 2026-10) and <strong>$0.76 per mile</strong> for July 1 to December 31 (Announcement 2026-11).</p>
+      <p>Varje 1 000 dollar i Schedule C-avdrag minskar både din effektiva SE-skatt på 14,13 % och din marginalskatt på federal och delstatlig inkomst, vilket vanligtvis sparar 240 till 420 dollar i kontant skatt. Under 2026 är IRS milersättning 0,725 dollar per mil (H1 jan-jun) och 0,76 dollar per mil (H2 jul-dec).</p>
       <ul>
-        <li><strong>Dual 2026 Business Mileage:</strong> Driving 4,000 miles in H1 ($2,900) and 4,000 miles in H2 ($3,040) produces a <strong>$5,940</strong> Schedule C deduction, essential for Uber, Lyft, DoorDash, Instacart, and real estate agents.</li>
-        <li><strong>Simplified Home Office ($5/sq ft):</strong> Exclusive, regular workspace up to 300 sq ft yields up to <strong>$1,500</strong> without tracking depreciation or utility percentages.</li>
-        <li><strong>Self-Employed Health Insurance &amp; Solo 401(k):</strong> Medical, dental, and vision premiums for eligible non-subsidized plans plus Solo 401(k) or SEP IRA contributions lower AGI above the line (though they do not reduce Schedule SE tax).</li>
-        <li><strong>Equipment, Software &amp; Bank/Merchant Fees:</strong> Laptops, cameras, cloud hosting, Stripe/PayPal processing fees, and business liability insurance deduct directly on Schedule C.</li>
+        <li><strong>Dubbel 2026 affärskörsträcka:</strong> 4 000 mil under H1 (2 900 dollar) och 4 000 mil under H2 (3 040 dollar) ger ett Schedule C-avdrag på 5 940 dollar för samåkning, leverans och fastighetsmäklare.</li>
+        <li><strong>Förenklat hemmakontor (5 dollar per kvadratfot):</strong> Exklusiv regelbunden arbetsyta på upp till 300 kvadratfot ger upp till 1 500 dollar utan att spåra elprocent eller avskrivningar.</li>
+        <li><strong>Sjukförsäkring för egenföretagare och Solo 401(k):</strong> Berättigade sjukvårdspremier samt Solo 401(k)- eller SEP IRA-insatser sänker AGI ovanför linjen (även om de inte minskar Schedule SE-skatt).</li>
+        <li><strong>Utrustning, Programvara &amp; Leverantörsavgifter:</strong> Bärbara datorer, molnhotell, avgifter för Stripe/PayPal betalningshantering och ansvarsförsäkring dras av direkt på Schemaläggning C.</li>
       </ul>
-      <p>Test your exact write-offs and H1/H2 mileage split in our <a href="/self-employed-deductions-calculator/">Self-Employed Deductions &amp; Mileage Calculator</a>.</p>
+      <p>Testa dina exakta avdrag och H1/H2 milageindelning i vårt dedikerade verktyg: <a href="/self-employed-deductions-calculator/">Avdrag &amp; Mil</a></p>
 
       <h2>Internationell fritids skatt: US vs. UK (HMRC), Kanada (CRA) &amp; Australien (ATO)</h2>
-      <p>Self-employment rules differ sharply outside the United States, which is why our calculator includes dedicated tabs for HMRC (UK), CRA (Canada), and ATO (Australia) alongside US IRS 2026 rules. Comparing social contribution caps and tax-free thresholds prevents costly under-saving when working with international clients.</p>
+      <p>Reglerna för egen arbetare skiljer sig avsevärt utanför USA, vilket är varför vår räknare inkluderar dedikerade flikar för HMRC (UK), CRA (Kanada) och ATO (Australien) tillsammans med amerikanska IRS-regler för 2026.</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Jurisdiction (2026-27)</th>
-              <th>Tax-Free Threshold / BPA</th>
-              <th>Self-Employed Social / Health Tax</th>
-              <th>Worked Example Tax &amp; Effective Rate</th>
+              <th>Jurisdiktion (2026-27)</th>
+              <th>Skattfri gräns / BPA</th>
+              <th>Selvständig social-/hälsoavgift</th>
+              <th>Exempelskatt &amp; effektiv ränta</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single) + 20% QBI</td><td>15.3% SE on 92.35% ($184,500 SS cap)</td><td>$100,000 profit (0% state): <strong>$22,365 (22.4%)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 Personal Allowance (tapers over &pound;100k)</td><td>Class 4 NIC: 6% (&pound;12,570 to &pound;50,270) + 2% above</td><td>&pound;60,000 profit: <strong>&pound;13,889 (23.1%)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, ON)</strong></td><td>CA$16,452 Federal BPA (14% lowest bracket)</td><td>CPP 11.90% ($3,500 to $74,600 YMPE, max $8,461)</td><td>CA$80,000 profit (ON): <strong>CA$21,201 (26.5%)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free Threshold (Stage 3 rates)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$100,000 profit: <strong>A$22,520 (22.5%)</strong></td></tr>
+            <tr><td><strong>Förenade staterna (IRS 2026)</strong></td><td>$16 100 standardavdrag (enskild) + 20% QBI</td><td>15,3% SE på 92,35% ($184 500 SS-tak)</td><td>$100 000 vinst (0% statsskatt): $22 365 (22,4%)</td></tr>
+            <tr><td><strong>Förenade kingdomet (HMRC 2026/27)</strong></td><td>£12 570 personsfri belopp (trappas bort över £100k)</td><td>Class 4 NIC: 6% (£12 570 till £50 270) + 2% ovanför</td><td>£60 000 vinst: £13 889 (23,1%)</td></tr>
+            <tr><td><strong>Kanada (CRA 2026, ON)</strong></td><td>CA$16 452 Federal BPA (14% lägsta skattegräns)</td><td>CPP 11,90% ($3 500 till $74 600 YMPE, max $8 461)</td><td>CA$80 000 vinst (ON): CA$21 201 (26,5%)</td></tr>
+            <tr><td><strong>Australien (ATO 2026-27)</strong></td><td>A$18 200 skattefri gräns (Steg 3)</td><td>2,0 % Medicareavgift (skugga över A$27 222)</td><td>A$100 000 vinst: A$22 520 (22,5 %)</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>1099-NEC, 1099-K &amp; Gig Economy skatteregler (Uber, DoorDash, Etsy &amp; Airbnb)</h2>
-      <p>Regardless of whether income arrives on <strong>Form 1099-NEC</strong> (client services), <strong>Form 1099-K</strong> (payment apps and marketplaces like Stripe, PayPal, Etsy, or eBay), or <strong>Form 1099-MISC</strong>, all taxable self-employment revenue flows onto Schedule C. Reporting thresholds on paper forms never change your legal obligation to report net earnings once annual profit reaches $400.</p>
+      <p>Oavsett om inkomsten kommer på Form 1099-NEC, Form 1099-K (Stripe, PayPal, Etsy, eBay) eller Form 1099-MISC, skattepliktig självständig inkomst redovisas på Schedule C när den årliga nättointäkten överstiger $400.</p>
       <ul>
-        <li><strong>Rideshare &amp; Delivery (Uber, Lyft, DoorDash, Instacart):</strong> Report gross platform payouts plus tips on Schedule C, then subtract all H1/H2 IRS business miles, platform service fees, insulated bags, and the business percentage of your mobile plan.</li>
-        <li><strong>E-Commerce &amp; Creators (Etsy, Shopify, YouTube, Upwork):</strong> Deduct cost of goods sold (inventory, shipping postage, packaging), marketplace listing fees, software subscriptions, and camera or studio equipment.</li>
-        <li><strong>Short-Term Rentals (Airbnb, VRBO):</strong> Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays providing substantial guest services (daily housekeeping, meals, concierge tours) fall under Schedule C self-employment rules.</li>
+        <li><strong>Ride-hailing och leverans (Uber, Lyft, DoorDash, Instacart):</strong> Redovisa totala plattformspå utbetalningar plus tips på Schedule C, och dra sedan bort H1/H2 IRS-affärsmil, tjänsteavgifter och affärsrelaterade mobilplaner.</li>
+        <li><strong>E-handel och skapare (Etsy, Shopify, YouTube, Upwork):</strong> Dra av varukostnad, frakt, förpackning, annonsavgifter, programprenumerationer och kamera- eller studioutrustning.</li>
+        <li><strong>Korttidsuthyrning (Airbnb, VRBO):</strong> Passiva uthyrningar redovisas vanligtvis på Schedule E utan Schedule SE-skatt, medan uppehällen med omfattande gästtjänster faller under Schedule C.</li>
       </ul>
     </article>
 
