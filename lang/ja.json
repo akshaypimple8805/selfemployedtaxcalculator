@@ -226,5 +226,18 @@
   "s9_li2_t": "EC・クリエイター (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "売上原価、郵便料、包装費、掲載料、ソフトウェアサブスクリプション、カメラまたはスタジオ機材を控除します。",
   "s9_li3_t": "短期レンタル (Airbnb, VRBO):",
-  "s9_li3_b": "受動的な賃貸は一般的に Schedule E で報告し、Schedule SE 税はかかりませんが、顧客サービスが substantial な場合は Schedule C に該当します。"
+  "s9_li3_b": "受動的な賃貸は一般的に Schedule E で報告し、Schedule SE 税はかかりませんが、顧客サービスが substantial な場合は Schedule C に該当します。",
+  "start_cta": "開始",
+  "mob_see_result": "結果を見る",
+  "mob_est_tax": "概算税額:",
+  "mob_quarterly": "四半期ごと:",
+  "mob_take_home": "手取り:",
+  "lbl_income_tax": "所得税:",
+  "lbl_prov": "州:",
+  "ws_agi": "調整後総所得（合計）",
+  "ws_std": "2026年標準控除額",
+  "ws_taxable": "連邦課税所得（合計）",
+  "ws_marginal": "限界連邦税率区分",
+  "ws_quarterly": "四半期ごとの積立額",
+  "ws_eff": "純利益に対する実効税率"
 }

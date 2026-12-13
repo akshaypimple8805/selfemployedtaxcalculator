@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Déan meabhú costas níos a dhíol, post, pácaíocht, táirgí liostú, subscríptíocht software, agus éileamh camará nó stúideo.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Braitheann réaduithe páiseach go ginearálta ar Scéid E gan cáin Scéid SE, ach tá réaduithe le seirbhísí iontaithe subhastaí óna gcuirfear i láthair ar Scéid C."
+  "s9_li3_b": "Braitheann réaduithe páiseach go ginearálta ar Scéid E gan cáin Scéid SE, ach tá réaduithe le seirbhísí iontaithe subhastaí óna gcuirfear i láthair ar Scéid C.",
+  "start_cta": "Tosaigh",
+  "mob_see_result": "Feic an Toradh",
+  "mob_est_tax": "Cáin Mholta:",
+  "mob_quarterly": "Cearúil:",
+  "mob_take_home": "Tógáil Baile:",
+  "lbl_income_tax": "Cáin Ioncaim:",
+  "lbl_prov": "Próis:",
+  "ws_agi": "Ionmhas Gairmiúil Athshroichte (Comhshuiteach)",
+  "ws_std": "Mallúgha Chaighdeánach 2026",
+  "ws_taxable": "Ionmhas Cáiníoch Foirneálach (Comhshuiteach)",
+  "ws_marginal": "Bracáid Cáin Mhairneolaíoch Foirneálach",
+  "ws_quarterly": "Maraon Cearúil (don cearúil)",
+  "ws_eff": "Rata Cáin Eifeachtúil ar Mhaoine Nua"
 }

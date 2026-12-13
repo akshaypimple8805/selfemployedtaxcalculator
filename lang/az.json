@@ -226,5 +226,18 @@
   "s9_li2_t": "E-ticarət və yaradıcılar (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Malların satış qiymətini, poçt xərclərini, ambalajı, elan ücreti, proqram təminatı abunəsini və kamerə və ya stexnadan çıxarın.",
   "s9_li3_t": "Qısa müddətli kirayə (Airbnb, VRBO):",
-  "s9_li3_b": "Pasiv kirayələr ümumilikdə Schedule SE vergisi olmadan Schedule E-də göstərilir, amma ziyarətçilərə geniş xidmət göstərilən qalanlar Schedule C-də göstərilir."
+  "s9_li3_b": "Pasiv kirayələr ümumilikdə Schedule SE vergisi olmadan Schedule E-də göstərilir, amma ziyarətçilərə geniş xidmət göstərilən qalanlar Schedule C-də göstərilir.",
+  "start_cta": "Başla",
+  "mob_see_result": "Nəticəni Gör",
+  "mob_est_tax": "Təxmini Vergi:",
+  "mob_quarterly": "Rüb:",
+  "mob_take_home": "Əldə Edilən:",
+  "lbl_income_tax": "Gəlir Vergisi:",
+  "ws_agi": "Tənzimlənmiş Brüt Gəlir (Birgə)",
+  "ws_std": "2026 Standart Çıxarış",
+  "ws_taxable": "Federallik Vergi Çəkilən Gəlir (Birgə)",
+  "ws_marginal": "Marjinal Federallik Qrupu",
+  "ws_quarterly": "Rüb Əsasında Ayrılan Məbləğ (hər rüb üçün)",
+  "ws_eff": "Nizamiyyə Nett Manfaat Üzərindən Effektiv Vergi Faizi",
+  "lbl_prov": "İl:"
 }

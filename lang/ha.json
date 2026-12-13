@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deduct cost of goods sold, postage, packaging, listing fees, software subscriptions, da camera or studio equipment.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Passive rentals sannan ya rubuta a Schedule E bawan Schedule SE tax, whereas stays with substantial guest services fall under Schedule C."
+  "s9_li3_b": "Passive rentals sannan ya rubuta a Schedule E bawan Schedule SE tax, whereas stays with substantial guest services fall under Schedule C.",
+  "start_cta": "Fara",
+  "mob_see_result": "Littafi Hanyar",
+  "mob_est_tax": "Kudin Zaɓi:",
+  "mob_quarterly": "Kwarar:",
+  "mob_take_home": "Kudi Ta Hanya:",
+  "lbl_income_tax": "Kudin Tsarin:",
+  "lbl_prov": "Kasuwa:",
+  "ws_agi": "Kudin Kasa da Aka Dabobo (Haɗuwa)",
+  "ws_std": "Kudin Dabobo na 2026",
+  "ws_taxable": "Kudin Da Ake Bin Tarin Tarayya (Haɗuwa)",
+  "ws_marginal": "Bangaren Tarayyar Federal da Ke Tsayawa",
+  "ws_quarterly": "Kudin Da Ake Ajiye (Kowane Kwata)",
+  "ws_eff": "Yawan Tarayyar Da Ake Amfani Da Itace A Ribar Kasa"
 }

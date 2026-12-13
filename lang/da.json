@@ -226,5 +226,18 @@
   "s9_li2_t": "E-handel & Kreative (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Træk varer til salg, porto, emballage, opslagsgoder, softwareabonnementer og kamera- eller studeudstyr fra.",
   "s9_li3_t": "Kortvarige udlejninger (Airbnb, VRBO):",
-  "s9_li3_b": "Passive udlejning rapporteres generelt på Schedule E uden Schedule SE-skat, mens ophold med betydelig gæsteforplejning falder under Schedule C."
+  "s9_li3_b": "Passive udlejning rapporteres generelt på Schedule E uden Schedule SE-skat, mens ophold med betydelig gæsteforplejning falder under Schedule C.",
+  "mob_see_result": "Se resultat",
+  "mob_est_tax": "Estimeret skat:",
+  "mob_quarterly": "Kvartalsvis:",
+  "mob_take_home": "Udbetaling:",
+  "lbl_income_tax": "Indkomstskat:",
+  "ws_agi": "Justeret bruttoindkomst (samlet)",
+  "ws_std": "2026 standardfradrag",
+  "ws_taxable": "Føderal skattepligtig indkomst (samlet)",
+  "ws_marginal": "Marginal føderal skatteklasse",
+  "ws_quarterly": "Kvartalsvis afsætning (pr. kvartal)",
+  "ws_eff": "Effektiv skattesats på nettooverskud",
+  "start_cta": "Start",
+  "lbl_prov": "Prøve:"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-komercia a tvorcovia (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Odočítajte náklady na predaný tovar, poštovné, balenie, poplatky za inzeráty, softvérové predplatné a fotoateliérové alebo foto vybavenie.",
   "s9_li3_t": "Krátkodobé prenájmy (Airbnb, VRBO):",
-  "s9_li3_b": "Pasívne prenájmy sa obecne uvádzajú na Schedule E bez dane Schedule SE, zatiaľ čo pobyty s podstatnými službami pre hosťov spadajú pod Schedule C."
+  "s9_li3_b": "Pasívne prenájmy sa obecne uvádzajú na Schedule E bez dane Schedule SE, zatiaľ čo pobyty s podstatnými službami pre hosťov spadajú pod Schedule C.",
+  "start_cta": "Štart",
+  "mob_see_result": "Zobraziť výsledok",
+  "mob_est_tax": "Odhad. daň:",
+  "mob_quarterly": "Štvrťročne:",
+  "mob_take_home": "Čistý príjem:",
+  "lbl_income_tax": "Daň z príjmov:",
+  "lbl_prov": "Provincie:",
+  "ws_agi": "Upravený hrubý príjem (spolu)",
+  "ws_std": "Štandardné odpočítanie 2026",
+  "ws_taxable": "Federalne zdaniteľný príjem (spolu)",
+  "ws_marginal": "Hraničná federálna pásma",
+  "ws_quarterly": "Štvrťročná rezervácia (za štvrťrok)",
+  "ws_eff": "Efektívna sadzba dane z čistého zisku"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Vähenda müydud varade hinda, postitusi, pakendamist, nimekirja tasusid, tarkvara tellimusi ja kaamera- või stuudiovarustust",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Passiivsed rentals tavaliselt Schedule E ilma Schedule SE maksuta, samas kui külalistele pakuvad olulist teenust, kehtib Schedule C"
+  "s9_li3_b": "Passiivsed rentals tavaliselt Schedule E ilma Schedule SE maksuta, samas kui külalistele pakuvad olulist teenust, kehtib Schedule C",
+  "start_cta": "Alusta",
+  "mob_see_result": "Vaata tulemust",
+  "mob_est_tax": "Hinn. Maks:",
+  "mob_quarterly": "Kvartal:",
+  "mob_take_home": "Käibepalk:",
+  "lbl_income_tax": "Tulumaks:",
+  "ws_agi": "Kohandatud Bruto Tulu (Kokku)",
+  "ws_std": "2026 Standardvähendus",
+  "ws_taxable": "Riigimaksukohane Tulu (Kokku)",
+  "ws_marginal": "Marginaalne Riigimaksukoht",
+  "ws_quarterly": "Kvartaline Tagatis (kvartalis)",
+  "ws_eff": "Efektiivne Maksukohustus Neto Kasumil",
+  "lbl_prov": "Prov:"
 }

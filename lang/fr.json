@@ -226,5 +226,18 @@
   "s9_li2_t": "E-commerce & Créateurs (Etsy, Shopify, YouTube, Upwork) :",
   "s9_li2_b": "Déduire le coût des marchandises vendues, les frais d'expédition, l'emballage, les frais de mise en ligne, les abonnements logiciels et l'équipement photo ou studio.",
   "s9_li3_t": "Locations Courtes Durées (Airbnb, VRBO) :",
-  "s9_li3_b": "Les locations passives déclarent généralement sur le Schedule E sans impôt Schedule SE, tandis que les séjours avec services substantiels aux invités relèvent du Schedule C."
+  "s9_li3_b": "Les locations passives déclarent généralement sur le Schedule E sans impôt Schedule SE, tandis que les séjours avec services substantiels aux invités relèvent du Schedule C.",
+  "start_cta": "Commencer",
+  "mob_see_result": "Voir le résultat",
+  "mob_est_tax": "Est. Impôt :",
+  "mob_quarterly": "Trimestriel :",
+  "mob_take_home": "Net à payer :",
+  "lbl_income_tax": "Impôt sur le revenu :",
+  "lbl_prov": "Prov. :",
+  "ws_agi": "Revenu brut ajusté (cumulé)",
+  "ws_std": "Déduction standard 2026",
+  "ws_taxable": "Revenu imposable fédéral (cumulé)",
+  "ws_marginal": "Tranche marginale d'imposition fédérale",
+  "ws_quarterly": "Mise de côté trimestrielle (par trimestre)",
+  "ws_eff": "Taux d'imposition effectif sur le bénéfice net"
 }

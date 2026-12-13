@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce na Wafanyabiashara (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Kuondoa bei ya bei za kimwili, bei ya posho, bei ya paketi, bei za kuongeza, bei za programu za kompyuta, na bei ya biashara za kamera au studio.",
   "s9_li3_t": "Renting kwa Ajili ya Ajira kidogo (Airbnb, VRBO):",
-  "s9_li3_b": "Renting yenye uhaba wa kawaida inavyofikia Schedule E bila bei ya taxi ya Schedule SE, hivyo kitufe cha kuongeza na huduma za wageni inavyofikia Schedule C."
+  "s9_li3_b": "Renting yenye uhaba wa kawaida inavyofikia Schedule E bila bei ya taxi ya Schedule SE, hivyo kitufe cha kuongeza na huduma za wageni inavyofikia Schedule C.",
+  "start_cta": "Anza",
+  "mob_see_result": "Tazama Matokeo",
+  "mob_est_tax": "Kodi ya Takwimu:",
+  "mob_quarterly": "Kila Robo:",
+  "mob_take_home": "Kupata Nyumbani:",
+  "lbl_income_tax": "Kodi ya Mapato:",
+  "lbl_prov": "Mkoa:",
+  "ws_agi": "Mapato ya Kawaida ya Utekelezaji (Yote)",
+  "ws_std": "Kupunguza Kawaida ya 2026",
+  "ws_taxable": "Mapato ya Kodi ya Federal (Yote)",
+  "ws_marginal": "Kipimo cha Kodi cha Federal",
+  "ws_quarterly": "Kipato cha Kila Robo (kila robo)",
+  "ws_eff": "Ripoti ya Kodi ya Mapato ya Faida ya Kawaida"
 }

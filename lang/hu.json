@@ -226,5 +226,18 @@
   "s9_li2_t": "E-kereskedelem és tartalomteremtők (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Vonja le az eladott áruk költségét, a postázást, a csomagolást, a listázási díjakat, a szoftver-előfizetéseket és a kamerai vagy stúdióberendezéseket.",
   "s9_li3_t": "Rövidtávú bérlés (Airbnb, VRBO):",
-  "s9_li3_b": "A passzív bérlések általában Schedule E-n kerülnek jelentésre Schedule SE adó nélkül, míg a vendégekhez jelentős szolgáltatásokkal kapcsolatos tartókozások Schedule C alá tartoznak."
+  "s9_li3_b": "A passzív bérlések általában Schedule E-n kerülnek jelentésre Schedule SE adó nélkül, míg a vendégekhez jelentős szolgáltatásokkal kapcsolatos tartókozások Schedule C alá tartoznak.",
+  "start_cta": "Kezdés",
+  "mob_see_result": "Eredmény megtekintése",
+  "mob_est_tax": "Becsült adó:",
+  "mob_quarterly": "Negyedéves:",
+  "mob_take_home": "Nettó jövedelem:",
+  "lbl_income_tax": "Jövedelemadó:",
+  "lbl_prov": "Tartomány:",
+  "ws_agi": "Módosított bruttó jövedelem (összesített)",
+  "ws_std": "2026-os szabványos levonás",
+  "ws_taxable": "Számított adózási jövedelem (összesített)",
+  "ws_marginal": "Marginalis szövetségi adósáv",
+  "ws_quarterly": "Negyedéves felhalmozandó összeg (negyedenként)",
+  "ws_eff": "Hatékony adókulcs a nettó nyereségen"
 }

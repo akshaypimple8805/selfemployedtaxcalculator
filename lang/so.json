@@ -226,5 +226,18 @@
   "s9_li2_b": "Kusheynaa qofka, buuqaad, qofka qaad, shirka daawo, buugga software, iyo qofka studio ama qofka qaad.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
   "s9_li3_b": "Xasuusaha qorraxada ah oo loo qoray Schedule E oo la soo baxay taxka SE, taasoo ka dhacay qorraxada oo uu soo gaaray shubahaalada ah uu soo baxay Schedule C.",
-  "guide_h2": "Sida Loo Xisaabiyo Canshuuraha Shaqaalaha Is-Xidhiidhka ah & 1099-ka Sanadka 2026 (US, UK, CA & AU)"
+  "guide_h2": "Sida Loo Xisaabiyo Canshuuraha Shaqaalaha Is-Xidhiidhka ah & 1099-ka Sanadka 2026 (US, UK, CA & AU)",
+  "start_cta": "Bogaadin",
+  "mob_see_result": "Waaqay",
+  "mob_est_tax": "Taabta:",
+  "mob_quarterly": "Kasta bishaan:",
+  "mob_take_home": "Ka-bixitaanka:",
+  "lbl_income_tax": "Canshuurinta Gelinta:",
+  "lbl_prov": "Gobol:",
+  "ws_agi": "Dakhli Dabacsan (Isugu Jira)",
+  "ws_std": "Kebidka Caadiga ah ee 2026",
+  "ws_taxable": "Dakhli Laga Canshuuriyo Federaalka (Isugu Jira)",
+  "ws_marginal": "Dhererka Canshuurinta Federaalka",
+  "ws_quarterly": "Ku Kaydinta Raba'adeed (Kasta Raba')",
+  "ws_eff": "Nisabka Canshuurinta Faa'iida Netka"
 }

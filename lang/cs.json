@@ -226,5 +226,18 @@
   "s9_li2_t": "E-commerce a tvůrci (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Odpočítat náklady na prodávané zboží, poštovné, balení, poplatky za zveřejnění, předplatná softwaru a fotoaparáty nebo studio vybavení.",
   "s9_li3_t": "Krátkodobé pronájmy (Airbnb, VRBO):",
-  "s9_li3_b": "Pasivní pronájmy se obvykle hlásí na příloze E bez daně z samozaměstnaní, zatímco pobyty s významnými službami pro hosty spadnou pod přílohu C."
+  "s9_li3_b": "Pasivní pronájmy se obvykle hlásí na příloze E bez daně z samozaměstnaní, zatímco pobyty s významnými službami pro hosty spadnou pod přílohu C.",
+  "mob_see_result": "Zobrazit výsledek",
+  "mob_est_tax": "Odhad daně:",
+  "mob_quarterly": "Čtvrtletně:",
+  "mob_take_home": "Čistý zisk:",
+  "lbl_income_tax": "Daň z příjmu:",
+  "lbl_prov": "Provincie:",
+  "ws_agi": "Upravený hrubý příjem (společný)",
+  "ws_std": "Standardní odpočet 2026",
+  "ws_taxable": "Federalní zdanitelný příjem (společný)",
+  "ws_marginal": "Marginalní federální sazba",
+  "ws_quarterly": "Čtvrtletní odklad (na čtvrtletí)",
+  "ws_eff": "Efektivní sazba daně z čistého zisku",
+  "start_cta": "Start"
 }

@@ -226,5 +226,18 @@
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
   "s9_li3_b": "Passive rentals bụrụ na Schedule E without Schedule SE tax, ọ bụtị stays with substantial guest services na Schedule C.",
   "s7_li2_b": "Ọrụ ụlọ nke onye nwere ike ịnwere nke ọ bụla ebe 300 sq ft emechaa $1,500 n'efu ịnweta ọnụahịa ọnụahịa utility ma ọ bụ depreciation.",
-  "s4_p1": "Nwereike 25% na-achọrọ ụfọdụ ụgwọ isi nke ọma n'oge a na-eme ka onye ọrụ ọrụ nke ọma na-akwụ ụgwọ isi $50,000 nke $100,000 n'ala nke na-enweghị ụgwọ isi ọrụ nke ọma ma ọ bụ na emepụta ụgwọ isi nke ọma nke Schedule C. Na $85,000 ụrụ nke net nke California, ụgwọ isi nke ọma bụ $21,158 (24.9%), mana ndị na-akwụ ụrụ ọma n'ala 9%+ ụgwọ isi ọrụ nke ọma na-enwe 30% nke 35% ụgwọ isi nke ọma."
+  "s4_p1": "Nwereike 25% na-achọrọ ụfọdụ ụgwọ isi nke ọma n'oge a na-eme ka onye ọrụ ọrụ nke ọma na-akwụ ụgwọ isi $50,000 nke $100,000 n'ala nke na-enweghị ụgwọ isi ọrụ nke ọma ma ọ bụ na emepụta ụgwọ isi nke ọma nke Schedule C. Na $85,000 ụrụ nke net nke California, ụgwọ isi nke ọma bụ $21,158 (24.9%), mana ndị na-akwụ ụrụ ọma n'ala 9%+ ụgwọ isi ọrụ nke ọma na-enwe 30% nke 35% ụgwọ isi nke ọma.",
+  "start_cta": "Bia",
+  "mob_see_result": "Gba Ntụkwa",
+  "mob_est_tax": "Ọrụ Ego:",
+  "mob_quarterly": "Ụtọtọ:",
+  "mob_take_home": "Ego Ọrụ:",
+  "lbl_income_tax": "Ọrụ Ego:",
+  "lbl_prov": "Ọrụ:",
+  "ws_agi": "Adjusted Gross Income (Kpọrọ)",
+  "ws_taxable": "Federal Taxable Income (Kpọrọ)",
+  "ws_std": "Nweta Nzuzo 2026",
+  "ws_marginal": "Nkewa Federal Marginal",
+  "ws_quarterly": "Nchekwa Nkewa (nke nke nkewa)",
+  "ws_eff": "Nkewa Nzuzo Dị Mfe Na Oriri"
 }

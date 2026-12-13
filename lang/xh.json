@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Ibhola elisemthethweni, i-posi, i-packaging, i-fees elistingu, i-subscriptions elisoftware, ne-camera ne-studio equipment.",
   "s9_li3_t": "Ibhola elikwele (Airbnb, VRBO):",
-  "s9_li3_b": "I-rentals ezingasebenzi ziqala nge-Schedule E kungekho i-tax ye-Schedule SE, kodwa izindlu ezinokuncedisa ngokukhulu zifumaneka nge-Schedule C."
+  "s9_li3_b": "I-rentals ezingasebenzi ziqala nge-Schedule E kungekho i-tax ye-Schedule SE, kodwa izindlu ezinokuncedisa ngokukhulu zifumaneka nge-Schedule C.",
+  "start_cta": "Qala",
+  "mob_see_result": "Bona Imiphumela",
+  "mob_est_tax": "Isigqi-mali esikweziweyo:",
+  "mob_quarterly": "Ngekota:",
+  "mob_take_home": "Okuyifumanayo:",
+  "lbl_income_tax": "Rhafu-mgenzo:",
+  "lbl_prov": "Iphondo:",
+  "ws_agi": "Imali Ehlanganisiweyo Engenayo (Ehlanganisiweyo)",
+  "ws_std": "Ukucinywa Kwe-2026",
+  "ws_taxable": "Imali Engenayo Yezwe (Ehlanganisiweyo)",
+  "ws_marginal": "Iqonga Le-Rhafu Lezwe Eliphambili",
+  "ws_quarterly": "Ukubekwa Kwe-Kota (ngakye kota)",
+  "ws_eff": "Umlinganiselo We-Rhafu Ngokuphangaleleyo Kwenzuzo Entle"
 }

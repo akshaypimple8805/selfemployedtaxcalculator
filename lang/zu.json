@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Ukuqeqesha imali yabaphakathi, imali ye-postage, imali ye-packaging, imali ye-listing fees, imali ye-software subscriptions, ne-imali ye-camera ne-studio equipment.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Amakhomile yemali enokubika ngemali enokubika ngemali eSchedul E ngokuthi akusho uSchedule SE, ngokuthi amakhomile yemali enokubika ngemali enokubika ngemali eSchedul C."
+  "s9_li3_b": "Amakhomile yemali enokubika ngemali enokubika ngemali eSchedul E ngokuthi akusho uSchedule SE, ngokuthi amakhomile yemali enokubika ngemali enokubika ngemali eSchedul C.",
+  "start_cta": "Qala",
+  "mob_see_result": "Buka Imiphumela",
+  "mob_est_tax": "Isicelo seZimali:",
+  "mob_quarterly": "Ikwota:",
+  "mob_take_home": "Iqhaza:",
+  "lbl_income_tax": "iTaxi yeMali:",
+  "lbl_prov": "iProv:",
+  "ws_agi": "Inkhamu Ehlanganisiweyo Ehlanzekileyo (Kuhlanganiswe)",
+  "ws_std": "Ukwehliswa Kwe-2026 Okwesiqhelo",
+  "ws_taxable": "Inkhamu Ethelekisiweyo Yezemthetho (Kuhlanganiswe)",
+  "ws_marginal": "Iqhezu Eliphakeme Lezemthetho",
+  "ws_quarterly": "Okubekwe Ngakho Ngeyure (ngamaxesha onke)",
+  "ws_eff": "Indlela Ethelekisa Ngayo Isigidi Esigcwele"
 }

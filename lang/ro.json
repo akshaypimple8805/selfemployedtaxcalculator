@@ -226,5 +226,18 @@
   "s9_li2_t": "Comerț electronic și creatori (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deduceți costul mărfurii vândute, poșta, ambalajele, taxele de listare, abonamentele software și echipamentul de cameră sau de studio.",
   "s9_li3_t": "Închirieri pe termen scurt (Airbnb, VRBO):",
-  "s9_li3_b": "Închirierile pasive se raportează de obicei pe Schedule E fără impozitul Schedule SE, în timp ce cazările cu servicii semnificative pentru oaspeți se încadrează în Schedule C."
+  "s9_li3_b": "Închirierile pasive se raportează de obicei pe Schedule E fără impozitul Schedule SE, în timp ce cazările cu servicii semnificative pentru oaspeți se încadrează în Schedule C.",
+  "mob_see_result": "Vezi Rezultatul",
+  "mob_est_tax": "Impoz estimat:",
+  "mob_quarterly": "Trimestrial:",
+  "mob_take_home": "Net:",
+  "lbl_income_tax": "Impoz pe venit:",
+  "lbl_prov": "Prov.:",
+  "ws_agi": "Venit brut ajustat (combinat)",
+  "ws_std": "Deduzerea standard 2026",
+  "ws_taxable": "Venit federal impozabil (combinat)",
+  "ws_marginal": "Scara marginală federală",
+  "ws_quarterly": "Rezervă trimestrială (pe trimestru)",
+  "ws_eff": "Rata efectivă de impoz pe profitul net",
+  "start_cta": "Începe"
 }

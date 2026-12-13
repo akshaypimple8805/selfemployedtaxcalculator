@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce a Chreadigrwydd (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Tolwedd product cyrff a gynnwys, post, bagiau, fee ar listio, subskrybia software, a gear astraws camera neu studio.",
   "s9_li3_t": "Rentiau Amser Gynhyrchion (Airbnb, VRBO):",
-  "s9_li3_b": "Rentiau passif yn general yn eu cyflwyno ar Schedule E heb thwyth SE tax, felly rentiau â gwasanaeth mwyaf i'w gwelwyr yn fylltu ar Schedule C."
+  "s9_li3_b": "Rentiau passif yn general yn eu cyflwyno ar Schedule E heb thwyth SE tax, felly rentiau â gwasanaeth mwyaf i'w gwelwyr yn fylltu ar Schedule C.",
+  "start_cta": "Dechrau",
+  "mob_see_result": "Gweld Canlyniad",
+  "mob_est_tax": "Treth Est.:",
+  "mob_quarterly": "Trefnol:",
+  "mob_take_home": "Yng Nhynt:",
+  "lbl_income_tax": "Treth Incwm:",
+  "lbl_prov": "Talaith:",
+  "ws_agi": "Incwm Brwyt Addas (Cyfunedig)",
+  "ws_std": "Dedyniad Safonol 2026",
+  "ws_taxable": "Incwm Trethiwy Federal (Cyfunedig)",
+  "ws_marginal": "Y Brigant Mawr Federal",
+  "ws_quarterly": "Taliad Trefnol i'w Tanysgrifio (bob trawsflwyddyn)",
+  "ws_eff": "Rataeth Treth Effeithiol ar Nhynt Net"
 }

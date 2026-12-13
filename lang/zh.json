@@ -226,5 +226,18 @@
   "s9_li2_t": "电子商务与创作者（Etsy、Shopify、YouTube、Upwork）：",
   "s9_li2_b": "扣除销售成本、邮资、包装费、上架费、软件订阅费以及相机或摄影棚设备费用。",
   "s9_li3_t": "短期租赁（Airbnb、VRBO）：",
-  "s9_li3_b": "被动租赁通常在Schedule E申报且不缴纳Schedule SE税，而提供大量客人服务的住宿则适用Schedule C。"
+  "s9_li3_b": "被动租赁通常在Schedule E申报且不缴纳Schedule SE税，而提供大量客人服务的住宿则适用Schedule C。",
+  "start_cta": "开始",
+  "mob_see_result": "查看结果",
+  "mob_est_tax": "预估税款：",
+  "mob_quarterly": "季度：",
+  "mob_take_home": "税后收入：",
+  "lbl_income_tax": "所得税：",
+  "lbl_prov": "省：",
+  "ws_agi": "调整后总收入（合计）",
+  "ws_std": "2026年标准扣除额",
+  "ws_taxable": "联邦应税收入（合计）",
+  "ws_marginal": "边际联邦税率档",
+  "ws_quarterly": "季度预留（每季度）",
+  "ws_eff": "净利润实际税率"
 }

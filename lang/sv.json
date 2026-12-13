@@ -226,5 +226,18 @@
   "s9_li2_t": "E-handel och skapare (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Dra av varukostnad, frakt, förpackning, annonsavgifter, programprenumerationer och kamera- eller studioutrustning.",
   "s9_li3_t": "Korttidsuthyrning (Airbnb, VRBO):",
-  "s9_li3_b": "Passiva uthyrningar redovisas vanligtvis på Schedule E utan Schedule SE-skatt, medan uppehällen med omfattande gästtjänster faller under Schedule C."
+  "s9_li3_b": "Passiva uthyrningar redovisas vanligtvis på Schedule E utan Schedule SE-skatt, medan uppehällen med omfattande gästtjänster faller under Schedule C.",
+  "mob_see_result": "Se resultat",
+  "mob_est_tax": "Beräknad skatt:",
+  "mob_quarterly": "Kvartalsvis:",
+  "mob_take_home": "Att behålla:",
+  "lbl_income_tax": "Inkomstskatt:",
+  "ws_agi": "Justerad bruttoinkomst (kombinerad)",
+  "ws_std": "2026 Standardavdrag",
+  "ws_taxable": "Federal skattepliktig inkomst (kombinerad)",
+  "ws_marginal": "Marginal federal skattesats",
+  "ws_quarterly": "Kvartalsvis avsättning (per kvartal)",
+  "ws_eff": "Effektiv skattesats på nettovinst",
+  "start_cta": "Starta",
+  "lbl_prov": "Provins:"
 }

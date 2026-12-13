@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Cost of goods sold, postage, packaging, listing fees, software subscriptions, eta camera edo studio equipment-dedukatu.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Pasive rentals generally Schedule E-an eskuratu Schedule SE tax without, whereas stays with substantial guest services Schedule C-an joan daitezke."
+  "s9_li3_b": "Pasive rentals generally Schedule E-an eskuratu Schedule SE tax without, whereas stays with substantial guest services Schedule C-an joan daitezke.",
+  "start_cta": "Hasi",
+  "mob_see_result": "Emaitza ikusi",
+  "mob_est_tax": "Estimatutako kontua:",
+  "mob_quarterly": "Trimestralki:",
+  "mob_take_home": "Kontua eskaintzen:",
+  "lbl_income_tax": "Auduntzaren kontua:",
+  "lbl_prov": "Probintzia:",
+  "ws_agi": "Ingerua bruto ajustatua (bizikidetza)",
+  "ws_std": "2026ko dedukzio estandarra",
+  "ws_taxable": "Ingerua imponagarria federal (bizikidetza)",
+  "ws_marginal": "Kopurua federal marginala",
+  "ws_quarterly": "Reserba trimestralki (trimestreko)",
+  "ws_eff": "Kontua eraginkorra benetako neurkitza"
 }

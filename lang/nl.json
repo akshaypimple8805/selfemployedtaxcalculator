@@ -226,5 +226,18 @@
   "s9_li2_t": "E-commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Trek kostprijs van verkochte goederen, portoverzendkosten, verpakking, inschrijvingskosten, softwareabonnementen en camera- of studioapparatuur af.",
   "s9_li3_t": "Kortetermijnverhuur (Airbnb, VRBO):",
-  "s9_li3_b": "Passieve verhuur komt over het algemeen op Schedule E zonder Schedule SE-belasting, terwijl verblijven met aanzienlijke gastendiensten onder Schedule C vallen."
+  "s9_li3_b": "Passieve verhuur komt over het algemeen op Schedule E zonder Schedule SE-belasting, terwijl verblijven met aanzienlijke gastendiensten onder Schedule C vallen.",
+  "mob_see_result": "Bekijk resultaat",
+  "mob_est_tax": "Geschatte belasting:",
+  "mob_quarterly": "Per kwartaal:",
+  "mob_take_home": "Netto inkomen:",
+  "lbl_income_tax": "Inkomstenbelasting:",
+  "lbl_prov": "Provincie:",
+  "ws_agi": "Aangepast bruto inkomen (gecombineerd)",
+  "ws_std": "Standaardaftrek 2026",
+  "ws_taxable": "Federaal belastbaar inkomen (gecombineerd)",
+  "ws_marginal": "Marginale federale schijf",
+  "ws_quarterly": "Kwartaalreserve (per kwartaal)",
+  "ws_eff": "Effectief belastingtarief op nettowinst",
+  "start_cta": "Start"
 }

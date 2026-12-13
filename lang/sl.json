@@ -226,5 +226,18 @@
   "s9_li2_t": "E-poslovanje in ustvarjalci (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Odštejte stroške izdelkov, poštnine, ambalaže, takse za objavo, naročila programske opreme in fotoaparat ali studio opremo.",
   "s9_li3_t": "Kratkoročna najemnina (Airbnb, VRBO):",
-  "s9_li3_b": "Pasivne najemnine običajno izvesti na razčlenjevanju E brez samozaposlenega davka, medtem ko ostanosti z značilnimi poslužbami gostujočega padejo pod razčlenjevanje C."
+  "s9_li3_b": "Pasivne najemnine običajno izvesti na razčlenjevanju E brez samozaposlenega davka, medtem ko ostanosti z značilnimi poslužbami gostujočega padejo pod razčlenjevanje C.",
+  "start_cta": "Začni",
+  "mob_see_result": "Poglej rezultat",
+  "mob_est_tax": "Predv. davk:",
+  "mob_quarterly": "Četrtletno:",
+  "mob_take_home": "Neto dohodek:",
+  "lbl_income_tax": "Dohodnina:",
+  "lbl_prov": "Pokrajina:",
+  "ws_agi": "Prilagojena bruto dobička (skupna)",
+  "ws_std": "Standardna odštevka 2026",
+  "ws_taxable": "Federalno davljivo dohodek (skupno)",
+  "ws_marginal": "Marginalna federalna stopnja",
+  "ws_quarterly": "Četrtletna odločitev (na četrtletje)",
+  "ws_eff": "Enekatna davčna stopnja na neto dobiček"
 }

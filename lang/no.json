@@ -226,5 +226,18 @@
   "s9_li2_t": "E-handel & Kreative (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Trekk ut kostnad for varer solgt, porto, emballasje, oppstillingsavgift, programabonnementer, og kamera- eller studioutstyr.",
   "s9_li3_t": "Korte leieperioder (Airbnb, VRBO):",
-  "s9_li3_b": "Passive leiehold rapporteres vanligvis på Schedule E uten Schedule SE-avgift, mens opphold med betydelig gjestetjeneste faller under Schedule C."
+  "s9_li3_b": "Passive leiehold rapporteres vanligvis på Schedule E uten Schedule SE-avgift, mens opphold med betydelig gjestetjeneste faller under Schedule C.",
+  "mob_see_result": "Se resultat",
+  "mob_est_tax": "Est. skatt:",
+  "mob_quarterly": "Kvartalsvis:",
+  "mob_take_home": "Til uthevning:",
+  "lbl_income_tax": "Inntektsskatt:",
+  "ws_agi": "Justert bruttoinntekt (kombinert)",
+  "ws_std": "2026 standardfradrag",
+  "ws_taxable": "Federal skattepliktig inntekt (kombinert)",
+  "ws_marginal": "Marginal federal skatteskille",
+  "ws_quarterly": "Kvartalsvis avsättning (per kvartal)",
+  "ws_eff": "Effektiv skattesats på nettofortjeneste",
+  "start_cta": "Start",
+  "lbl_prov": "Prøve:"
 }

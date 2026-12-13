@@ -226,5 +226,18 @@
   "s9_li2_t": "Comerç electrònic i creadors de contingut (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Dedueix el cost de vendes, el correu, l'embalatge, les taxes d'anunci, les subscripcions de programari i l'equip de càmera o d'estudi",
   "s9_li3_t": "Lloguer de curta durada (Airbnb, VRBO):",
-  "s9_li3_b": "Els lloguers passius solen declarar-se a l'Aneu E sense impost de l'Aneu SE, mentre que les estades amb serveis significatius als hostes s'inclouen a l'Aneu C"
+  "s9_li3_b": "Els lloguers passius solen declarar-se a l'Aneu E sense impost de l'Aneu SE, mentre que les estades amb serveis significatius als hostes s'inclouen a l'Aneu C",
+  "start_cta": "Inici",
+  "mob_see_result": "Veure Resultat",
+  "mob_est_tax": "Imp. Est.:",
+  "mob_quarterly": "Trimestral:",
+  "mob_take_home": "Net:",
+  "lbl_income_tax": "Imp. Renda:",
+  "ws_agi": "Ingrés Brut Ajustat (Combinat)",
+  "ws_std": "Deducció Estàndard 2026",
+  "ws_taxable": "Ingrés Imposable Federal (Combinat)",
+  "ws_marginal": "Tram Federal Marginal",
+  "ws_quarterly": "Reserva Trimestral (per trimestre)",
+  "ws_eff": "Taxa Efectiva d'Impost sobre Benefici Net",
+  "lbl_prov": "Província:"
 }

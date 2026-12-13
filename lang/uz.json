@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Trade & Yaratuvchilar (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Mahsulot sotilg‘an narxi, pochtaning xarajatlari, ambargo, ro‘yxatdan o‘tish xarajatlari, dastur abonementlari va kameraning yoki studio texnikasini ayirish.",
   "s9_li3_t": "Qisqa muddatli Ijara (Airbnb, VRBO):",
-  "s9_li3_b": "Avtomatik ijara oddiy ravishda Schedule E ga yoziladi va Schedule SE soliq emas, balki mijozlarga xizmat ko‘rsatishning keng bo‘lgan holatlari Schedule C ga o‘tadi."
+  "s9_li3_b": "Avtomatik ijara oddiy ravishda Schedule E ga yoziladi va Schedule SE soliq emas, balki mijozlarga xizmat ko‘rsatishning keng bo‘lgan holatlari Schedule C ga o‘tadi.",
+  "start_cta": "Boshlash",
+  "mob_see_result": "Natijani ko'rish",
+  "mob_est_tax": "Tax qismi:",
+  "mob_quarterly": "Choraklik:",
+  "mob_take_home": "To'liq yechib olingan:",
+  "lbl_income_tax": "Doriy xarid:",
+  "lbl_prov": "Viloyat:",
+  "ws_agi": "O'zgartirilgan Brutto Daromad (Umumiy)",
+  "ws_std": "2026 Standart Ayirma",
+  "ws_taxable": "Federal Qarzdor Daromad (Umumiy)",
+  "ws_quarterly": "Choraklik Ajratish (har bir chorak uchun)",
+  "ws_eff": "Net Foyda bo'yicha Effektiv Soliq Stomasi",
+  "ws_marginal": "Marjinal federal darajasi"
 }

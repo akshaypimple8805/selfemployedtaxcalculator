@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Soubta kostnað á vörur, póstsendingar, pakning, skráningarábyrgð, forritunarforrit og kameralausn eða stuðs.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Passive leigulífir eru oftast skráðir á skráningu E undanþegnu skjótan eignaskatt, þannan leigutímar með mikilvægi gæslutjänustu fallen undir skráningu C."
+  "s9_li3_b": "Passive leigulífir eru oftast skráðir á skráningu E undanþegnu skjótan eignaskatt, þannan leigutímar með mikilvægi gæslutjänustu fallen undir skráningu C.",
+  "start_cta": "Byrja",
+  "mob_see_result": "Sjá niðurstöðu",
+  "mob_est_tax": "Áætlað skatt:",
+  "mob_quarterly": "Fjórðungslega:",
+  "mob_take_home": "Hreint tekjur:",
+  "lbl_income_tax": "Tekjuskattur:",
+  "lbl_prov": "Sveitarfélag:",
+  "ws_agi": "Breytt brutto tekjur (samanlagt)",
+  "ws_std": "2026 Almenn afsláttur",
+  "ws_taxable": "Fjarlægð tekjur í Bandaríkjunum (samanlagt)",
+  "ws_marginal": "Marginalt skattasvæði í Bandaríkjunum",
+  "ws_quarterly": "Fjórðungslegt afsett (að fjórðungi)",
+  "ws_eff": "Gildandi skattagjaldsráða á hreinu fjármagni"
 }

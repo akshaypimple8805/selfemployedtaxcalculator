@@ -226,5 +226,18 @@
   "s9_li2_t": "E-ticaret ve içerik üreticileri (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Satılan malların maliyeti, posta, ambalaj, ilan ücretleri, yazılım abonelikleri ve kamera veya stüdyo ekipmanlarını düşünün.",
   "s9_li3_t": "Kısa süreli kiralamalar (Airbnb, VRBO):",
-  "s9_li3_b": "Pasif kiralamalar genellikle Schedule SE vergisi olmadan Schedule E'ye bildirilir, önemli misafir hizmetleri içeren konaklamalar Schedule C kapsamına girer."
+  "s9_li3_b": "Pasif kiralamalar genellikle Schedule SE vergisi olmadan Schedule E'ye bildirilir, önemli misafir hizmetleri içeren konaklamalar Schedule C kapsamına girer.",
+  "start_cta": "Başlat",
+  "mob_see_result": "Sonucu Gör",
+  "mob_est_tax": "Tahmini Vergi:",
+  "mob_quarterly": "Çeyreklik:",
+  "mob_take_home": "Net Kazanç:",
+  "lbl_income_tax": "Gelir Vergisi:",
+  "lbl_prov": "İl:",
+  "ws_agi": "Düzeltilmiş Brüt Gelir (Birleşik)",
+  "ws_std": "2026 Standart İndirim",
+  "ws_taxable": "Federal Vergi Tabi Gelir (Birleşik)",
+  "ws_marginal": "Marginal Federal Sınıf",
+  "ws_quarterly": "Çeyreklik Ayrılacak Miktar (her çeyrek için)",
+  "ws_eff": "Net Kar Üzerindeki Etkili Vergi Oranı"
 }

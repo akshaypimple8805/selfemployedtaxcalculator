@@ -226,5 +226,18 @@
   "s9_li2_t": "E-trgovina i kreatori (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Oduzmite trošak prodanih roba, poštarinu, pakovanje, takse za oglase, pretplate na softver i kameru ili opremu za studio.",
   "s9_li3_t": "Kratkoročni najmovi (Airbnb, VRBO):",
-  "s9_li3_b": "Pasivni najmovi se općenito prijavljuju na Schedule E bez Schedule SE poreza, dok boravci sa značajnima uslugama za goste padaju pod Schedule C."
+  "s9_li3_b": "Pasivni najmovi se općenito prijavljuju na Schedule E bez Schedule SE poreza, dok boravci sa značajnima uslugama za goste padaju pod Schedule C.",
+  "start_cta": "Pokreni",
+  "mob_see_result": "Pogledaj rezultat",
+  "mob_est_tax": "Procijenjeni porez:",
+  "mob_quarterly": "Kvartalno:",
+  "mob_take_home": "Neto:",
+  "lbl_income_tax": "Porez na dohodak:",
+  "ws_agi": "Prilagođeni bruto dohodak (ukupno)",
+  "ws_std": "2026 Standardni odbitak",
+  "ws_taxable": "Federalni oporezivi dohodak (ukupno)",
+  "ws_marginal": "Marginalni federalni stopa",
+  "ws_quarterly": "Kvartalna odložena sredstva (po kvartalu)",
+  "ws_eff": "Efektivna stopa poreza na neto dobitak",
+  "lbl_prov": "Kant:"
 }

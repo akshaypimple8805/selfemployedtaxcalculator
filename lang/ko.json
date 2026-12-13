@@ -226,5 +226,18 @@
   "s9_li2_t": "전자상거래 및 크리에이터 (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "매출원가, 우편료, 포장비, 등록 수수료, 소프트웨어 구독료, 카메라 또는 스튜디오 장비를 공제하세요.",
   "s9_li3_t": "단기 임대 (Airbnb, VRBO):",
-  "s9_li3_b": "수동 임대는 일반적으로 Schedule SE 세금 없이 Schedule E에 보고되며, 실질적인 게스트 서비스가 포함된 숙박은 Schedule C에 해당합니다."
+  "s9_li3_b": "수동 임대는 일반적으로 Schedule SE 세금 없이 Schedule E에 보고되며, 실질적인 게스트 서비스가 포함된 숙박은 Schedule C에 해당합니다.",
+  "start_cta": "시작",
+  "mob_see_result": "결과 보기",
+  "mob_est_tax": "예상 세금:",
+  "mob_quarterly": "분기별:",
+  "mob_take_home": "실수령액:",
+  "lbl_income_tax": "소득세:",
+  "lbl_prov": "주:",
+  "ws_agi": "조정 총소득 (합산)",
+  "ws_std": "2026년 표준 공제액",
+  "ws_taxable": "연방 과세 소득 (합산)",
+  "ws_marginal": "연방 한계 세율 구간",
+  "ws_quarterly": "분기별 적립금 (분기당)",
+  "ws_eff": "순이익에 대한 실효 세율"
 }

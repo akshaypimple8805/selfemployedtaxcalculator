@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Kreator (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Kurangi biaya barang yang terjual, pos, kemasan, biaya daftar, langganan software, dan peralatan kamera atau studio.",
   "s9_li3_t": "Sewa Singkat Tempat (Airbnb, VRBO):",
-  "s9_li3_b": "Sewa pasif umumnya dilaporkan di Schedule E tanpa pajak bisnis Schedule SE, sementara penginapan dengan layanan tamu yang signifikan termasuk di Schedule C."
+  "s9_li3_b": "Sewa pasif umumnya dilaporkan di Schedule E tanpa pajak bisnis Schedule SE, sementara penginapan dengan layanan tamu yang signifikan termasuk di Schedule C.",
+  "start_cta": "Mulai",
+  "mob_see_result": "Lihat Hasil",
+  "mob_est_tax": "Est. Pajak:",
+  "mob_quarterly": "Triwulanan:",
+  "mob_take_home": "Bersih:",
+  "lbl_income_tax": "Pajak Penghasilan:",
+  "ws_agi": "Penghasilan Bruto Disesuaikan (Gabungan)",
+  "ws_std": "Pengurangan Standar 2026",
+  "ws_taxable": "Penghasilan Kena Pajak Federal (Gabungan)",
+  "ws_marginal": "Bracket Pajak Federal Marginal",
+  "ws_quarterly": "Penyisihan Triwulanan (per kuartal)",
+  "ws_eff": "Tarif Pajak Efektif atas Laba Bersih",
+  "lbl_prov": "Prov:"
 }

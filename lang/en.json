@@ -73,7 +73,7 @@
   "trust_3_p": "Last updated: December 12, 2026. All income, expense, and state tax calculations run locally inside browser RAM with zero server transmission.",
   "author_bio": "Built and verified by Akshay Pimple against IRS Publication 334, Schedule SE, Form 1040-ES, Notice 2026-10, Announcement 2026-11, HMRC 2026/27, CRA 2026, and ATO 2026-27 schedules.",
   "ad_label": "Advertisement",
-  "guide_h2": "How to Calculate Self-Employed & 1099 Taxes in 2026 (US, UK, CA & AU)",
+  "guide_h2": "Complete 2026 Self-Employed & 1099 Tax Guide (Formulas, Brackets & Worked Examples)",
   "guide_s1_h2": "How Much Is Self-Employment Tax at $30k, $50k, and $100k?",
   "guide_s2_h2": "Why the 15.3% SE Rate Equals an Effective 14.13% on Net Profit",
   "guide_s3_h2": "2026 Federal Income Tax Brackets, W-2 Coordination & 20% QBI Deduction",
@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deduct cost of goods sold, postage, packaging, listing fees, software subscriptions, and camera or studio equipment.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays with substantial guest services fall under Schedule C."
+  "s9_li3_b": "Passive rentals generally report on Schedule E without Schedule SE tax, whereas stays with substantial guest services fall under Schedule C.",
+  "start_cta": "Start",
+  "mob_see_result": "See Result",
+  "mob_est_tax": "Est. Tax:",
+  "mob_quarterly": "Quarterly:",
+  "mob_take_home": "Take-Home:",
+  "lbl_income_tax": "Income Tax:",
+  "lbl_prov": "Prov:",
+  "ws_agi": "Adjusted Gross Income (Combined)",
+  "ws_std": "2026 Standard Deduction",
+  "ws_taxable": "Federal Taxable Income (Combined)",
+  "ws_marginal": "Marginal Federal Bracket",
+  "ws_quarterly": "Quarterly Set-Aside (per quarter)",
+  "ws_eff": "Effective Tax Rate on Net Profit"
 }

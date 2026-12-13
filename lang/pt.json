@@ -226,5 +226,18 @@
   "s9_li2_t": "Comércio eletrônico e criadores (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deduza o custo dos bens vendidos, postagem, embalagem, taxas de listagem, assinaturas de software e equipamentos de câmera ou estúdio.",
   "s9_li3_t": "Aluguéis de curta temporada (Airbnb, VRBO):",
-  "s9_li3_b": "Aluguéis passivos geralmente são declarados no Anexo E sem imposto do Anexo SE, enquanto estadias com serviços substanciais aos hóspedes são classificadas no Anexo C."
+  "s9_li3_b": "Aluguéis passivos geralmente são declarados no Anexo E sem imposto do Anexo SE, enquanto estadias com serviços substanciais aos hóspedes são classificadas no Anexo C.",
+  "start_cta": "Começar",
+  "mob_see_result": "Ver Resultado",
+  "mob_est_tax": "Imp. Estimado:",
+  "mob_quarterly": "Trimestral:",
+  "mob_take_home": "Líquido:",
+  "lbl_income_tax": "Imposto de Renda:",
+  "ws_agi": "Renda Bruta Ajustada (Combinada)",
+  "ws_std": "Dedução Padrão 2026",
+  "ws_taxable": "Renda Tributável Federal (Combinada)",
+  "ws_marginal": "Faixa Marginal Federal",
+  "ws_quarterly": "Reserva Trimestral (por trimestre)",
+  "ws_eff": "Alíquota Efetiva sobre o Lucro Líquido",
+  "lbl_prov": "Prov."
 }

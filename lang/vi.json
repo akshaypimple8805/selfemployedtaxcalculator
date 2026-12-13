@@ -226,5 +226,18 @@
   "s9_li2_t": "Thương mại điện tử & Người sáng tạo nội dung (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Trừ chi phí hàng hóa bán ra, phí gửi bưu điện, bao bì, phí đăng ký, phí thuê phần mềm, và thiết bị camera hoặc studio.",
   "s9_li3_t": "Thuê ngắn hạn (Airbnb, VRBO):",
-  "s9_li3_b": "Thuê nhà thụ động thường báo cáo trên Schedule E không có thuế tự làm việc Schedule SE, trong khi các lưu trú có dịch vụ chăm sóc khách đáng kể sẽ nằm dưới Schedule C."
+  "s9_li3_b": "Thuê nhà thụ động thường báo cáo trên Schedule E không có thuế tự làm việc Schedule SE, trong khi các lưu trú có dịch vụ chăm sóc khách đáng kể sẽ nằm dưới Schedule C.",
+  "start_cta": "Bắt đầu",
+  "mob_see_result": "Xem kết quả",
+  "mob_est_tax": "Thuế ước tính:",
+  "mob_quarterly": "Quý:",
+  "mob_take_home": "Thu nhập thực tế:",
+  "lbl_income_tax": "Thu thu nhập:",
+  "lbl_prov": "Tỉnh:",
+  "ws_agi": "Thu nhập thô đã điều chỉnh (Hợp nhất)",
+  "ws_std": "Khấu trừ tiêu chuẩn 2026",
+  "ws_taxable": "Thu nhập chịu thuế liên bang (Hợp nhất)",
+  "ws_marginal": "Khối thuế liên bang biên",
+  "ws_quarterly": "Số tiền dành riêng cho quý (mỗi quý)",
+  "ws_eff": "Tỷ lệ thuế hiệu quả trên lợi nhuận ròng"
 }

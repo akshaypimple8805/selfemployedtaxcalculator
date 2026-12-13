@@ -226,5 +226,18 @@
   "s9_li2_t": "Verkkokauppa ja sisällöntuottajat (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Vähennä myytävien tuotteiden hankintahinta, postitus, pakkaus, listausmaksut, ohjelmistotilaukset sekä kamerat ja studiolaitteet.",
   "s9_li3_t": "Lyhytaikaiset vuokraukset (Airbnb, VRBO):",
-  "s9_li3_b": "Passiiviset vuokrat ilmoitetaan yleensä lomakkeella Schedule E ilman Schedule SE -veroa, kun taas majoitukset, joihin sisältyy merkittäviä vieraspalveluita, kuuluvat lomakkeelle Schedule C."
+  "s9_li3_b": "Passiiviset vuokrat ilmoitetaan yleensä lomakkeella Schedule E ilman Schedule SE -veroa, kun taas majoitukset, joihin sisältyy merkittäviä vieraspalveluita, kuuluvat lomakkeelle Schedule C.",
+  "start_cta": "Aloita",
+  "mob_see_result": "Näytä tulos",
+  "mob_est_tax": "Arvioitu vero:",
+  "mob_quarterly": "Neljännesvuosittain:",
+  "mob_take_home": "Käteen jäävä:",
+  "lbl_income_tax": "Tulovero:",
+  "lbl_prov": "Maakunta:",
+  "ws_agi": "Säädetty bruttotulo (yhteensä)",
+  "ws_std": "2026 Vähennyskelpoinen vähennys",
+  "ws_taxable": "Liittovaltion verotettava tulo (yhteensä)",
+  "ws_marginal": "Liittovaltion rajaveroluokka",
+  "ws_quarterly": "Neljännesvuosittainen varaus (per neljännes)",
+  "ws_eff": "Tehokas veroprosentti nettovoitosta"
 }

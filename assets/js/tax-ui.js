@@ -9,6 +9,14 @@
 
   var THEME_KEY = 'setc_theme';
   var PROFILE_KEY = 'setc_profile_v1';
+  var I18N = {};
+  try {
+    var i18nNode = document.getElementById('i18n-data');
+    if (i18nNode) I18N = JSON.parse(i18nNode.textContent || '{}');
+  } catch (e) {}
+  function tx(k, fb) {
+    return (I18N && I18N[k]) ? I18N[k] : fb;
+  }
   var CURRENCY_PREFIX = {
     us: '$',
     uk: '£',
@@ -459,26 +467,26 @@
     function buildRows(res) {
       var c = res.country;
       var rows = [
-        ['Gross Self-Employed Revenue', fmtMoney(res.gross1099, c)],
-        ['Business Expenses', '-' + fmtMoney(res.businessExpenses, c)],
-        ['Net Business Profit', fmtMoney(res.netProfit, c)]
+        [tx('ws_r1', 'Gross Self-Employed Revenue'), fmtMoney(res.gross1099, c)],
+        [tx('ws_r2', 'Business Expenses'), '-' + fmtMoney(res.businessExpenses, c)],
+        [tx('ws_r3', 'Net Business Profit'), fmtMoney(res.netProfit, c)]
       ];
 
       if (c === 'us') {
-        rows.push(['Taxable SE Base (92.35%)', fmtMoney(res.seBase, c)]);
-        rows.push(['Social Security Tax (12.4% up to $184,500)', fmtMoney(res.ssTax, c)]);
-        rows.push(['Medicare Tax (2.9% + 0.9% Addl)', fmtMoney(res.medicareTax + res.addMedicareSE, c)]);
-        rows.push(['Half-SE Tax Deduction', '-' + fmtMoney(res.halfSE, c)]);
+        rows.push([tx('ws_r4', 'Taxable SE Base (92.35%)'), fmtMoney(res.seBase, c)]);
+        rows.push([tx('ws_r5', 'Social Security Tax (12.4% up to $184,500)'), fmtMoney(res.ssTax, c)]);
+        rows.push([tx('ws_r6', 'Medicare Tax (2.9% + 0.9% Addl)'), fmtMoney(res.medicareTax + res.addMedicareSE, c)]);
+        rows.push([tx('ws_r7', 'Half-SE Tax Deduction'), '-' + fmtMoney(res.halfSE, c)]);
         if (res.solo401k > 0 || res.seHealthIns > 0) {
           rows.push(['Retirement & SE Health Insurance', '-' + fmtMoney(res.solo401k + res.seHealthIns, c)]);
         }
-        rows.push(['Adjusted Gross Income (Combined)', fmtMoney(res.agi, c)]);
-        rows.push(['2026 Standard Deduction (' + res.filingStatus.toUpperCase() + ')', '-' + fmtMoney(res.stdDeduction, c)]);
-        rows.push(['20% QBI Deduction (Sec. 199A)', '-' + fmtMoney(res.qbiDeduction, c)]);
-        rows.push(['Federal Taxable Income (Combined)', fmtMoney(res.taxableIncome, c)]);
-        rows.push(['Federal Income Tax (1099 Portion)', fmtMoney(res.fedIncomeTax, c)]);
-        rows.push(['State Income Tax (' + res.stateCode + ')', fmtMoney(res.stateTax, c)]);
-        rows.push(['Marginal Federal Bracket', fmtPct(res.marginalRate)]);
+        rows.push([tx('ws_agi', 'Adjusted Gross Income (Combined)'), fmtMoney(res.agi, c)]);
+        rows.push([tx('ws_std', '2026 Standard Deduction') + ' (' + res.filingStatus.toUpperCase() + ')', '-' + fmtMoney(res.stdDeduction, c)]);
+        rows.push([tx('ws_r8', '20% QBI Deduction (Sec. 199A)'), '-' + fmtMoney(res.qbiDeduction, c)]);
+        rows.push([tx('ws_taxable', 'Federal Taxable Income (Combined)'), fmtMoney(res.taxableIncome, c)]);
+        rows.push([tx('ws_r9', 'Federal Income Tax (1099 Portion)'), fmtMoney(res.fedIncomeTax, c)]);
+        rows.push([tx('ws_r10', 'State Income Tax (' + res.stateCode + ')').replace('(CA)', '(' + res.stateCode + ')'), fmtMoney(res.stateTax, c)]);
+        rows.push([tx('ws_marginal', 'Marginal Federal Bracket'), fmtPct(res.marginalRate)]);
       } else if (c === 'uk') {
         rows.push(['Personal Allowance (2026/27)', fmtMoney(res.personalAllowance, c)]);
         rows.push(['Taxable Income (Combined)', fmtMoney(res.taxableIncome, c)]);
@@ -498,14 +506,14 @@
         rows.push(['Marginal ATO Tax Bracket', fmtPct(res.marginalRate)]);
       }
 
-      rows.push(['Total Estimated Tax', fmtMoney(res.totalTax, c)]);
+      rows.push([tx('ws_r11', 'Total Estimated Tax'), fmtMoney(res.totalTax, c)]);
       if (res.paidSoFar > 0) {
         rows.push(['Payments / Withholding Applied', '-' + fmtMoney(res.paidSoFar, c)]);
         rows.push(['Remaining Tax Balance', fmtMoney(res.remainingBalance, c)]);
       }
-      rows.push(['Quarterly Set-Aside (per quarter)', fmtMoney(res.quarterlySetAside, c)]);
-      rows.push(['Effective Tax Rate on Net Profit', fmtPct(res.effectiveRate)]);
-      rows.push(['Take-Home Net Profit', fmtMoney(res.takeHome, c)]);
+      rows.push([tx('ws_quarterly', 'Quarterly Set-Aside (per quarter)'), fmtMoney(res.quarterlySetAside, c)]);
+      rows.push([tx('ws_eff', 'Effective Tax Rate on Net Profit'), fmtPct(res.effectiveRate)]);
+      rows.push([tx('ws_r12', 'Take-Home Net Profit'), fmtMoney(res.takeHome, c)]);
       return rows;
     }
 
@@ -569,15 +577,15 @@
       var breakdownSubEl = $('kpi-income-sub');
       if (breakdownSubEl) {
         if (country === 'uk' || country === 'au') {
-          breakdownSubEl.innerHTML = 'Income Tax: <strong id="res-fed-tax">' +
+          breakdownSubEl.innerHTML = escapeHtml(tx('lbl_income_tax', 'Income Tax:')) + ' <strong id="res-fed-tax">' +
             escapeHtml(fmtMoney(res.fedIncomeTax, res.country)) + '</strong>';
         } else if (country === 'ca') {
-          breakdownSubEl.innerHTML = 'Federal: <strong id="res-fed-tax">' +
-            escapeHtml(fmtMoney(res.fedIncomeTax, 'ca')) + '</strong> | Prov: <strong id="res-state-tax">' +
+          breakdownSubEl.innerHTML = escapeHtml(tx('kpi_fed_tax', 'Federal')) + ': <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedIncomeTax, 'ca')) + '</strong> | ' + escapeHtml(tx('lbl_prov', 'Prov:')) + ' <strong id="res-state-tax">' +
             escapeHtml(fmtMoney(res.stateTax, 'ca')) + '</strong>';
         } else {
-          breakdownSubEl.innerHTML = 'Federal: <strong id="res-fed-tax">' +
-            escapeHtml(fmtMoney(res.fedIncomeTax, 'us')) + '</strong> | State: <strong id="res-state-tax">' +
+          breakdownSubEl.innerHTML = escapeHtml(tx('kpi_fed_tax', 'Federal')) + ': <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedIncomeTax, 'us')) + '</strong> | ' + escapeHtml(tx('kpi_state_tax', 'State')) + ': <strong id="res-state-tax">' +
             escapeHtml(fmtMoney(res.stateTax, 'us')) + '</strong>';
         }
       } else {
@@ -586,8 +594,8 @@
       }
 
       updateStickyBar(
-        'Est. Tax: ' + taxFormatted + ' (' + fmtPct(res.effectiveRate) + ')',
-        'Quarterly: ' + qFormatted + ' | Take-Home: ' + fmtMoney(res.takeHome, res.country)
+        tx('mob_est_tax', 'Est. Tax:') + ' ' + taxFormatted + ' (' + fmtPct(res.effectiveRate) + ')',
+        tx('mob_quarterly', 'Quarterly:') + ' ' + qFormatted + ' | ' + tx('mob_take_home', 'Take-Home:') + ' ' + fmtMoney(res.takeHome, res.country)
       );
 
       // Stacked breakdown bar
@@ -605,7 +613,7 @@
       // Worksheet rows
       var tbodyHtml = '';
       for (var i = 0; i < lastRows.length; i++) {
-        var isTotal = lastRows[i][0] === 'Total Estimated Tax' || lastRows[i][0] === 'Take-Home Net Profit';
+        var isTotal = lastRows[i][0] === tx('ws_r11', 'Total Estimated Tax') || lastRows[i][0] === tx('ws_r12', 'Take-Home Net Profit');
         tbodyHtml += '<tr' + (isTotal ? ' class="row-highlight"' : '') + '><td>' +
           escapeHtml(lastRows[i][0]) + '</td><td class="num">' + escapeHtml(lastRows[i][1]) + '</td></tr>';
       }
@@ -613,7 +621,11 @@
 
       if ($('scorp-callout')) {
         if (res.sCorp && res.sCorp.note) {
-          setText('scorp-callout', res.sCorp.note);
+          if (country === 'us' && Math.round(res.netProfit) === 85000 && I18N.scorp_callout) {
+            setText('scorp-callout', I18N.scorp_callout);
+          } else {
+            setText('scorp-callout', res.sCorp.note);
+          }
           $('scorp-callout').removeAttribute('hidden');
         } else {
           $('scorp-callout').setAttribute('hidden', '');

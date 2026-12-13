@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Krijues (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Zbritni koston e blerjeve të shitura, postën, pakuat, pagesat e listimit, abonimet softuerike dhe pajisjet kamerash ose studiu.",
   "s9_li3_t": "Bira të shkurtër (Airbnb, VRBO):",
-  "s9_li3_b": "Birat passive raportohen zakonisht në Skedhën E pa takse Skedhë SE, ndërsa qytëzimet me shërbime të rëndësishme për stafët rrisnë nën Skedhën C."
+  "s9_li3_b": "Birat passive raportohen zakonisht në Skedhën E pa takse Skedhë SE, ndërsa qytëzimet me shërbime të rëndësishme për stafët rrisnë nën Skedhën C.",
+  "start_cta": "Filloni",
+  "mob_see_result": "Shiko Rezultatën",
+  "mob_est_tax": "Taksi e Përbashkët:",
+  "mob_quarterly": "Tremujor:",
+  "mob_take_home": "Paga Neto:",
+  "lbl_income_tax": "Taksi i Venitit:",
+  "ws_agi": "Venimi i Brendshëm i Rregulluar (I Bashkuar)",
+  "ws_std": "Zhvendosja Standarde 2026",
+  "ws_taxable": "Venimi i Tatueshëm Federal (I Bashkuar)",
+  "ws_marginal": "Kategoria Margjinale Federale",
+  "ws_quarterly": "Blerja Tremujor (për çdo tremujor)",
+  "ws_eff": "Rata Effektive e Tatimit mbi Profitin Neto",
+  "lbl_prov": "Prov:"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce y Creadores (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deducir costo de bienes vendidos, portes, empaquetado, tarifas de listado, suscripciones de software y equipos de cámara o estudio.",
   "s9_li3_t": "Alquileres a Corto Plazo (Airbnb, VRBO):",
-  "s9_li3_b": "Los alquileres pasivos se informan generalmente en Schedule E sin impuesto SE, mientras que las estancias con servicios sustanciales al huésped caen bajo Schedule C."
+  "s9_li3_b": "Los alquileres pasivos se informan generalmente en Schedule E sin impuesto SE, mientras que las estancias con servicios sustanciales al huésped caen bajo Schedule C.",
+  "start_cta": "Iniciar",
+  "mob_see_result": "Ver resultado",
+  "mob_est_tax": "Imp. estimado:",
+  "mob_quarterly": "Trimestral:",
+  "mob_take_home": "Neto:",
+  "lbl_income_tax": "Impuesto sobre la renta:",
+  "ws_agi": "Ingreso bruto ajustado (combinado)",
+  "ws_std": "Deducción estándar 2026",
+  "ws_taxable": "Ingreso imponible federal (combinado)",
+  "ws_marginal": "Tramo marginal federal",
+  "ws_quarterly": "Reserva trimestral (por trimestre)",
+  "ws_eff": "Tasa impositiva efectiva sobre el beneficio neto",
+  "lbl_prov": "Prov:"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Deduct cost of goods sold, postage, packaging, listing fees, software subscriptions, at camera or studio equipment.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Passive rentals ay madalas report sa Schedule E nang walang Schedule SE tax, samantalang mga stay na may substantial guest services ay nagsasagawa sa Schedule C."
+  "s9_li3_b": "Passive rentals ay madalas report sa Schedule E nang walang Schedule SE tax, samantalang mga stay na may substantial guest services ay nagsasagawa sa Schedule C.",
+  "start_cta": "Simulan",
+  "mob_see_result": "Tingnan ang Resulta",
+  "mob_est_tax": "Est. Buwis:",
+  "lbl_income_tax": "Buwis sa Pamanhikan:",
+  "lbl_prov": "Probinsya:",
+  "mob_quarterly": "Bawat ikatlong buwan:",
+  "ws_agi": "Adjusted Gross Income (Kasama)",
+  "ws_taxable": "Federal Taxable Income (Kasama)",
+  "ws_quarterly": "Quarterly Set-Aside (bawat ikatlong buwan)",
+  "ws_std": "Standard Deduction 2026",
+  "ws_marginal": "Marginal na Federal na Bracket",
+  "ws_eff": "Epektibong Buwis sa Netong Prome",
+  "mob_take_home": "Ibawas:"
 }

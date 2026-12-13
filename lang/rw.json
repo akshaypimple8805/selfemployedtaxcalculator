@@ -226,5 +226,18 @@
   "s9_li2_b": "Kandaga ibishyushyo byo gutanga ibyo byaba, kurasa, kurangira, amategeko y’ikimenyetso, amashusho y’ikimenyetso, n’ikamera cyangwa ibikoresho bya studio.",
   "s9_li3_t": "Kwitira byinshi bya kwezi (Airbnb, VRBO):",
   "s9_li3_b": "Amabwiriza y'ibyishimo byaba gusa mu Schedule E ntigo Schedule SE, ibyo byishimo byaba n'amasoko y'abagenzi yateye gukurikira mu Schedule C.",
-  "s7_li2_b": "Umuhanda wa kugirango kugura imyaka 300 imyongwe y'ubwenge yaba 1500 ibihangaza nta kugirango kugura ibihangaza by'ubwenge mu bw'ubwenge nta kugura ibihangaza by'ubwenge."
+  "s7_li2_b": "Umuhanda wa kugirango kugura imyaka 300 imyongwe y'ubwenge yaba 1500 ibihangaza nta kugirango kugura ibihangaza by'ubwenge mu bw'ubwenge nta kugura ibihangaza by'ubwenge.",
+  "start_cta": "Kanda",
+  "mob_see_result": "Muka Amabanga",
+  "mob_est_tax": "Ikorera:",
+  "mob_quarterly": "Kanya:",
+  "mob_take_home": "Kwigira:",
+  "lbl_income_tax": "Ikorera y'ikimenyetso:",
+  "lbl_prov": "Iburengerazuba:",
+  "ws_agi": "Umushahara Wihariye (Byihutirwa)",
+  "ws_std": "Icyo Gushyirwa Icyo 2026",
+  "ws_taxable": "Umushahara Wigishwa Impotsi (Byihutirwa)",
+  "ws_marginal": "Icyiciro Cy'Impotsi Cy'Icyiciro",
+  "ws_quarterly": "Icyo Gushyirwa Icyo (Burigi)",
+  "ws_eff": "Urugero Rwo Gushyiraho Impotsi Ku Mfa Y'Inganji"
 }

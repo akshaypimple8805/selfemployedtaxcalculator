@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Pencipta (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Potong harga jual barang, pos, bungkusan, caj senarai, langganan perisian, dan peralatan kamera atau studio.",
   "s9_li3_t": "Sewa Jangka Pendek (Airbnb, VRBO):",
-  "s9_li3_b": "Sewa pasif biasanya dilaporkan pada Jadual E tanpa cukai Jadual SE, manakala penginapan dengan perkhidmatan tamu yang besar termasuk di bawah Jadual C."
+  "s9_li3_b": "Sewa pasif biasanya dilaporkan pada Jadual E tanpa cukai Jadual SE, manakala penginapan dengan perkhidmatan tamu yang besar termasuk di bawah Jadual C.",
+  "start_cta": "Mula",
+  "mob_see_result": "Lihat Keputusan",
+  "mob_est_tax": "Cukai Est.:",
+  "mob_quarterly": "Suku Tahunan:",
+  "mob_take_home": "Bersih Rumah:",
+  "lbl_income_tax": "Cukai Pendapatan:",
+  "lbl_prov": "Provinsi:",
+  "ws_agi": "Pendapatan Kotor Disesuaikan (Bersatu)",
+  "ws_std": "Cukai Standard 2026",
+  "ws_taxable": "Pendapatan Kena Cukai Persekutuan (Bersatu)",
+  "ws_marginal": "Bracket Cukai Persekutuan Sempadan",
+  "ws_quarterly": "Simpanan Suku Tahunan (setiap suku tahun)",
+  "ws_eff": "Kadar Cukai Efektif pada Keuntungan Bersih"
 }

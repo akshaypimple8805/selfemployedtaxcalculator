@@ -226,5 +226,18 @@
   "s9_li2_t": "E-komercija ir kūrėjai (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Atimkite prekių pardavimo kainą, pašto išlaidas, pakuotę, sąrašo kainas, programinės įrangos prenumeratą bei kameros ar studijos įrangą.",
   "s9_li3_t": "Trumpalaikės nuomos (Airbnb, VRBO):",
-  "s9_li3_b": "Paslėpta nuoma paprastai pranešama per Schedule E be Schedule SE mokesčio, o gyvenamiesiems suteiktos papildomos paslaugos atitinka Schedule C."
+  "s9_li3_b": "Paslėpta nuoma paprastai pranešama per Schedule E be Schedule SE mokesčio, o gyvenamiesiems suteiktos papildomos paslaugos atitinka Schedule C.",
+  "start_cta": "Pradėti",
+  "mob_see_result": "Matyti rezultatus",
+  "mob_est_tax": "Est. mokestis:",
+  "mob_quarterly": "Kartais:",
+  "mob_take_home": "Išmokėtina:",
+  "lbl_income_tax": "Pajamų mokestis:",
+  "ws_agi": "Koreguotas bruto pajamų kiekis (bendras)",
+  "ws_std": "2026 standartinis atskaitimas",
+  "ws_taxable": "Federalus mokesčiamas pajamų kiekis (bendras)",
+  "ws_marginal": "Marginalus federalus lygis",
+  "ws_quarterly": "Kartų nustatymas (į ketvirtį)",
+  "ws_eff": "Efektyvus mokestio tarifas iš neto pelno",
+  "lbl_prov": "Pav:"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-commerce i twórcy (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Odejmij koszt sprzedanych towarów, przesyłkę, opakowanie, opłaty za wystawianie ofert, subskrypcje oprogramowania oraz aparat lub sprzęt studio.",
   "s9_li3_t": "Krótkoterminowe najmy (Airbnb, VRBO):",
-  "s9_li3_b": "Pasywne najmy zazwyczaj raportują na harmonogram E bez podatku samozatrudnienia, natomiast pobyty z istotną obsługą gości podlegają harmonogramowi C."
+  "s9_li3_b": "Pasywne najmy zazwyczaj raportują na harmonogram E bez podatku samozatrudnienia, natomiast pobyty z istotną obsługą gości podlegają harmonogramowi C.",
+  "mob_see_result": "Zobacz wynik",
+  "mob_est_tax": "Szac. podatek:",
+  "mob_quarterly": "Kwartalnie:",
+  "mob_take_home": "Na rękę:",
+  "lbl_income_tax": "Podatek dochodowy:",
+  "lbl_prov": "Prow.:",
+  "ws_agi": "Zmodyfikowany dochód brutto (łącznie)",
+  "ws_std": "Standardowy odlicz 2026",
+  "ws_taxable": "Dochód podlegający opodatkowaniu federalnie (łącznie)",
+  "ws_marginal": "Graniczna stawka podatku federalnego",
+  "ws_quarterly": "Kwartalna rezerwa (na kwartał)",
+  "ws_eff": "Efektywna stawka podatku od zysku netto",
+  "start_cta": "Start"
 }

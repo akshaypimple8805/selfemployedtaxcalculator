@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creator (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Kosten für verkaufte Waren, Porto, Verpackung, Listungsgebühren, Software-Abos und Kamera- oder Studioausrüstung abziehen.",
   "s9_li3_t": "Kurzzeitmiete (Airbnb, VRBO):",
-  "s9_li3_b": "Passive Vermietung wird allgemein ohne Schedule SE Steuer auf Schedule E berichtet, Aufenthalte mit substantialen Gastdiensten fallen jedoch unter Schedule C."
+  "s9_li3_b": "Passive Vermietung wird allgemein ohne Schedule SE Steuer auf Schedule E berichtet, Aufenthalte mit substantialen Gastdiensten fallen jedoch unter Schedule C.",
+  "mob_see_result": "Ergebnis anzeigen",
+  "mob_est_tax": "Geschätzte Steuer:",
+  "mob_quarterly": "Vierteljährlich:",
+  "mob_take_home": "Nettoeinkommen:",
+  "lbl_income_tax": "Einkommensteuer:",
+  "lbl_prov": "Provinz:",
+  "ws_agi": "Bereinigtes Bruttoeinkommen (zusammengefasst)",
+  "ws_std": "Standardabzug 2026",
+  "ws_taxable": "Bundessteuerpflichtiges Einkommen (zusammengefasst)",
+  "ws_marginal": "Grenzsteuersatz (bundesweit)",
+  "ws_quarterly": "Vierteljährliche Rücklage (pro Quartal)",
+  "ws_eff": "Effektiver Steuersatz auf den Nettogewinn",
+  "start_cta": "Starten"
 }

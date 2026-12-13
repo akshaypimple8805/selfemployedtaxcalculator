@@ -226,5 +226,18 @@
   "s9_li2_t": "E-trade un izstrādātāji (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Atņem izlaidus par izsniegto preces izstrādi, poštas nosūtījumus, pakāpi, sarakstu maksājumus, programmatūras abonementus un kameras vai studiju ierīces.",
   "s9_li3_t": "Pareizs brīdis (Airbnb, VRBO):",
-  "s9_li3_b": "Pasīvo brīdis parasti ir uzskaitāti uz Schedule E bez Schedule SE nodokļa, bet atstājumos ar daudzām guest serviss lietotājām atrodas Schedule C."
+  "s9_li3_b": "Pasīvo brīdis parasti ir uzskaitāti uz Schedule E bez Schedule SE nodokļa, bet atstājumos ar daudzām guest serviss lietotājām atrodas Schedule C.",
+  "start_cta": "Sākt",
+  "mob_see_result": "Skatīt rezultātu",
+  "mob_est_tax": "Aprēķināts nodoklis:",
+  "mob_quarterly": "Kvartāli:",
+  "mob_take_home": "Netto ienākumi:",
+  "lbl_income_tax": "Ienākuma nodoklis:",
+  "lbl_prov": "Pilsēta:",
+  "ws_agi": "Izmaksājams bruto ienākums (kopā)",
+  "ws_std": "2026. gada standartizēts atskaitījums",
+  "ws_taxable": "Federalais nodrošinātā ienākuma summa (kopā)",
+  "ws_marginal": "Federalais pēdējais nodokļa likmens",
+  "ws_quarterly": "Kvartālais atlikums (par kvartālu)",
+  "ws_eff": "Efektīvs nodokļa likmens no neto peļņas"
 }

@@ -226,5 +226,18 @@
   "s9_li2_t": "E-Commerce & Creators (Etsy, Shopify, YouTube, Upwork):",
   "s9_li2_b": "Cost of goods sold, postage, packaging, listing fees, software subscriptions, û costên camera ya studio biguherîne.",
   "s9_li3_t": "Short-Term Rentals (Airbnb, VRBO):",
-  "s9_li3_b": "Rentên passive ji kerê Schedule E raporte dikin bê Schedule SE tax, gelê stays with substantial guest services di Schedule C de hene."
+  "s9_li3_b": "Rentên passive ji kerê Schedule E raporte dikin bê Schedule SE tax, gelê stays with substantial guest services di Schedule C de hene.",
+  "start_cta": "Destpêk",
+  "mob_see_result": "Encam Bibîne",
+  "mob_est_tax": "Bajê Taxmînkirî:",
+  "mob_quarterly": "Çarekî:",
+  "mob_take_home": "Bi Destxistin:",
+  "lbl_income_tax": "Baja Comekî:",
+  "lbl_prov": "Parêzgeh:",
+  "ws_agi": "Comeya Rêjeya (Giştî)",
+  "ws_std": "Kêmkirina Standard ya 2026",
+  "ws_taxable": "Comeya Bajbûnê ya Federal (Giştî)",
+  "ws_marginal": "Kategorîya Federal ya Marjînal",
+  "ws_quarterly": "Cîbicîkirina Çarekî (her çarek)",
+  "ws_eff": "Rêza Bajê Efektîf li Sermaye Neto"
 }
